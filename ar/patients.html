@@ -90,6 +90,8 @@ body.frm .wab{display:none}
 .sheet .pay{background:#f7f2e7;border:1px solid #eadfc9;border-radius:12px;padding:12px 14px;font-size:15px;margin:8px 0 0}
 .sheet .ft{margin-top:20px;border-top:1px solid #eadfc9;padding-top:10px;font-size:12.5px;color:#7b8981}
 .sheet .note{font-size:13.5px;color:#7b8981;margin:14px 0 0;line-height:1.7}
+.sheet .guide{background:#fff3dc;border:1px solid #e6c9a3;border-radius:12px;padding:10px 14px;font-size:13.5px;line-height:1.8;color:#8a4f1f;margin:0 0 18px}
+.demo{background:#fff3dc;border:1px solid #C17D45;border-inline-start:6px solid #C17D45;border-radius:12px;padding:12px 16px;margin:18px 0 0;font-weight:700;color:#8a4f1f;font-size:14.5px;line-height:1.7}
 @media(max-width:700px){.frm .two{grid-template-columns:1fr}}
 @media print{
   body{background:#fff}
@@ -154,21 +156,10 @@ window.DCREC = (function () {
     catch (e) { document.getElementById('f-dt').textContent = d.toISOString().slice(0, 10); }
   }
   function message(r) {
-    var b = bmiOf(r.height, r.weight);
-    var L = ['تسجيل مريض جديد — دايت كور',
+    return ['تسجيل مريض جديد — دايت كور',
       'الاسم: ' + (r.name || ''),
       'السن: ' + (r.age || ''),
-      'الجنس: ' + (r.sex || ''),
-      'الهاتف: ' + (r.phone || ''),
-      'الطول: ' + (r.height ? r.height + ' سم' : ''),
-      'الوزن: ' + (r.weight ? r.weight + ' كجم' : ''),
-      'مؤشر كتلة الجسم: ' + (b ? b.v + ' (' + b.cat + ')' : ''),
-      'الهدف: ' + (r.goal || ''),
-      'الحالة الصحية: ' + (r.health || ''),
-      'التاريخ المرضي: ' + (r.history || ''),
-      'الأدوية: ' + (r.meds || ''),
-      'الحساسية: ' + (r.allergy || '')];
-    return L.join('\n');
+      'بيانات التسجيل كاملة في ملف المريض المرفق.'].join('\n');
   }
   function open(r) {
     fill(r);
@@ -181,10 +172,11 @@ window.DCREC = (function () {
 })();
 </script><div id="sheet" class="sheet" hidden><div class="in">
   <div class="bar noprint">
-    <button id="prt" type="button">طباعة أو حفظ PDF</button>
-    <button class="wa" id="wa" type="button">إرسال على واتساب</button>
+    <button id="prt" type="button">تنزيل ملف المريض (PDF)</button>
+    <button class="alt" id="wa" type="button">إرسال رسالة مختصرة على واتساب</button>
     <button class="alt" id="cls" type="button">إغلاق</button>
   </div>
+  <p class="guide noprint">١) اضغطوا «تنزيل ملف المريض (PDF)» واحفظوا الملف على الجهاز. ٢) اضغطوا «إرسال رسالة مختصرة على واتساب» وأرفقوا الملف في المحادثة. رسالة الواتساب نفسها لا تحتوي على أي بيانات صحية.</p>
   <div class="hd"><img src="../logo-mark.png" alt=""><span><b>دايت كور</b><small>أخصائي التغذية العلاجية للسمنة والنحافة</small></span></div>
   <h1>ملف مريض</h1>
   <table>
@@ -206,12 +198,13 @@ window.DCREC = (function () {
   <p class="note" id="f-note">هذا الملف أُعدّ من البيانات التي أدخلها صاحب/صاحبة البيانات، ويُستخدم لتنسيق الموعد فقط.</p>
   <p class="ft">المحتوى للتوعية العامة ولا يغني عن استشارة أخصائي التغذية العلاجية. تُحدَّد الخطة الغذائية المناسبة لكل حالة أثناء المتابعة مع الأخصائي.</p>
 </div></div><div class="w">
+<div class="demo">نسخة تجريبية — للحجز والاستفسار بس، مش لتسجيل بيانات مرضى حقيقية لحد ما يتم اعتماد طريقة حفظ السجلات.</div>
 <div style="padding:26px 0 6px"><h1 style="font-size:26px;margin:0 0 4px">قايمة المرضى</h1>
 <p class="hint">صفحة خاصة بالعيادة. البيانات محفوظة في هذا المتصفح فقط ولا تُرسل إلى أي سيرفر. نزّلوا نسخة احتياطية بعد كل يوم عمل.</p></div>
 
 <div class="c"><h2>إضافة مريض</h2>
-  <label>لصق رسالة التسجيل من واتساب (اختياري)<textarea id="paste" maxlength="2000" placeholder="انسخ رسالة «تسجيل مريض جديد» من واتساب والصقها هنا، ثم اضغط «قراءة الرسالة»."></textarea></label>
-  <p style="margin:0 0 14px"><button class="sm2" id="parse" type="button">قراءة الرسالة</button></p>
+  <label>لصق بيانات مريض كنص (اختياري)<textarea id="paste" maxlength="2000" placeholder="لو عندكم بيانات مريض مكتوبة بالشكل ده (الاسم: … السن: … الطول: …)، الصقوها هنا واضغطوا «قراءة النص»."></textarea></label>
+  <p style="margin:0 0 14px"><button class="sm2" id="parse" type="button">قراءة النص</button></p>
   <div class="two">
     <label class="req">الاسم<input id="nm" type="text"></label>
     <label class="req">السن<input id="ag" type="number" min="1" max="110" inputmode="numeric"></label>
@@ -236,7 +229,7 @@ window.DCREC = (function () {
 
 <div class="c"><h2>نسخة احتياطية</h2>
   <p style="margin:0"><button class="btn o" id="exp" type="button">تنزيل نسخة (JSON)</button><label class="imp">استيراد نسخة<input type="file" id="impf" accept="application/json,text/plain"></label></p>
-  <p class="hint">الاستيراد يضيف الملفات الجديدة فقط ولا يحذف الموجود. احفظوا النسخة على جهاز آخر أو على واتساب لنفسكم.</p>
+  <p class="hint">الاستيراد يضيف الملفات الجديدة فقط ولا يحذف الموجود. احفظوا النسخة على جهازكم أو فلاشة أو درايف خاص — مش في محادثة واتساب.</p>
 </div>
 </div>
 <script>
