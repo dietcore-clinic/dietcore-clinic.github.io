@@ -39,7 +39,7 @@ ul{padding-inline-start:22px}.ab{display:flex;gap:30px;align-items:flex-start;fl
 .wab{position:fixed;inset-inline-end:18px;bottom:20px;width:54px;height:54px;background:#25D366;border-radius:50%;box-shadow:0 6px 16px #0003;z-index:30;display:flex;align-items:center;justify-content:center}.wab svg{width:30px;height:30px;fill:#fff}
 
 @media(max-width:600px){.top{font-size:12.5px;padding:9px 0}.top .s{gap:10px;flex-wrap:wrap;justify-content:center}.top span[dir="ltr"]{white-space:nowrap}.hd{flex-wrap:wrap;padding:8px 14px;gap:10px}.hd .pill{flex:1 1 auto;text-align:center;font-size:12.5px;padding:10px 14px}.br small{max-width:190px}}@media(max-width:900px){.hero .w,.split .w{grid-template-columns:1fr}.feats .g4{grid-template-columns:1fr 1fr}nav{display:none}.mnav{display:block;background:#fff;border-bottom:1px solid #eadfc9;position:sticky;top:0;z-index:25;box-shadow:0 2px 8px #22332d0f}.hero h1{font-size:38px}.hero .side img{position:static;opacity:.9;height:300px;mask-image:none;-webkit-mask-image:none}.hd{justify-content:space-between}}
-body{font-family:var(--bf)}</style>style<style>
+body{font-family:var(--bf)}</style>stylestyle<style>
 .frm .c{margin:0 0 16px}
 .frm h2{font-size:19px;margin:0 0 14px;color:#22332d}
 .frm h2 i{display:inline-flex;width:26px;height:26px;border-radius:50%;background:#5f8a3f;color:#fff;
@@ -102,20 +102,20 @@ body.frm .wab{display:none}
   @page{margin:16mm}
 }
 .sm2{border:1px solid #ddd2bd;background:#fbf7ef;border-radius:40px;padding:10px 20px;font:inherit;
-  font-size:14px;font-weight:700;cursor:pointer;color:#22332d}
+  font-size:14px;font-weight:700;cursor:pointer;color:#<span dir="ltr">22332</span>d}
 body.pt .c{margin:0 0 16px}
 body.pt h2{font-size:19px;margin:0 0 14px}
 body.pt h2 small{font-size:14px;color:#7b8981;font-weight:400}
-body.pt label{display:block;font-weight:700;font-size:14.5px;color:#22332d;margin:0 0 12px}
+body.pt label{display:block;font-weight:700;font-size:14.5px;color:#<span dir="ltr">22332</span>d;margin:0 0 12px}
 body.pt input,body.pt select,body.pt textarea{margin-top:5px;padding:10px 12px;border:1px solid #cdd8d2;
-  border-radius:10px;font:inherit;font-size:15px;width:100%;background:#fff;font-weight:400;color:#55645d}
+  border-radius:10px;font:inherit;font-size:15px;width:100%;background:#fff;font-weight:400;color:#<span dir="ltr">55645</span>d}
 body.pt textarea{min-height:60px;resize:vertical;line-height:1.6}
 body.pt .two{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}
 body.pt .btn{border:0;font:inherit;font-weight:700;cursor:pointer;font-size:15px;padding:12px 24px}
 body.pt .err{color:#b4472f;font-weight:700;font-size:14px;margin:8px 0 0}
 body.pt .hint{font-size:13.5px;color:#7b8981;margin:8px 0 0;line-height:1.7}
 @media(max-width:700px){body.pt .two{grid-template-columns:1fr}}
-</style>style</head><body class="pt"><script>
+</style>stylestyle</head><body class="pt"><script>
 window.DCREC = (function () {
   var CATS = ['نحافة', 'وزن طبيعي', 'زيادة وزن', 'سمنة'];
   function val(id) { var e = document.getElementById(id); return e ? e.value.trim() : ''; }
@@ -170,7 +170,7 @@ window.DCREC = (function () {
   function close() { var s = document.getElementById('sheet'); s.hidden = true; document.body.style.overflow = ''; }
   return { read: read, fill: fill, message: message, open: open, close: close, esc: esc, bmiOf: bmiOf, val: val };
 })();
-</script>script<div id="sheet" class="sheet" hidden><div class="in">
+</script>scriptscript<div id="sheet" class="sheet" hidden><div class="in">
   <div class="bar noprint">
     <button id="prt" type="button">طباعة أو حفظ PDF</button>
     <button class="alt" id="wa" type="button">إرسال رسالة مختصرة على واتساب</button>
@@ -299,7 +299,7 @@ window.DCREC = (function () {
   document.getElementById('cls').onclick=function(){R.close();};
   document.getElementById('wa').onclick=function(){
     var r=JSON.parse(document.getElementById('sheet').dataset.rec||'{}');
-    window.open('https://wa.me/201064729530?text='+encodeURIComponent(R.message(r)),'_blank');
+    window.open('https://wa.me/<span dir="ltr">201064729530</span>?text='+encodeURIComponent(R.message(r)),'_blank');
   };
   document.getElementById('exp').onclick=function(){
     var blob=new Blob([JSON.stringify(load(),null,1)],{type:'application/json'});
@@ -321,4 +321,4 @@ window.DCREC = (function () {
   };
   render();
 })();
-</script>script
+</script>scriptscript
