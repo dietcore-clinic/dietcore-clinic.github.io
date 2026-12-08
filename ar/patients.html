@@ -155,12 +155,6 @@ window.DCREC = (function () {
     try { document.getElementById('f-dt').textContent = d.toLocaleDateString('ar-EG', { day: 'numeric', month: 'long', year: 'numeric' }); }
     catch (e) { document.getElementById('f-dt').textContent = d.toISOString().slice(0, 10); }
   }
-  function message(r) {
-    return ['تسجيل مريض جديد — دايت كور',
-      'الاسم: ' + (r.name || ''),
-      'السن: ' + (r.age || ''),
-      'بيانات التسجيل كاملة في ملف المريض المرفق.'].join('\n');
-  }
   function open(r) {
     fill(r);
     var s = document.getElementById('sheet');
@@ -168,17 +162,17 @@ window.DCREC = (function () {
     s.dataset.rec = JSON.stringify(r);
   }
   function close() { var s = document.getElementById('sheet'); s.hidden = true; document.body.style.overflow = ''; }
-  return { read: read, fill: fill, message: message, open: open, close: close, esc: esc, bmiOf: bmiOf, val: val };
+  return { read: read, fill: fill, open: open, close: close, esc: esc, bmiOf: bmiOf, val: val };
 })();
 </script><div id="sheet" class="sheet" hidden><div class="in">
   <div class="bar noprint">
     <button id="prt" type="button">طباعة أو حفظ PDF</button>
-    <button class="alt" id="wa" type="button">إرسال رسالة مختصرة على واتساب</button>
     <button class="alt" id="cls" type="button">إغلاق</button>
   </div>
-  <p class="guide noprint">١) اضغطوا «طباعة أو حفظ PDF» واحفظوا الملف على الجهاز. ٢) اضغطوا «إرسال رسالة مختصرة على واتساب» وأرفقوا الملف في المحادثة. رسالة الواتساب نفسها لا تحتوي على أي بيانات صحية.</p>
+  <p class="guide noprint">نموذج تجريبي للاختبار فقط. اضغطوا «طباعة أو حفظ PDF» إن أردتم نسخة على جهازكم، ولا يُرسل هذا النموذج إلى أي جهة.</p>
   <div class="hd"><img src="../logo-mark.png" alt=""><span><b>دايت كور</b><small>أخصائي التغذية العلاجية للسمنة والنحافة</small></span></div>
   <h1>ملف مريض</h1>
+  <p style="margin:0 0 16px;color:#8a4f1f;font-weight:700;font-size:14px">نسخة تجريبية — بيانات تجريبية فقط، ولا تُستخدم لتسجيل بيانات مريض حقيقي.</p>
   <table>
     <tr><th>الاسم</th><td id="f-nm"></td></tr>
     <tr><th>السن</th><td id="f-ag"></td></tr>
@@ -195,15 +189,15 @@ window.DCREC = (function () {
   </table>
   <h2>قيمة الجلسة والدفع</h2>
   <p class="pay">قيمة الجلسة: ٤٠٠ جنيه مصري، ويتم الدفع عبر إنستاباي على الرقم <span dir="ltr"><span dir="ltr">01064729530</span></span></p>
-  <p class="note" id="f-note">هذا الملف أُعدّ من البيانات التي أدخلها صاحب/صاحبة البيانات، ويُستخدم لتنسيق الموعد فقط.</p>
+  <p class="note" id="f-note">هذا نموذج تجريبي أُعدّ من بيانات تجريبية أدخلها المستخدم، ولا يُستخدم لتنسيق موعد حقيقي.</p>
   <p class="ft">المحتوى للتوعية العامة ولا يغني عن استشارة أخصائي التغذية العلاجية. تُحدَّد الخطة الغذائية المناسبة لكل حالة أثناء المتابعة مع الأخصائي.</p>
 </div></div><div class="w">
-<div class="demo">نسخة تجريبية — للحجز والاستفسار بس، مش لتسجيل بيانات مرضى حقيقية لحد ما يتم اعتماد طريقة حفظ السجلات.</div>
+<div class="demo">نسخة تجريبية للاختبار فقط — لا تُدخلوا بيانات مريض حقيقي. البيانات لا تُحفظ على سيرفر ولا تُرسل إلى العيادة.</div>
 <div style="padding:26px 0 6px"><h1 style="font-size:26px;margin:0 0 4px">قايمة المرضى</h1>
-<p class="hint">صفحة خاصة بالعيادة. البيانات محفوظة في هذا المتصفح فقط ولا تُرسل إلى أي سيرفر. نزّلوا نسخة احتياطية بعد كل يوم عمل.</p></div>
+<p class="hint">صفحة تجريبية للاختبار ببيانات تجريبية فقط، ولا تُدخلوا بيانات مريض حقيقي. البيانات محفوظة في هذا المتصفح فقط ولا تُرسل إلى أي سيرفر.</p></div>
 
 <div class="c"><h2>إضافة مريض</h2>
-  <label>لصق بيانات مريض كنص (اختياري)<textarea id="paste" maxlength="2000" placeholder="لو عندكم بيانات مريض مكتوبة بالشكل ده (الاسم: … السن: … الطول: …)، الصقوها هنا واضغطوا «قراءة النص»."></textarea></label>
+  <label>لصق بيانات مريض كنص (اختياري)<textarea id="paste" maxlength="2000" placeholder="لو عندكم بيانات تجريبية مكتوبة بالشكل ده (الاسم: … السن: … الطول: …)، الصقوها هنا واضغطوا «قراءة النص»."></textarea></label>
   <p style="margin:0 0 14px"><button class="sm2" id="parse" type="button">قراءة النص</button></p>
   <div class="two">
     <label class="req">الاسم<input id="nm" type="text"></label>
@@ -229,7 +223,7 @@ window.DCREC = (function () {
 
 <div class="c"><h2>نسخة احتياطية</h2>
   <p style="margin:0"><button class="btn o" id="exp" type="button">تنزيل نسخة (JSON)</button><label class="imp">استيراد نسخة<input type="file" id="impf" accept="application/json,text/plain"></label></p>
-  <p class="hint">الاستيراد يضيف الملفات الجديدة فقط ولا يحذف الموجود. احفظوا النسخة على جهازكم أو فلاشة أو درايف خاص — مش في محادثة واتساب.</p>
+  <p class="hint">الاستيراد يضيف الملفات الجديدة فقط ولا يحذف الموجود. احفظوا النسخة على جهازكم أو فلاشة أو درايف خاص، ولا تُرسلوها في أي محادثة.</p>
 </div>
 </div>
 <script>
@@ -297,10 +291,6 @@ window.DCREC = (function () {
   };
   document.getElementById('prt').onclick=function(){window.print();};
   document.getElementById('cls').onclick=function(){R.close();};
-  document.getElementById('wa').onclick=function(){
-    var r=JSON.parse(document.getElementById('sheet').dataset.rec||'{}');
-    window.open('https://wa.me/201064729530?text='+encodeURIComponent(R.message(r)),'_blank');
-  };
   document.getElementById('exp').onclick=function(){
     var blob=new Blob([JSON.stringify(load(),null,1)],{type:'application/json'});
     var a=document.createElement('a');a.href=URL.createObjectURL(blob);
