@@ -121,7 +121,7 @@ body{font-family:var(--bf)}/*mfix-2026-12-09*/@media(max-width:900px){header{pos
       ph=document.getElementById('ph'), ct=document.getElementById('ct'), cc=document.getElementById('cc'),
       nt=document.getElementById('nt'), refEl=document.getElementById('ref'), err=document.getElementById('err'),
       cur=null, ref='';
-  var TO='dramiraabdallah.nutrition@gmail.com', CC='amiraabdallah8855@gmail.com';
+  var TO='dramiraabdallah.nutrition@gmail.com';
   if(!list.length){days.innerHTML='<p class="empty">No slots are available right now. You can message us on WhatsApp to arrange a time.</p>';return;}
   function pad(n){return (n<10?'0':'')+n;}
   function mkRef(ms){
@@ -171,7 +171,7 @@ body{font-family:var(--bf)}/*mfix-2026-12-09*/@media(max-width:900px){header{pos
   document.getElementById('mail').onclick=function(){
     var msg=collect(); if(!msg) return;
     var body=msg.replace(/\n/g,'\r\n');
-    window.location.href='mailto:'+TO+'?cc='+encodeURIComponent(CC)+'&subject='+encodeURIComponent('Booking request — Diet Core — '+ref)+'&body='+encodeURIComponent(body);
+    window.location.href='mailto:'+TO+'?subject='+encodeURIComponent('Booking request — Diet Core — '+ref)+'&body='+encodeURIComponent(body);
   };
 })();</script>
 <section class="cta"><div class="w"><h2>Booking & Inquiries via WhatsApp</h2><a class="pill" href="https://wa.me/201064729530?text=Hello%20Dr.%20Amira%2C%20I%20would%20like%20to%20enquire%20about%20an%20online%20therapeutic%20nutrition%20consultation.">WhatsApp</a></div></section>
