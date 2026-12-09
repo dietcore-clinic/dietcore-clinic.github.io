@@ -111,7 +111,7 @@ body{background-image:url(../logo-mark-wm.png);background-repeat:repeat-y;backgr
 .fam h3{margin:0 0 8px;font-size:17px;color:var(--ink)}
 .fam p{margin:0;font-size:14.5px;line-height:1.85;color:#5d6b64}
 .steps4{counter-reset:s4;display:grid;gap:14px;margin:0;padding:0;list-style:none}
-.steps4 li{counter-increment:s4;background:#fff;border:1px solid #e6ddca;border-radius:14px;padding:18px 20px 18px 62px;position:relative}
+.steps4 li{counter-increment:s4;background:#fff;border:1px solid #e6ddca;border-radius:14px;padding:18px 20px;padding-inline-start:62px;position:relative}
 .steps4 li:before{content:counter(s4);position:absolute;inset-inline-start:18px;top:16px;width:30px;height:30px;border-radius:50%;background:var(--ink);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:14px}
 .steps4 b{display:block;font-size:16px;color:var(--ink);margin:0 0 4px}
 .steps4 span{font-size:14.5px;line-height:1.8;color:#5d6b64}
@@ -124,12 +124,15 @@ body{background-image:url(../logo-mark-wm.png);background-repeat:repeat-y;backgr
 .box h3{margin:0 0 12px;font-size:18px;color:var(--ink)}
 .box ul{margin:0;padding-inline-start:18px}
 .box li{font-size:14.5px;line-height:1.95;color:#5d6b64}
-.box .fee{font-size:30px;font-weight:800;color:var(--ink);margin:0 0 4px}
+.box .fee{font-family:var(--hf);font-size:33px;font-weight:700;color:var(--ink);margin:0 0 4px}
 .box .fee span{font-size:14px;font-weight:600;color:#7b877f}
 .box .pay{font-size:14px;color:#5d6b64;margin:6px 0 0}
 .faq4{display:grid;gap:10px}
 .faq4 details{background:#fff;border:1px solid #e6ddca;border-radius:12px;padding:14px 18px}
-.faq4 summary{cursor:pointer;font-weight:700;color:var(--ink);font-size:15.5px;list-style:none}
+.faq4 summary{cursor:pointer;font-weight:700;color:var(--ink);font-size:15.5px;list-style:none;position:relative;padding-inline-end:28px}
+.faq4 summary:after{content:'+';position:absolute;inset-inline-end:0;top:-2px;width:22px;height:22px;line-height:20px;text-align:center;border:1px solid #d8cfb9;border-radius:50%;color:var(--gold);font-size:17px;font-weight:700;transition:transform .2s}
+.faq4 details[open] summary:after{transform:rotate(45deg)}
+.faq4 details[open]{border-color:#d8cfb9;box-shadow:0 6px 18px #22332d0d}
 .faq4 summary::-webkit-details-marker{display:none}
 .faq4 p{margin:10px 0 0;font-size:14.5px;line-height:1.9;color:#5d6b64}
 .endcta{background:#22332d;color:#f4efe3;padding:44px 0;text-align:center}
@@ -141,7 +144,7 @@ body{background-image:url(../logo-mark-wm.png);background-repeat:repeat-y;backgr
  .facts .w{grid-template-columns:1fr}.facts .f{border-inline-end:0;border-bottom:1px solid #f0e9db;padding:14px}
  .hsec{padding:38px 0}.hsec h2{font-size:22px}.hsec .lead{font-size:15px;margin-bottom:22px}
  .fam,.gets,.two{grid-template-columns:1fr}
- .steps4 li{padding:16px 16px 16px 56px}.steps4 li:before{inset-inline-start:14px}
+ .steps4 li{padding:16px;padding-inline-start:56px}.steps4 li:before{inset-inline-start:14px}
 }
 </style>
 <main class="home2">
