@@ -126,6 +126,7 @@ body{background-image:url(../logo-mark-wm.png);background-repeat:repeat-y;backgr
 .sched .fld.bad .errm{display:block}
 .sched .nav{display:flex;gap:10px;margin:18px 0 0;flex-wrap:wrap}
 .sched .nav .btn{flex:1 1 160px;text-align:center;border:0;font:inherit;font-weight:700;cursor:pointer}
+.sched .backlink{display:inline-block;margin:14px 0 0;color:#6d7a73;font-size:13.5px;font-weight:700;text-decoration:underline;cursor:pointer}
 .sched .btn.ghost{background:#fff;color:#22332d;border:2px solid #ddd2bd;box-shadow:none}
 .sched .paybig{font-size:26px;font-weight:700;color:#5f8a3f;letter-spacing:1px;direction:ltr;text-align:start}
 .sched .copyb{border:1px solid #C17D45;background:#fff;color:#22332d;border-radius:8px;padding:5px 10px;font:inherit;font-size:12.5px;font-weight:700;cursor:pointer}
@@ -169,11 +170,11 @@ body{background-image:url(../logo-mark-wm.png);background-repeat:repeat-y;backgr
     <div class="payrow ref"><span>Booking reference</span><b id="ref" class="paybig" dir="ltr">—</b></div>
   </div>
   <div class="sendrow"><button id="send" class="btn" type="button">Send on WhatsApp</button><button id="mail" class="btn mail" type="button">Send by email</button></div>
-  <div class="nav"><button id="b3" class="btn ghost" type="button">Back</button><button id="n3" class="btn" type="button">Sent, show confirmation</button></div>
+  <div class="nav"><a id="b3" class="backlink">Back</a><button id="n3" class="btn" type="button">Show confirmation</button></div>
   <p class="hint">We need these to prepare your session file. The website does not store them or send them anywhere; they travel only in the WhatsApp or email message.</p>
 </div>
 <div id="s4" class="pane" hidden>
-  <h2>Your request has been sent</h2><p class="lead">Waiting for the specialist to confirm. She will check the transfer and reply to your message with the appointment confirmation.</p>
+  <h2 id="h4">Your request has been sent</h2><p class="lead" id="l4">Waiting for the specialist to confirm. She will check the transfer and reply to your message with the appointment confirmation.</p>
   <div class="conf">
     <div class="r"><span>Slot</span><b id="cslot">—</b></div>
     <div class="r"><span>Booking reference</span><b id="cref" dir="ltr">—</b></div>
@@ -187,11 +188,11 @@ body{background-image:url(../logo-mark-wm.png);background-repeat:repeat-y;backgr
 </div></section>
 <script src="slots.js"></script><script>
 (function(){
-  var T={"loc": "en-GB", "slotbar": "Chosen slot", "change": "Change", "conf_ref": "Booking reference", "fee": "Session fee", "feeval": "400 EGP", "via": "Pay by", "viaval": "InstaPay or Vodafone Cash", "num": "Payment number", "nx": ["Send the transfer screenshot and any test results in the same thread you used.", "Wait for the confirmation reply from the specialist on WhatsApp or email.", "After confirmation the video or phone call takes place, then you receive the written plan, then regular follow-up."], "dlname": "booking-details-", "subj": "Booking request — Diet Core — ", "copied": "Copied", "cpd": "Details copied", "pickdate": "Choose a date first.", "noneslots": "No slots on this day.", "req": "This field is required.", "phoneerr": "That mobile number does not look right.", "emailerr": "That email does not look right.", "empty": "No slots are available right now. You can message us on WhatsApp to arrange a time."};
+  var T={"loc": "en-GB", "slotbar": "Chosen slot", "change": "Change", "conf_ref": "Booking reference", "fee": "Session fee", "feeval": "400 EGP", "via": "Pay by", "viaval": "InstaPay or Vodafone Cash", "num": "Payment number", "nx": ["Send the transfer screenshot and any test results in the same thread you used.", "Wait for the confirmation reply from the specialist on WhatsApp or email.", "After confirmation the video or phone call takes place, then you receive the written plan, then regular follow-up."], "dlname": "booking-details-", "subj": "Booking request — Diet Core — ", "hsent":"Your request has been sent","lsent":"Waiting for the specialist to confirm. She will check the transfer and reply to your message with the appointment confirmation.","hready":"Your request is ready to send","lready":"Press one of the two buttons in the payment step to send it on WhatsApp or by email. Nothing reaches us before that.","copied": "Copied", "cpd": "Details copied", "pickdate": "Choose a date first.", "noneslots": "No slots on this day.", "req": "This field is required.", "phoneerr": "That mobile number does not look right.", "emailerr": "That email does not look right.", "empty": "No slots are available right now. You can message us on WhatsApp to arrange a time."};
   var slots=window.dcSlots(), datesEl=document.getElementById('dates'), timesEl=document.getElementById('times'),
       e1=document.getElementById('e1'), slotbar=document.getElementById('slotbar'), stepsEl=document.getElementById('steps'),
       refEl=document.getElementById('ref'), cur=null, ref='', day=null;
-  var TO='dramiraabdallah.nutrition@gmail.com';
+  var TO='dramiraabdallah.nutrition@gmail.com'; var sent=false;
   var panes=[document.getElementById('s1'),document.getElementById('s2'),document.getElementById('s3'),document.getElementById('s4')];
   var stepLis=stepsEl.querySelectorAll('li');
   function v(id){var e=document.getElementById(id);return e?e.value.trim():'';}
@@ -253,12 +254,15 @@ body{background-image:url(../logo-mark-wm.png);background-repeat:repeat-y;backgr
   function collect(){
     return 'New booking request — Diet Core\nBooking reference: '+ref+'\nSlot: '+window.dcFmtSlot(cur.t)+'\n\nName: '+v('nm')+'\nAge: '+v('ag')+'\nMobile: '+v('ph')+(v('em')?('\nEmail: '+v('em')):'')+'\nCity or country: '+v('ct')+'\nCondition or complaint: '+v('cc')+(v('nt')?('\nNotes and test results: '+v('nt')):'')+'\n\nSession fee: 400 EGP via InstaPay or Vodafone Cash — transfer screenshot and any test results in the same thread.';
   }
-  document.getElementById('send').onclick=function(){window.open('https://wa.me/'+window.DC.wa+'?text='+encodeURIComponent(collect()),'_blank');};
+  document.getElementById('send').onclick=function(){sent=true;window.open('https://wa.me/'+window.DC.wa+'?text='+encodeURIComponent(collect()),'_blank');};
   document.getElementById('mail').onclick=function(){
+    sent=true;
     var body=collect().replace(/\n/g,'\r\n');
     window.location.href='mailto:'+TO+'?subject='+encodeURIComponent(T.subj+ref)+'&body='+encodeURIComponent(body);
   };
   document.getElementById('n3').onclick=function(){
+    document.getElementById('h4').textContent=sent?T.hsent:T.hready;
+    document.getElementById('l4').textContent=sent?T.lsent:T.lready;
     document.getElementById('cslot').textContent=window.dcFmtSlot(cur.t);
     document.getElementById('cref').textContent=ref;go(3);
   };

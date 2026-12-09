@@ -112,6 +112,7 @@ body{background-image:url(../logo-mark-wm.png);background-repeat:repeat-y;backgr
 .sched .fld.bad .errm{display:block}
 .sched .nav{display:flex;gap:10px;margin:18px 0 0;flex-wrap:wrap}
 .sched .nav .btn{flex:1 1 160px;text-align:center;border:0;font:inherit;font-weight:700;cursor:pointer}
+.sched .backlink{display:inline-block;margin:14px 0 0;color:#6d7a73;font-size:13.5px;font-weight:700;text-decoration:underline;cursor:pointer}
 .sched .btn.ghost{background:#fff;color:#22332d;border:2px solid #ddd2bd;box-shadow:none}
 .sched .paybig{font-size:26px;font-weight:700;color:#5f8a3f;letter-spacing:1px;direction:ltr;text-align:start}
 .sched .copyb{border:1px solid #C17D45;background:#fff;color:#22332d;border-radius:8px;padding:5px 10px;font:inherit;font-size:12.5px;font-weight:700;cursor:pointer}
@@ -153,11 +154,11 @@ body{background-image:url(../logo-mark-wm.png);background-repeat:repeat-y;backgr
     <div class="payrow ref"><span>رقم الحجز</span><b id="ref" class="paybig" dir="ltr">—</b></div>
   </div>
   <div class="sendrow"><button id="send" class="btn" type="button">إرسال على الواتساب</button><button id="mail" class="btn mail" type="button">إرسال بالإيميل</button></div>
-  <div class="nav"><button id="b3" class="btn ghost" type="button">رجوع</button><button id="n3" class="btn" type="button">أرسلت، عرض التأكيد</button></div>
+  <div class="nav"><a id="b3" class="backlink">رجوع</a><button id="n3" class="btn" type="button">عرض التأكيد</button></div>
   <p class="hint">نحتاج هذه البيانات لتجهيز ملف الجلسة. الموقع لا يحفظها ولا يرسلها لأي جهة؛ تنتقل في رسالة الواتساب أو الإيميل فقط.</p>
 </div>
 <div id="s4" class="pane" hidden>
-  <h2>تم إرسال طلبكم</h2><p class="lead">بانتظار تأكيد الدكتور. سنراجع التحويل ونرد على رسالتكم بتأكيد الموعد.</p>
+  <h2 id="h4">تم إرسال طلبكم</h2><p class="lead" id="l4">بانتظار تأكيد الدكتور. سنراجع التحويل ونرد على رسالتكم بتأكيد الموعد.</p>
   <div class="conf">
     <div class="r"><span>الموعد</span><b id="cslot">—</b></div>
     <div class="r"><span>رقم الحجز</span><b id="cref" dir="ltr">—</b></div>
@@ -171,11 +172,11 @@ body{background-image:url(../logo-mark-wm.png);background-repeat:repeat-y;backgr
 </div></section>
 <script src="slots.js"></script><script>
 (function(){
-  var T={"loc": "ar-EG", "slotbar": "الموعد المختار", "change": "تغيير", "conf_ref": "رقم الحجز", "fee": "قيمة الجلسة", "feeval": "٤٠٠ جنيه مصري", "via": "الدفع عبر", "viaval": "إنستاباي أو فودافون كاش", "num": "رقم الدفع", "nx": ["أرسلوا صورة التحويل وأي تحاليل في نفس المحادثة التي استخدمتموها.", "انتظروا رد التأكيد من الدكتور على الواتساب أو الإيميل.", "بعد التأكيد تُعقد المكالمة عبر الفيديو أو الهاتف، ثم تُرسل الخطة المكتوبة، ثم المتابعة الدورية."], "dlname": "booking-details-", "subj": "طلب حجز — دايت كور — ", "copied": "تم النسخ", "cpd": "تم نسخ التفاصيل", "pickdate": "اختاروا التاريخ أولًا.", "noneslots": "لا توجد مواعيد في هذا اليوم.", "req": "هذا الحقل مطلوب.", "phoneerr": "رقم الموبايل غير صحيح.", "emailerr": "البريد الإلكتروني غير صحيح.", "empty": "لا توجد مواعيد متاحة حاليًا. يمكنكم التواصل عبر الواتساب لتحديد موعد."};
+  var T={"loc": "ar-EG", "slotbar": "الموعد المختار", "change": "تغيير", "conf_ref": "رقم الحجز", "fee": "قيمة الجلسة", "feeval": "٤٠٠ جنيه مصري", "via": "الدفع عبر", "viaval": "إنستاباي أو فودافون كاش", "num": "رقم الدفع", "nx": ["أرسلوا صورة التحويل وأي تحاليل في نفس المحادثة التي استخدمتموها.", "انتظروا رد التأكيد من الدكتور على الواتساب أو الإيميل.", "بعد التأكيد تُعقد المكالمة عبر الفيديو أو الهاتف، ثم تُرسل الخطة المكتوبة، ثم المتابعة الدورية."], "dlname": "booking-details-", "subj": "طلب حجز — دايت كور — ", "hsent":"تم إرسال طلبكم","lsent":"بانتظار تأكيد الدكتور. سنراجع التحويل ونرد على رسالتكم بتأكيد الموعد.","hready":"طلبكم جاهز للإرسال","lready":"اضغطوا على أحد الزرين في خطوة الدفع لإرسال الطلب على الواتساب أو بالإيميل. لا يصل إلينا شيء قبل ذلك.","copied": "تم النسخ", "cpd": "تم نسخ التفاصيل", "pickdate": "اختاروا التاريخ أولًا.", "noneslots": "لا توجد مواعيد في هذا اليوم.", "req": "هذا الحقل مطلوب.", "phoneerr": "رقم الموبايل غير صحيح.", "emailerr": "البريد الإلكتروني غير صحيح.", "empty": "لا توجد مواعيد متاحة حاليًا. يمكنكم التواصل عبر الواتساب لتحديد موعد."};
   var slots=window.dcSlots(), datesEl=document.getElementById('dates'), timesEl=document.getElementById('times'),
       e1=document.getElementById('e1'), slotbar=document.getElementById('slotbar'), stepsEl=document.getElementById('steps'),
       refEl=document.getElementById('ref'), cur=null, ref='', day=null;
-  var TO='dramiraabdallah.nutrition@gmail.com';
+  var TO='dramiraabdallah.nutrition@gmail.com'; var sent=false;
   var panes=[document.getElementById('s1'),document.getElementById('s2'),document.getElementById('s3'),document.getElementById('s4')];
   var stepLis=stepsEl.querySelectorAll('li');
   function v(id){var e=document.getElementById(id);return e?e.value.trim():'';}
@@ -237,12 +238,15 @@ body{background-image:url(../logo-mark-wm.png);background-repeat:repeat-y;backgr
   function collect(){
     return 'طلب حجز جديد — دايت كور\nرقم الحجز: '+ref+'\nالموعد: '+window.dcFmtSlot(cur.t)+'\n\nالاسم: '+v('nm')+'\nالسن: '+v('ag')+'\nالموبايل: '+v('ph')+(v('em')?('\nالبريد الإلكتروني: '+v('em')):'')+'\nالمدينة أو الدولة: '+v('ct')+'\nالحالة أو الشكوى: '+v('cc')+(v('nt')?('\nملاحظات وتحاليل: '+v('nt')):'')+'\n\nقيمة الجلسة: ٤٠٠ جنيه مصري عبر إنستاباي أو فودافون كاش — صورة التحويل وأي تحاليل في نفس المحادثة.';
   }
-  document.getElementById('send').onclick=function(){window.open('https://wa.me/'+window.DC.wa+'?text='+encodeURIComponent(collect()),'_blank');};
+  document.getElementById('send').onclick=function(){sent=true;window.open('https://wa.me/'+window.DC.wa+'?text='+encodeURIComponent(collect()),'_blank');};
   document.getElementById('mail').onclick=function(){
+    sent=true;
     var body=collect().replace(/\n/g,'\r\n');
     window.location.href='mailto:'+TO+'?subject='+encodeURIComponent(T.subj+ref)+'&body='+encodeURIComponent(body);
   };
   document.getElementById('n3').onclick=function(){
+    document.getElementById('h4').textContent=sent?T.hsent:T.hready;
+    document.getElementById('l4').textContent=sent?T.lsent:T.lready;
     document.getElementById('cslot').textContent=window.dcFmtSlot(cur.t);
     document.getElementById('cref').textContent=ref;go(3);
   };
