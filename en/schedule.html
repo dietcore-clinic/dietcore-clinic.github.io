@@ -313,7 +313,7 @@ body{background-image:url(../logo-mark-wm.png);background-repeat:repeat-y;backgr
   function go(n){
     panes.forEach(function(p,i){p.hidden=(i!==n);});
     curStep=n; if(n>reached)reached=n; paintSteps();
-    if(n>0&&cur){slotbar.hidden=false;slotbar.innerHTML='<span>'+T.slotbar+': <b>'+window.dcFmtSlot(cur.t)+'</b></span><a id="chg">'+T.change+'</a>';
+    if(n>0&&cur){slotbar.hidden=false;slotbar.innerHTML='<span>'+T.slotbar+': <b>'+window.dcFmtSlot(cur.t).replace(' \u2014 ',' \u2014\u00a0')+'</b></span><a id="chg">'+T.change+'</a>';
       document.getElementById('chg').onclick=function(){go(0);};}
     window.scrollTo({top:Math.max(0,stepsEl.getBoundingClientRect().top+window.scrollY-70),behavior:'smooth'});
   }
