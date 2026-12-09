@@ -93,95 +93,192 @@ body{font-family:var(--bf)}/*mfix-2026-12-09*/@media(max-width:900px){header{pos
 </style><style>/* watermark 2026-12-09 */
 body{background-image:url(../logo-mark-wm.png);background-repeat:repeat-y;background-position:center 40px;background-size:min(520px,86vw) auto}
 @media(max-width:700px){body{background-position:center 24px;background-size:88vw auto}}
-</style></head><body class="schedp">
+</style><style>
+/* wizard 2026-12-09 */
+.sched .steps{display:flex;gap:6px;list-style:none;padding:0;margin:0 0 18px;flex-wrap:wrap}
+.sched .steps li{display:flex;align-items:center;gap:7px;font-size:13px;font-weight:700;color:#9aa6a0;background:#fff;border:1px solid #eadfc9;border-radius:999px;padding:6px 12px}
+.sched .steps li b{display:inline-flex;align-items:center;justify-content:center;width:20px;height:20px;border-radius:50%;background:#e8e2d4;color:#6d7a73;font-size:12px}
+.sched .steps li.on{color:#22332d;border-color:#5f8a3f}
+.sched .steps li.on b{background:#5f8a3f;color:#fff}
+.sched .steps li.done b{background:#5f8a3f;color:#fff}
+.sched .slotbar{background:#f3f8fb;border:1px solid #cfe1ea;border-radius:12px;padding:10px 14px;font-size:14.5px;font-weight:700;color:#22332d;display:flex;justify-content:space-between;gap:10px;align-items:center;margin:0 0 16px}
+.sched .slotbar a{color:#5f8a3f;font-weight:700;text-decoration:underline;font-size:13.5px;cursor:pointer}
+.sched .pane{background:#fff;border:1px solid #eadfc9;border-radius:16px;padding:20px 18px;box-shadow:0 10px 26px #22332d10}
+.sched .pane h2{margin:0 0 6px;font-size:21px}
+.sched .pane .lead{margin:0 0 16px;font-size:14.5px;color:#6d7a73;line-height:1.8}
+.sched .dates{display:flex;gap:8px;overflow-x:auto;padding:2px 0 10px;scrollbar-width:none}
+.sched .dates::-webkit-scrollbar{display:none}
+.sched .date{flex:0 0 auto;width:62px;padding:9px 4px;border:1px solid #ddd2bd;background:#fbf7ef;border-radius:12px;text-align:center;cursor:pointer;font:inherit;color:#2F3D38}
+.sched .date small{display:block;font-size:11.5px;color:#7b8981}
+.sched .date b{display:block;font-size:19px;line-height:1.2;color:#22332d}
+.sched .date.on{background:#22332d;border-color:#22332d}
+.sched .date.on b,.sched .date.on small{color:#fff}
+.sched .times{display:grid;grid-template-columns:repeat(auto-fill,minmax(92px,1fr));gap:8px;margin:6px 0 0}
+.sched .time{border:1px solid #ddd2bd;background:#fff;border-radius:10px;padding:11px 6px;font:inherit;font-size:14.5px;font-weight:700;color:#2F3D38;cursor:pointer}
+.sched .time:hover{border-color:#C17D45}
+.sched .time.on{background:#5f8a3f;border-color:#5f8a3f;color:#fff}
+.sched .fld{margin:0 0 14px}
+.sched .fld label{display:block;font-weight:700;color:#22332d;font-size:14.5px;margin:0 0 5px}
+.sched .fld .hlp{display:block;font-size:12.5px;color:#8b968f;margin:5px 0 0;line-height:1.6}
+.sched .fld .errm{display:none;font-size:12.5px;color:#b4472f;font-weight:700;margin:5px 0 0}
+.sched .fld.bad input,.sched .fld.bad textarea{border-color:#d06a52;background:#fff7f5}
+.sched .fld.bad .errm{display:block}
+.sched .nav{display:flex;gap:10px;margin:18px 0 0;flex-wrap:wrap}
+.sched .nav .btn{flex:1 1 160px;text-align:center;border:0;font:inherit;font-weight:700;cursor:pointer}
+.sched .btn.ghost{background:#fff;color:#22332d;border:2px solid #ddd2bd;box-shadow:none}
+.sched .paybig{font-size:26px;font-weight:700;color:#5f8a3f;letter-spacing:1px;direction:ltr;text-align:start}
+.sched .copyb{border:1px solid #C17D45;background:#fff;color:#22332d;border-radius:8px;padding:5px 10px;font:inherit;font-size:12.5px;font-weight:700;cursor:pointer}
+.sched .conf{border:1px solid #eadfc9;border-radius:14px;overflow:hidden;margin:0 0 16px}
+.sched .conf .r{display:flex;justify-content:space-between;gap:12px;padding:11px 14px;font-size:14.5px;border-bottom:1px solid #f0e8d8}
+.sched .conf .r:last-child{border-bottom:0}
+.sched .conf .r span{color:#7b8981}
+.sched .conf .r b{color:#22332d}
+.sched .nxt{list-style:none;padding:0;margin:0 0 4px}
+.sched .nxt li{position:relative;padding-inline-start:26px;margin:8px 0;font-size:14.5px}
+.sched .nxt li:before{content:counter(li);counter-increment:li;position:absolute;inset-inline-start:0;top:1px;width:18px;height:18px;border-radius:50%;background:#5f8a3f;color:#fff;font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center}
+.sched .nxt{counter-reset:li}
+.sched .toast{position:fixed;inset-inline:0;bottom:18px;margin:auto;width:max-content;background:#22332d;color:#fff;padding:9px 16px;border-radius:999px;font-size:13.5px;font-weight:700;opacity:0;pointer-events:none;transition:opacity .2s}
+.sched .toast.on{opacity:1}
+</style><style>/* hero tighten 2026-12-09 */.page{padding:26px 0 22px}.page h1{font-size:34px}@media(max-width:600px){.page{padding:22px 0 18px}.page h1{font-size:29px}}</style></head><body class="schedp">
 <div class="lg"><div class="w"><a class="" href="../ar/book.html">العربية</a>/<a class="on" href="../en/book.html">English</a></div></div>
 <div class="top"><div class="w"><div class="s"><span><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15 15 0 006.6 6.6l2.2-2.2a1 1 0 011-.25 11 11 0 003.5.56 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.2.2 2.4.56 3.5a1 1 0 01-.25 1z"/></svg><span dir="ltr">+20 106 472 9530</span></span><span><svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 00-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 00-7-7zm0 9.5A2.5 2.5 0 1112 6.5a2.5 2.5 0 010 5z"/></svg>Online consultations for all Arab countries</span></div><span>Dr. Amira Abdallah </span></div></div>
 <header><div class="hd"><a class="lo" href="index.html"><img src="../logo-mark.png" alt="" decoding="async"><span class="br"><b>Diet Core</b><small>Therapeutic Nutrition Specialist for Obesity and Underweight</small></span></a><nav><a href="index.html" class="">Home</a><a href="about.html" class="">About Dr. Amira Abdallah</a><a href="conditions.html" class="">Conditions</a><a href="services.html" class="">Services</a><a href="articles.html" class="">Articles</a><a href="contact.html" class="">Contact</a></nav><a class="pill" href="book.html">Booking & Inquiries via WhatsApp</a></div></header>
 <div class="mnav"><div class="w"><a href="index.html" class="">Home</a><a href="about.html" class="">About Dr. Amira Abdallah</a><a href="conditions.html" class="">Conditions</a><a href="services.html" class="">Services</a><a href="articles.html" class="">Articles</a><a href="contact.html" class="">Contact</a></div></div><script>(function(){var r=document.querySelector('.mnav .w'),a=document.querySelector('.mnav a.on');if(!r||!a)return;var rr=r.getBoundingClientRect();if(!rr.width)return;var ar=a.getBoundingClientRect();r.scrollLeft+=(ar.left-rr.left)-(rr.width-ar.width)/2;})();</script>
 <div class="page"><div class="w"><h1>Available slots</h1></div></div>
-<section class="sched"><div class="w" style="max-width:940px">
-<p style="font-size:18px">Choose a slot from the times below, then register your details and pay the session fee, and send the transfer screenshot with your booking reference on WhatsApp. All times are Cairo time.</p><div class="c sum"><h2 style="margin-top:0;font-size:21px">Booking summary</h2><ul class="chk" style="margin:10px 0 0"><li>Session fee: <b>400 EGP</b>.</li><li>Pay by InstaPay or Vodafone Cash to <span dir="ltr">01064729530</span>.</li><li>The slot is held provisionally until the specialist confirms it, and is fixed once she replies on WhatsApp.</li></ul></div>
-<div id="days" class="days"></div>
-<div id="box" class="c book" hidden>
-  <h2 style="margin-top:0;font-size:21px"><span class="stepn">1</span>Registration step</h2>
-  <p id="chosen" class="chosen"></p>
-  <label>Full name<input id="nm" type="text" autocomplete="name"></label>
-  <label>Age<input id="ag" type="number" min="1" max="110" inputmode="numeric"></label>
-  <label>Mobile number<input id="ph" type="tel" inputmode="tel" autocomplete="tel"></label>
-  <label>Email (optional)<input id="em" type="email" inputmode="email" autocomplete="email"></label>
-  <label>City or country<input id="ct" type="text"></label>
-  <label>Condition or complaint<input id="cc" type="text"></label>
-  <label>Notes (optional): test results you already have<textarea id="nt" rows="3"></textarea></label>
-  <h2 style="margin-top:24px;font-size:21px"><span class="stepn">2</span>Payment step</h2>
+<section class="sched"><div class="w" style="max-width:760px">
+<ol class="steps" id="steps"><li class="on"><b>1</b><span>Slot</span></li><li><b>2</b><span>Your details</span></li><li><b>3</b><span>Payment</span></li><li><b>4</b><span>Confirmation</span></li></ol>
+<p id="slotbar" class="slotbar" hidden></p>
+<div id="s1" class="pane">
+  <h2>Choose date and time</h2><p class="lead">All times are Cairo time and the session lasts 30 minutes. Pick a day, then a time.</p>
+  <div id="dates" class="dates"></div>
+  <div id="times" class="times"></div>
+  <p id="e1" class="errm" style="display:none;color:#b4472f;font-weight:700;font-size:13px"></p>
+</div>
+<div id="s2" class="pane" hidden>
+  <h2>Your details</h2><p class="lead">We need these to prepare your session file. The website does not store them or send them anywhere; they travel only in the WhatsApp or email message.</p>
+  <div class="fld" id="f_nm"><label for="nm">Full name</label><input id="nm" type="text"><small class="hlp">As you would like the specialist to address you in the call.</small><small class="errm"></small></div><div class="fld" id="f_ag"><label for="ag">Age</label><input id="ag" type="number"><small class="hlp">In years.</small><small class="errm"></small></div><div class="fld" id="f_ph"><label for="ph">Mobile number</label><input id="ph" type="tel" dir="ltr"><small class="hlp">To contact you and confirm the appointment.</small><small class="errm"></small></div><div class="fld" id="f_em"><label for="em">Email (optional)</label><input id="em" type="email" dir="ltr"><small class="hlp">To send your session details if you wish.</small><small class="errm"></small></div><div class="fld" id="f_ct"><label for="ct">City or country</label><input id="ct" type="text"><small class="hlp">To know your local time when needed.</small><small class="errm"></small></div><div class="fld" id="f_cc"><label for="cc">Condition or complaint</label><input id="cc" type="text"><small class="hlp">One line is enough, for example: weight gain or insulin resistance.</small><small class="errm"></small></div><div class="fld" id="f_nt"><label for="nt">Notes (optional)</label><textarea id="nt" rows="3"></textarea><small class="hlp">Names of test results you already have; attach them in the chat afterwards.</small><small class="errm"></small></div>
+  <div class="nav"><button id="b2" class="btn ghost" type="button">Back</button><button id="n2" class="btn" type="button">Continue to payment</button></div>
+</div>
+<div id="s3" class="pane" hidden>
+  <h2>Payment</h2><p class="lead">Transfer the session fee by InstaPay or Vodafone Cash to the number below, then send the transfer screenshot with your booking reference.</p>
   <div class="pay">
     <div class="payrow"><span>Session fee</span><b>400 EGP</b></div>
     <div class="payrow"><span>Pay by</span><b>InstaPay or Vodafone Cash</b></div>
-    <div class="payrow"><span>Payment number</span><b dir="ltr">01064729530</b></div>
-    <div class="payrow ref"><span>Booking reference</span><b id="ref" dir="ltr">—</b></div>
+    <div class="payrow"><span>Payment number</span><b dir="ltr">01064729530</b><button id="cpn" class="copyb" type="button">Copy</button></div>
+    <div class="payrow ref"><span>Booking reference</span><b id="ref" class="paybig" dir="ltr">—</b></div>
   </div>
   <div class="sendrow"><button id="send" class="btn" type="button">Send on WhatsApp</button><button id="mail" class="btn mail" type="button">Send by email</button></div>
-  <p id="err"></p>
-  <p class="hint">The website stores no data and sends nothing to anyone. Everything you type travels only in the WhatsApp message or the email message. Attach the transfer screenshot and any test results in whichever channel you use.</p>
+  <div class="nav"><button id="b3" class="btn ghost" type="button">Back</button><button id="n3" class="btn" type="button">Sent, show confirmation</button></div>
+  <p class="hint">We need these to prepare your session file. The website does not store them or send them anywhere; they travel only in the WhatsApp or email message.</p>
 </div>
+<div id="s4" class="pane" hidden>
+  <h2>Your request has been sent</h2><p class="lead">Waiting for the specialist to confirm. She will check the transfer and reply to your message with the appointment confirmation.</p>
+  <div class="conf">
+    <div class="r"><span>Slot</span><b id="cslot">—</b></div>
+    <div class="r"><span>Booking reference</span><b id="cref" dir="ltr">—</b></div>
+    <div class="r"><span>Status</span><b>Awaiting the specialist confirmation</b></div>
+  </div>
+  <h3 style="font-size:16px;margin:0 0 6px">Next steps</h3>
+  <ol class="nxt"><li>Send the transfer screenshot and any test results in the same thread you used.</li><li>Wait for the confirmation reply from the specialist on WhatsApp or email.</li><li>After confirmation the video or phone call takes place, then you receive the written plan, then regular follow-up.</li></ol>
+  <div class="sendrow"><button id="cpd" class="btn mail" type="button">Copy the details</button><button id="dl" class="btn mail" type="button">Download the details</button></div>
+</div>
+<div id="toast" class="toast"></div>
 </div></section>
-<script src="slots.js"></script><script>(function(){
-  var list=window.dcSlots(), days=document.getElementById('days'), box=document.getElementById('box'),
-      chosen=document.getElementById('chosen'), nm=document.getElementById('nm'), ag=document.getElementById('ag'),
-      ph=document.getElementById('ph'), ct=document.getElementById('ct'), cc=document.getElementById('cc'),
-      nt=document.getElementById('nt'), refEl=document.getElementById('ref'), err=document.getElementById('err'),
-      cur=null, ref='';
+<script src="slots.js"></script><script>
+(function(){
+  var T={"loc": "en-GB", "slotbar": "Chosen slot", "change": "Change", "conf_ref": "Booking reference", "fee": "Session fee", "feeval": "400 EGP", "via": "Pay by", "viaval": "InstaPay or Vodafone Cash", "num": "Payment number", "nx": ["Send the transfer screenshot and any test results in the same thread you used.", "Wait for the confirmation reply from the specialist on WhatsApp or email.", "After confirmation the video or phone call takes place, then you receive the written plan, then regular follow-up."], "dlname": "booking-details-", "subj": "Booking request — Diet Core — ", "copied": "Copied", "cpd": "Details copied", "pickdate": "Choose a date first.", "noneslots": "No slots on this day.", "req": "This field is required.", "phoneerr": "That mobile number does not look right.", "emailerr": "That email does not look right.", "empty": "No slots are available right now. You can message us on WhatsApp to arrange a time."};
+  var slots=window.dcSlots(), datesEl=document.getElementById('dates'), timesEl=document.getElementById('times'),
+      e1=document.getElementById('e1'), slotbar=document.getElementById('slotbar'), stepsEl=document.getElementById('steps'),
+      refEl=document.getElementById('ref'), cur=null, ref='', day=null;
   var TO='dramiraabdallah.nutrition@gmail.com';
-  if(!list.length){days.innerHTML='<p class="empty">No slots are available right now. You can message us on WhatsApp to arrange a time.</p>';return;}
+  var panes=[document.getElementById('s1'),document.getElementById('s2'),document.getElementById('s3'),document.getElementById('s4')];
+  var stepLis=stepsEl.querySelectorAll('li');
+  function v(id){var e=document.getElementById(id);return e?e.value.trim():'';}
+  function go(n){
+    panes.forEach(function(p,i){p.hidden=(i!==n);});
+    [].forEach.call(stepLis,function(li,i){li.className=i<n?'done':(i===n?'on':'');});
+    if(n>0&&cur){slotbar.hidden=false;slotbar.innerHTML='<span>'+T.slotbar+': <b>'+window.dcFmtSlot(cur.t)+'</b></span><a id="chg">'+T.change+'</a>';
+      document.getElementById('chg').onclick=function(){go(0);};}
+    window.scrollTo({top:Math.max(0,stepsEl.getBoundingClientRect().top+window.scrollY-70),behavior:'smooth'});
+  }
   function pad(n){return (n<10?'0':'')+n;}
-  function mkRef(ms){
-    var q=window.dcParts(ms), chars='ABCDEFGHJKLMNPQRSTUVWXYZ23456789', code='', a=new Uint8Array(4), i;
-    if(window.crypto&&window.crypto.getRandomValues){window.crypto.getRandomValues(a);}
-    else{for(i=0;i<4;i++){a[i]=Math.floor(Math.random()*256);}}
-    for(i=0;i<4;i++){code+=chars.charAt(a[i]%chars.length);}
-    return 'DC-'+q.y+pad(q.mo)+pad(q.d)+'-'+code;
-  }
-  function collect(){
-    var n=nm.value.trim(), a=ag.value.trim(), p=ph.value.trim(), emv=document.getElementById('em').value.trim(),
-        c=ct.value.trim(), k=cc.value.trim(), note=nt.value.trim();
-    if(!cur){err.textContent='Choose a slot first.';return null;}
-    if(!n||!a||!p||!c||!k){err.textContent='Please complete your name, age, mobile number, city or country, and condition or complaint.';return null;}
-    err.textContent='';
-    return 'New booking request — Diet Core\nBooking reference: '+ref+'\nSlot: '+window.dcFmtSlot(cur.t)+'\n\nName: '+n+'\nAge: '+a+'\nMobile: '+p+(emv?('\nEmail: '+emv):'')+'\nCity or country: '+c+'\nCondition or complaint: '+k+(note?('\nNotes and test results: '+note):'')+'\n\nSession fee: 400 EGP via InstaPay or Vodafone Cash — transfer screenshot and any test results in the same thread.';
-  }
-  var groups=[];
-  list.forEach(function(s){var k=window.dcDayKey(s.t);
-    var last=groups[groups.length-1];
-    if(!last||last.k!==k){groups.push({k:k,s:[]});last=groups[groups.length-1];}
-    last.s.push(s);});
-  groups.forEach(function(g){
-    var c=document.createElement('div');c.className='day';
-    var full=window.dcFmtDay(g.s[0].t), wd=full.split(/[،,]/)[0], dm=full.split(/[،,]/).slice(1).join(',').trim();
-    c.innerHTML='<h3>'+wd+'</h3><small>'+dm+'</small><div class="chips"></div>';
-    var ch=c.querySelector('.chips');
-    g.s.forEach(function(s){
-      var b=document.createElement('button');b.type='button';b.className='chip';
-      b.textContent=window.dcFmtTime(s.t);
-      b.onclick=function(){
-        [].forEach.call(document.querySelectorAll('.chip'),function(x){x.classList.remove('on');});
-        b.classList.add('on');cur=s;ref=mkRef(s.t);
-        refEl.textContent=ref;
-        chosen.innerHTML='Chosen slot: <b>'+window.dcFmtSlot(s.t)+'</b>';
-        box.hidden=false;
-        box.scrollIntoView({behavior:'smooth',block:'center'});
-      };
-      ch.appendChild(b);
-    });
-    days.appendChild(c);
+  function mkRef(ms){var q=window.dcParts(ms),ch='ABCDEFGHJKLMNPQRSTUVWXYZ23456789',c='',a=new Uint8Array(4),i;
+    if(window.crypto&&window.crypto.getRandomValues){window.crypto.getRandomValues(a);}else{for(i=0;i<4;i++){a[i]=Math.floor(Math.random()*256);}}
+    for(i=0;i<4;i++){c+=ch.charAt(a[i]%ch.length);}
+    return 'DC-'+q.y+pad(q.mo)+pad(q.d)+'-'+c;}
+  if(!slots.length){document.getElementById('s1').innerHTML='<p class="empty">'+T.empty+'</p>';}
+  var days=[];
+  slots.forEach(function(s){var k=window.dcDayKey(s.t);var last=days[days.length-1];
+    if(!last||last.k!==k){days.push({k:k,s:[]});last=days[days.length-1];} last.s.push(s);});
+  days.forEach(function(d,i){
+    var b=document.createElement('button');b.type='button';b.className='date';
+    var p=window.dcParts(d.s[0].t), dt=new Date(d.s[0].t);
+    var wd=dt.toLocaleDateString(T.loc,{weekday:'short',timeZone:window.DC.tz});
+    b.innerHTML='<small>'+wd+'</small><b>'+p.d+'</b><small>'+dt.toLocaleDateString(T.loc,{month:'short',timeZone:window.DC.tz})+'</small>';
+    b.onclick=function(){[].forEach.call(datesEl.children,function(x){x.classList.remove('on');});b.classList.add('on');day=d;renderTimes();};
+    datesEl.appendChild(b);
+    if(i===0){b.classList.add('on');day=d;}
   });
-  document.getElementById('send').onclick=function(){
-    var msg=collect(); if(!msg) return;
-    window.open('https://wa.me/'+window.DC.wa+'?text='+encodeURIComponent(msg),'_blank');
+  function renderTimes(){
+    timesEl.innerHTML='';e1.style.display='none';
+    if(!day){timesEl.innerHTML='<p class="lead">'+T.pickdate+'</p>';return;}
+    if(!day.s.length){timesEl.innerHTML='<p class="lead">'+T.noneslots+'</p>';return;}
+    day.s.forEach(function(s){
+      var b=document.createElement('button');b.type='button';b.className='time';b.textContent=window.dcFmtTime(s.t);
+      b.onclick=function(){[].forEach.call(timesEl.children,function(x){x.classList.remove('on');});b.classList.add('on');
+        cur=s;ref=mkRef(s.t);refEl.textContent=ref;go(1);};
+      timesEl.appendChild(b);
+    });
+  }
+  renderTimes();
+  document.getElementById('b2').onclick=function(){go(0);};
+  document.getElementById('n2').onclick=function(){
+    var ok=true, first=null;
+    [['nm',1,0],['ag',1,0],['ph',1,1],['em',0,2],['ct',1,0],['cc',1,0]].forEach(function(c){
+      var id=c[0], req=c[1], kind=c[2], fld=document.getElementById('f_'+id), val=v(id), bad=false;
+      if(req&&!val) bad=true;
+      if(val&&kind===1&&!/^[0-9+\-\s()]{6,20}$/.test(val)) bad=true;
+      if(val&&kind===2&&!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(val)) bad=true;
+      fld.className='fld'+(bad?' bad':'');
+      var em=fld.querySelector('.errm');
+      em.textContent = bad ? (kind===1?T.phoneerr:(kind===2?T.emailerr:T.req)) : '';
+      if(bad&&!first){first=fld;}
+      if(bad) ok=false;
+    });
+    if(!ok){first.querySelector('input,textarea').focus();return;}
+    go(2);
   };
+  document.getElementById('b3').onclick=function(){go(1);};
+  function collect(){
+    return 'New booking request — Diet Core\nBooking reference: '+ref+'\nSlot: '+window.dcFmtSlot(cur.t)+'\n\nName: '+v('nm')+'\nAge: '+v('ag')+'\nMobile: '+v('ph')+(v('em')?('\nEmail: '+v('em')):'')+'\nCity or country: '+v('ct')+'\nCondition or complaint: '+v('cc')+(v('nt')?('\nNotes and test results: '+v('nt')):'')+'\n\nSession fee: 400 EGP via InstaPay or Vodafone Cash — transfer screenshot and any test results in the same thread.';
+  }
+  document.getElementById('send').onclick=function(){window.open('https://wa.me/'+window.DC.wa+'?text='+encodeURIComponent(collect()),'_blank');};
   document.getElementById('mail').onclick=function(){
-    var msg=collect(); if(!msg) return;
-    var body=msg.replace(/\n/g,'\r\n');
-    window.location.href='mailto:'+TO+'?subject='+encodeURIComponent('Booking request — Diet Core — '+ref)+'&body='+encodeURIComponent(body);
+    var body=collect().replace(/\n/g,'\r\n');
+    window.location.href='mailto:'+TO+'?subject='+encodeURIComponent(T.subj+ref)+'&body='+encodeURIComponent(body);
   };
-})();</script>
-<section class="cta"><div class="w"><h2>Booking & Inquiries via WhatsApp</h2><a class="pill" href="https://wa.me/201064729530?text=Hello%20Dr.%20Amira%2C%20I%20would%20like%20to%20enquire%20about%20an%20online%20therapeutic%20nutrition%20consultation.">WhatsApp</a></div></section>
+  document.getElementById('n3').onclick=function(){
+    document.getElementById('cslot').textContent=window.dcFmtSlot(cur.t);
+    document.getElementById('cref').textContent=ref;go(3);
+  };
+  document.getElementById('cpn').onclick=function(){
+    try{navigator.clipboard.writeText('01064729530');}catch(e){}
+    toast(T.copied);
+  };
+  var toastT;
+  function toast(m){var el=document.getElementById('toast');el.textContent=m;el.className='toast on';clearTimeout(toastT);toastT=setTimeout(function(){el.className='toast';},1600);}
+  function details(){
+    return T.slotbar+': '+window.dcFmtSlot(cur.t)+'\n'+T.conf_ref+': '+ref+'\n'+T.fee+': '+T.feeval+'\n'+T.via+': '+T.viaval+'\n'+T.num+': 01064729530\n\n'+T.nx.join('\n');
+  }
+  document.getElementById('cpd').onclick=function(){
+    try{navigator.clipboard.writeText(details());}catch(e){}
+    toast(T.cpd);
+  };
+  document.getElementById('dl').onclick=function(){
+    var b=new Blob([details()],{type:'text/plain;charset=utf-8'}), a=document.createElement('a');
+    a.href=URL.createObjectURL(b); a.download=T.dlname+ref+'.txt'; document.body.appendChild(a); a.click(); a.remove();
+  };
+  [].forEach.call(stepLis,function(li,i){li.onclick=function(){ if(i<2||ref){ go(i===0?0:(i===1?1:(i===2?2:3))); } };});
+})();
+</script><section class="cta"><div class="w"><h2>Booking & Inquiries via WhatsApp</h2><a class="pill" href="https://wa.me/201064729530?text=Hello%20Dr.%20Amira%2C%20I%20would%20like%20to%20enquire%20about%20an%20online%20therapeutic%20nutrition%20consultation.">WhatsApp</a></div></section>
 <footer><div class="w"><img class="fl" src="../logo-mark.png" alt="" loading="lazy" decoding="async">For general awareness only. It does not replace a consultation with a therapeutic nutrition specialist. Your own plan is set by the specialist during follow-up.<br><div class="soc"><a class="sic" href="https://www.facebook.com/share/1CDuKBshPW/" aria-label="Facebook" title="Facebook"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path fill="currentColor" d="M13.6 21v-7.4h2.5l.4-2.9h-2.9V8.9c0-.84.23-1.41 1.44-1.41h1.55V4.9c-.27-.04-1.19-.11-2.26-.11-2.24 0-3.77 1.36-3.77 3.87v2.05H8v2.9h2.55V21h3.05z"/></svg></a><a class="sic" href="https://www.instagram.com/dr.amiraabdallah" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><rect x="3.2" y="3.2" width="17.6" height="17.6" rx="5" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="12" r="4.1" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="17.1" cy="6.9" r="1.15" fill="currentColor"/></svg></a><a class="sic" href="https://www.tiktok.com/@dr.amiraabdallah88" aria-label="TikTok" title="TikTok"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path fill="currentColor" d="M16.7 3h-2.9v12.1c0 1.5-.85 2.5-2.25 2.5a2.2 2.2 0 0 1-2.25-2.2c0-1.4 1.1-2.35 2.7-2.1V10.4c-3-.28-5.2 1.8-5.2 4.9 0 2.7 2 4.7 4.75 4.7 2.8 0 5.05-2.1 5.05-5.3v-5.1c1 .8 2.2 1.25 3.4 1.3V8.2c-1.85-.25-3.2-1.7-3.3-3.6V3z"/></svg></a></div><p style="margin:10px 0 0;font-size:13.5px"><a href="privacy.html" style="border-bottom:1px solid #C17D45;padding-bottom:1px">Privacy Policy</a><span style="opacity:.55"> · </span><a href="faq.html" style="border-bottom:1px solid #C17D45;padding-bottom:1px">FAQ</a></p>© Diet Core</div></footer><a class="wab" href="https://wa.me/201064729530?text=Hello%20Dr.%20Amira%2C%20I%20would%20like%20to%20enquire%20about%20an%20online%20therapeutic%20nutrition%20consultation." aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 00-8.6 15L2 22l5.2-1.4A10 10 0 1012 2zm5.200 14.200c-.2.6-1.300 1.200-1.800 1.200-.5.1-1 .2-3.300-.7-2.800-1.200-4.500-4-4.700-4.200-.1-.2-1.100-1.500-1.100-2.800s.7-2 1-2.300c.2-.3.600-.3.800-.3h.6c.2 0 .4 0 .6.500l.8 2c.1.2.1.4 0 .6l-.4.600c-.2.200-.3.300-.1.600.2.300.8 1.300 1.700 2.100 1.100 1 2.100 1.300 2.400 1.500.3.100.4.100.6-.1l.8-1c.2-.3.400-.2.700-.1l1.900.9c.3.100.5.200.6.300.1.200.1.800-.1 1.400z"/></svg></a></body></html>
