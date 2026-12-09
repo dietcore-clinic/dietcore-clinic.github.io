@@ -39,7 +39,11 @@ ul{padding-inline-start:22px}.ab{display:flex;gap:30px;align-items:flex-start;fl
 
 
 @media(max-width:600px){.top{font-size:12.5px;padding:9px 0}.top .s{gap:10px;flex-wrap:wrap;justify-content:center}.top span[dir="ltr"]{white-space:nowrap}.hd{flex-wrap:wrap;padding:8px 14px;gap:10px}.hd .pill{flex:1 1 auto;text-align:center;font-size:12.5px;padding:10px 14px}.br small{max-width:190px}}@media(max-width:900px){.hero .w,.split .w{grid-template-columns:1fr}.feats .g4{grid-template-columns:1fr 1fr}nav{display:none}.mnav{display:block;background:#fff;border-bottom:1px solid #eadfc9;position:sticky;top:0;z-index:25;box-shadow:0 2px 8px #22332d0f}.hero h1{font-size:38px}.hero .side img{position:static;opacity:.9;height:300px;mask-image:none;-webkit-mask-image:none}.hd{justify-content:space-between}}
-body{font-family:var(--bf)}/*mfix-2026-12-09*/@media(max-width:900px){header{position:static!important}.mnav{position:static!important}}</style><style>/* watermark 2026-12-09 */
+body{font-family:var(--bf)}/*mfix-2026-12-09*/@media(max-width:900px){header{position:static!important}.mnav{position:static!important}}/* cta-override */
+section.cta .w h2:after,section.endcta .w h2:after{display:none}
+section.cta .w > p:first-of-type,section.endcta .w > p:first-of-type{font-size:inherit;color:inherit}
+section.cta .w h2,section.endcta .w h2{margin-top:0}
+</style><style>/* watermark 2026-12-09 */
 body{background-image:url(../logo-mark-wm.png);background-repeat:repeat-y;background-position:center 40px;background-size:min(520px,86vw) auto}
 @media(max-width:700px){body{background-position:center 24px;background-size:88vw auto}}
 </style><style>/* hero tighten 2026-12-09 */.page{padding:26px 0 22px}.page h1{font-size:34px}@media(max-width:600px){.page{padding:22px 0 18px}.page h1{font-size:29px}}</style>
@@ -85,35 +89,35 @@ body{background-image:url(../logo-mark-wm.png);background-repeat:repeat-y;backgr
 .page{padding:30px 0 26px}
 .page h1{font-size:33px;line-height:1.4}
 .page .crumb{margin:0 0 12px}
-main > section{padding:38px 0}
-main > section:first-child{padding-top:44px}
-main > section > .w > h2:first-child,main > section > .w > p:first-child{margin-top:0}
-main .w h2{font-size:27px;line-height:1.45;margin:34px 0 12px;color:var(--navy)}
-main .w h2:after{content:'';display:block;width:46px;height:3px;background:var(--gold);margin-top:10px;border-radius:2px}
-main .w h3{font-size:19.5px;line-height:1.6;margin:26px 0 8px;color:var(--navy);font-weight:700}
-main .w p{margin:0 0 14px}
-main .w > p:first-of-type{font-size:19px;line-height:1.95;color:#3f4d46}
-main .w ul,main .w ol{margin:0 0 16px;padding-inline-start:24px}
-main .w li{margin:7px 0}
-main .w ul li::marker{color:var(--gold)}
-main .w a{color:#8a6a4a;text-decoration:underline;text-underline-offset:3px}
-main .w a.btn,main .w a.pill{text-decoration:none;color:#fff}
-main .w table{width:100%;border-collapse:collapse;margin:0 0 18px;font-size:15.5px}
-main .w th,main .w td{border:1px solid #e6ddcb;padding:10px 12px;text-align:start;vertical-align:top}
-main .w th{background:#f6f1e6;color:var(--navy);font-weight:700}
-main .w strong,main .w b{color:var(--navy)}
-main .w .ph{background:#fdf8ee;border:1px solid #eadfc9;border-inline-start:4px solid var(--gold);border-radius:14px;padding:16px 18px;margin:24px 0;font-size:15.5px;line-height:1.9;color:#4a5a53;box-shadow:0 8px 22px #22332d0a}
-main .w .ph b{display:block;color:var(--navy);margin-bottom:4px}
-main .w .ph a{display:inline-block;margin-top:10px;background:var(--navy);color:#fff;text-decoration:none;font-weight:700;font-size:13.5px;padding:10px 20px;border-radius:40px}
-main .w .ph a:hover{background:var(--dg)}
+section{padding:38px 0}
+section:first-child{padding-top:44px}
+section > .w > h2:first-child,section > .w > p:first-child{margin-top:0}
+section .w h2{font-size:27px;line-height:1.45;margin:34px 0 12px;color:var(--navy)}
+section .w h2:after{content:'';display:block;width:46px;height:3px;background:var(--gold);margin-top:10px;border-radius:2px}
+section .w h3{font-size:19.5px;line-height:1.6;margin:26px 0 8px;color:var(--navy);font-weight:700}
+section .w p{margin:0 0 14px}
+section .w > p:first-of-type{font-size:19px;line-height:1.95;color:#3f4d46}
+section .w ul,section .w ol{margin:0 0 16px;padding-inline-start:24px}
+section .w li{margin:7px 0}
+section .w ul li::marker{color:var(--gold)}
+section .w a{color:#8a6a4a;text-decoration:underline;text-underline-offset:3px}
+section .w a.btn,section .w a.pill{text-decoration:none;color:#fff}
+section .w table{width:100%;border-collapse:collapse;margin:0 0 18px;font-size:15.5px}
+section .w th,section .w td{border:1px solid #e6ddcb;padding:10px 12px;text-align:start;vertical-align:top}
+section .w th{background:#f6f1e6;color:var(--navy);font-weight:700}
+section .w strong,section .w b{color:var(--navy)}
+section .w .ph{background:#fdf8ee;border:1px solid #eadfc9;border-inline-start:4px solid var(--gold);border-radius:14px;padding:16px 18px;margin:24px 0;font-size:15.5px;line-height:1.9;color:#4a5a53;box-shadow:0 8px 22px #22332d0a}
+section .w .ph b{display:block;color:var(--navy);margin-bottom:4px}
+section .w .ph a{display:inline-block;margin-top:10px;background:var(--navy);color:#fff;text-decoration:none;font-weight:700;font-size:13.5px;padding:10px 20px;border-radius:40px}
+section .w .ph a:hover{background:var(--dg)}
 @media(max-width:700px){
   .page{padding:24px 0 20px}
   .page h1{font-size:25px;line-height:1.45}
-  main > section{padding:30px 0}
-  main .w h2{font-size:22.5px;margin:28px 0 10px}
-  main .w h3{font-size:18px;margin:22px 0 7px}
-  main .w > p:first-of-type{font-size:17.5px}
-  main .w .ph{padding:14px 15px;font-size:14.8px;margin:20px 0}
+  section{padding:30px 0}
+  section .w h2{font-size:22.5px;margin:28px 0 10px}
+  section .w h3{font-size:18px;margin:22px 0 7px}
+  section .w > p:first-of-type{font-size:17.5px}
+  section .w .ph{padding:14px 15px;font-size:14.8px;margin:20px 0}
 }
 </style>
 </head><body><div class="lg"><div class="w"><a class="on" href="../ar/service-nutrition-guidance.html">العربية</a>/<a class="" href="../en/service-nutrition-guidance.html">English</a></div></div>
