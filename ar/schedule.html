@@ -144,7 +144,7 @@ body{font-family:var(--bf)}</style><style>
         [].forEach.call(document.querySelectorAll('.chip'),function(x){x.classList.remove('on');});
         b.classList.add('on');cur=s;ref=mkRef(s.t);
         refEl.textContent=ref;
-        chosen.innerHTML='الموعد المختار: <b>'+window.dcFmtDay(s.t)+'</b> · <b class="nw">'+window.dcFmtTime(s.t)+'</b>';
+        chosen.innerHTML='الموعد المختار: <b>'+window.dcFmtSlot(s.t)+'</b>';
         box.hidden=false;
         box.scrollIntoView({behavior:'smooth',block:'center'});
       };

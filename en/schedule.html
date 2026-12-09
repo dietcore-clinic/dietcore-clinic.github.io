@@ -158,7 +158,7 @@ body{font-family:var(--bf)}/*mfix-2026-12-09*/@media(max-width:900px){header{pos
         [].forEach.call(document.querySelectorAll('.chip'),function(x){x.classList.remove('on');});
         b.classList.add('on');cur=s;ref=mkRef(s.t);
         refEl.textContent=ref;
-        chosen.innerHTML='Chosen slot: <b>'+window.dcFmtDay(s.t)+'</b> · <b class="nw">'+window.dcFmtTime(s.t)+'</b>';
+        chosen.innerHTML='Chosen slot: <b>'+window.dcFmtSlot(s.t)+'</b>';
         box.hidden=false;
         box.scrollIntoView({behavior:'smooth',block:'center'});
       };
