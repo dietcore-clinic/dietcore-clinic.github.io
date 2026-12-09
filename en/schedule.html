@@ -141,13 +141,23 @@ body{background-image:url(../logo-mark-wm.png);background-repeat:repeat-y;backgr
 .sched .nxt{counter-reset:li}
 .sched .toast{position:fixed;inset-inline:0;bottom:18px;margin:auto;width:max-content;background:#22332d;color:#fff;padding:9px 16px;border-radius:999px;font-size:13.5px;font-weight:700;opacity:0;pointer-events:none;transition:opacity .2s}
 .sched .toast.on{opacity:1}
-</style><style>/* hero tighten 2026-12-09 */.page{padding:26px 0 22px}.page h1{font-size:34px}@media(max-width:600px){.page{padding:22px 0 18px}.page h1{font-size:29px}}</style></head><body class="schedp">
+</style><style>/* hero tighten 2026-12-09 */.page{padding:26px 0 22px}.page h1{font-size:34px}@media(max-width:600px){.page{padding:22px 0 18px}.page h1{font-size:29px}}</style><style>/* booking embed 2026-12-09 */
+.bookembed{padding:6px 0 26px}
+.emb{background:#fff;border:1px solid #e6dcc6;border-radius:16px;overflow:hidden;box-shadow:0 10px 30px rgba(47,61,56,.06)}
+.emb iframe{width:100%;height:860px;display:block;border:0}
+.embnote{font-size:14px;color:#6d7a73;margin:12px 0 0}
+.altwiz{margin:0 0 12px}
+.altwiz summary{cursor:pointer;font-size:15px;font-weight:700;color:#2F3D38;padding:16px 0;list-style:none}
+.altwiz summary::-webkit-details-marker{display:none}
+.altwiz summary:before{content:"+";display:inline-block;margin-inline-end:8px;color:#C17D45;font-weight:700}
+@media(max-width:600px){.emb iframe{height:1250px}.emb{border-radius:14px}}
+</style></head><body class="schedp">
 <div class="lg"><div class="w"><a class="" href="../ar/book.html">العربية</a>/<a class="on" href="../en/book.html">English</a></div></div>
 <div class="top"><div class="w"><div class="s"><span><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15 15 0 006.6 6.6l2.2-2.2a1 1 0 011-.25 11 11 0 003.5.56 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.2.2 2.4.56 3.5a1 1 0 01-.25 1z"/></svg><span dir="ltr">+20 106 472 9530</span></span><span><svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 00-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 00-7-7zm0 9.5A2.5 2.5 0 1112 6.5a2.5 2.5 0 010 5z"/></svg>Online consultations for all Arab countries</span></div><span>Dr. Amira Abdallah </span></div></div>
 <header><div class="hd"><a class="lo" href="index.html"><img src="../logo-mark.png" alt="" decoding="async"><span class="br"><b>Diet Core</b><small>Therapeutic Nutrition Specialist for Obesity and Underweight</small></span></a><nav><a href="index.html" class="">Home</a><a href="about.html" class="">About Dr. Amira Abdallah</a><a href="conditions.html" class="">Conditions</a><a href="services.html" class="">Services</a><a href="articles.html" class="">Articles</a><a href="contact.html" class="">Contact</a></nav><a class="pill" href="book.html">Booking & Inquiries via WhatsApp</a></div></header>
 <div class="mnav"><div class="w"><a href="index.html" class="">Home</a><a href="about.html" class="">About Dr. Amira Abdallah</a><a href="conditions.html" class="">Conditions</a><a href="services.html" class="">Services</a><a href="articles.html" class="">Articles</a><a href="contact.html" class="">Contact</a></div></div><script>(function(){var r=document.querySelector('.mnav .w'),a=document.querySelector('.mnav a.on');if(!r||!a)return;var rr=r.getBoundingClientRect();if(!rr.width)return;var ar=a.getBoundingClientRect();r.scrollLeft+=(ar.left-rr.left)-(rr.width-ar.width)/2;})();</script>
 <div class="page"><div class="w"><h1>Available slots</h1></div></div>
-<section class="sched"><div class="w" style="max-width:760px">
+<section class="bookembed"><div class="w" style="max-width:880px"><div class="emb"><iframe src="https://calendar.google.com/calendar/appointments/schedules/AcZssZ0szxZQMcjvRO61zve2a1V4YR6yWBeEqjMFraZaizEp9DU1nSXE3_3PQtsQLnlK3BvPK4UqUBSD?gv=true" title="booking" loading="lazy" style="border:0;width:100%;height:860px;display:block" frameborder="0"></iframe></div><p class="embnote">Times update automatically, the slot is locked as soon as it is booked, and a confirmation email arrives with the appointment details and payment instructions.</p></div></section><details class="altwiz"><summary>Book with the manual form (fallback)</summary><section class="sched"><div class="w" style="max-width:760px">
 <ol class="steps" id="steps"><li class="on"><b>1</b><span>Slot</span></li><li><b>2</b><span>Your details</span></li><li><b>3</b><span>Payment</span></li><li><b>4</b><span>Confirmation</span></li></ol>
 <p id="slotbar" class="slotbar" hidden></p>
 <div id="s1" class="pane">
@@ -185,7 +195,7 @@ body{background-image:url(../logo-mark-wm.png);background-repeat:repeat-y;backgr
   <div class="sendrow"><button id="cpd" class="btn mail" type="button">Copy the details</button><button id="dl" class="btn mail" type="button">Download the details</button></div>
 </div>
 <div id="toast" class="toast"></div>
-</div></section>
+</div></section></details>
 <script src="slots.js"></script><script>
 (function(){
   var T={"loc": "en-GB", "slotbar": "Chosen slot", "change": "Change", "conf_ref": "Booking reference", "fee": "Session fee", "feeval": "400 EGP", "via": "Pay by", "viaval": "InstaPay or Vodafone Cash", "num": "Payment number", "nx": ["Send the transfer screenshot and any test results in the same thread you used.", "Wait for the confirmation reply from the specialist on WhatsApp or email.", "After confirmation the video or phone call takes place, then you receive the written plan, then regular follow-up."], "dlname": "booking-details-", "subj": "Booking request — Diet Core — ", "hsent":"Your request has been sent","lsent":"Waiting for the specialist to confirm. She will check the transfer and reply to your message with the appointment confirmation.","hready":"Your request is ready to send","lready":"Press one of the two buttons in the payment step to send it on WhatsApp or by email. Nothing reaches us before that.","copied": "Copied", "cpd": "Details copied", "pickdate": "Choose a date first.", "noneslots": "No slots on this day.", "req": "This field is required.", "phoneerr": "That mobile number does not look right.", "emailerr": "That email does not look right.", "empty": "No slots are available right now. You can message us on WhatsApp to arrange a time."};
