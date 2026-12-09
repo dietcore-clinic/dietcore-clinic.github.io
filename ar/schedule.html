@@ -87,6 +87,7 @@ body{background-image:url(../logo-mark-wm.png);background-repeat:repeat-y;backgr
 .sched .steps li.on{color:#22332d;border-color:#5f8a3f}
 .sched .steps li.on b{background:#5f8a3f;color:#fff}
 .sched .steps li.done b{background:#5f8a3f;color:#fff}
+.sched .slotbar[hidden]{display:none}
 .sched .slotbar{background:#f3f8fb;border:1px solid #cfe1ea;border-radius:12px;padding:10px 14px;font-size:14.5px;font-weight:700;color:#22332d;display:flex;justify-content:space-between;gap:10px;align-items:center;margin:0 0 16px}
 .sched .slotbar a{color:#5f8a3f;font-weight:700;text-decoration:underline;font-size:13.5px;cursor:pointer}
 .sched .pane{background:#fff;border:1px solid #eadfc9;border-radius:16px;padding:20px 18px;box-shadow:0 10px 26px #22332d10}
@@ -130,7 +131,7 @@ body{background-image:url(../logo-mark-wm.png);background-repeat:repeat-y;backgr
 <header><div class="hd"><a class="lo" href="index.html"><img src="../logo-mark.png" alt="" decoding="async"><span class="br"><b>دايت كور</b><small>أخصائي التغذية العلاجية للسمنة والنحافة</small></span></a><nav><a href="index.html" class="">الرئيسية</a><a href="about.html" class="">عن د. أميرة عبدالله</a><a href="conditions.html" class="">الحالات</a><a href="services.html" class="">الخدمات</a><a href="articles.html" class="">المقالات</a><a href="contact.html" class="">تواصل معنا</a></nav><a class="pill" href="book.html">للحجز والاستفسار عبر الواتساب</a></div></header>
 <div class="mnav"><div class="w"><a href="index.html" class="">الرئيسية</a><a href="about.html" class="">عن د. أميرة عبدالله</a><a href="conditions.html" class="">الحالات</a><a href="services.html" class="">الخدمات</a><a href="articles.html" class="">المقالات</a><a href="contact.html" class="">تواصل معنا</a></div></div><script>(function(){var r=document.querySelector('.mnav .w'),a=document.querySelector('.mnav a.on');if(!r||!a)return;var rr=r.getBoundingClientRect();if(!rr.width)return;var ar=a.getBoundingClientRect();r.scrollLeft+=(ar.left-rr.left)-(rr.width-ar.width)/2;})();</script><div class="page"><div class="w"><h1>المواعيد المتاحة</h1></div></div>
 <section class="sched"><div class="w" style="max-width:760px">
-<ol class="steps" id="steps"><li class="on"><b>١</b><span>الموعد</span></li><li><b>١</b><span>بياناتكم</span></li><li><b>١</b><span>الدفع</span></li><li><b>١</b><span>التأكيد</span></li></ol>
+<ol class="steps" id="steps"><li class="on"><b>١</b><span>الموعد</span></li><li><b>٢</b><span>بياناتكم</span></li><li><b>٣</b><span>الدفع</span></li><li><b>٤</b><span>التأكيد</span></li></ol>
 <p id="slotbar" class="slotbar" hidden></p>
 <div id="s1" class="pane">
   <h2>اختاروا التاريخ والوقت</h2><p class="lead">كل المواعيد بتوقيت القاهرة، ومدة الجلسة ٣٠ دقيقة. اختاروا اليوم ثم الوقت.</p>
