@@ -193,7 +193,7 @@ body{background-image:url(../logo-mark-wm.png);background-repeat:repeat-y;backgr
     var name=document.getElementById('nm').value.trim(), age=document.getElementById('ag').value.trim(),
         phone=document.getElementById('ph').value.trim(), note=document.getElementById('nt').value.trim(),
         tp=document.getElementById('tp').value, t=Number(sl.value);
-    if(!t){err.textContent='اختاروا الموعد أولًا.';return;}
+    if(!t){err.textContent='يُرجى اختيار الموعد أولًا.';return;}
     if(!name||!age){err.textContent='الاسم والسن مطلوبان.';return;}
     err.textContent='';
     var a=load();
