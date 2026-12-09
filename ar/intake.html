@@ -11,46 +11,116 @@
 <link href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;600;700&family=Noto+Sans+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
 :root{--hf:'Noto Naskh Arabic',serif;--bf:'Noto Sans Arabic','Noto Naskh Arabic',sans-serif;
---cream:#EBE2D0;--ink:#2F3D38;--navy:#22332d;--gold:#C17D45;--green:#94B672;--dg:#5f8a3f}
+--cream:#EBE2D0;--ink:#2F3D38;--navy:#22332d;--gold:#C17D45;--blue:#8ABCD7;--green:#94B672;--dg:#5f8a3f}
 *{box-sizing:border-box}
-body{margin:0;background:#fbf9f4;color:#55645d;line-height:1.85;font-size:17px;font-family:var(--bf);overflow-x:hidden}
-.w{max-width:820px;margin:auto;padding:0 18px}
-.top{background:#fff;border-bottom:1px solid #eadfc9}
-.top .w{display:flex;align-items:center;gap:12px;padding:12px 18px}
-.top img{width:46px;height:46px;object-fit:contain}
-.top b{display:block;font-size:18px;color:var(--navy);line-height:1.2;font-family:var(--bf)}
-.top small{display:block;font-size:11px;color:#6d7a73;line-height:1.3}
-.page{background:radial-gradient(ellipse 50% 120% at 80% 0%,rgba(193,125,69,.28),transparent 60%),linear-gradient(135deg,#22332d,#33473f);padding:34px 18px 30px;text-align:center;border-bottom:3px solid var(--gold)}
-.page h1{margin:0;font-size:29px;font-family:var(--hf);color:#fff}
-.page h1:after{content:'';display:block;width:56px;height:3px;background:var(--gold);margin:12px auto 0;border-radius:2px}
-.page p{margin:12px auto 0;max-width:560px;color:#dfe7e2;font-size:15px;line-height:1.8}
-main{padding:22px 0 40px}
-.note{background:#fff;border:1px solid #eadfc9;border-radius:14px;padding:14px 18px;margin:0 0 16px;font-size:14.5px;color:#4a5a53}
-.note b{color:var(--navy)}
-.frame{background:#fff;border:1px solid #eadfc9;border-radius:16px;overflow:hidden;box-shadow:0 10px 30px #22332d12}
-iframe{display:block;width:100%;border:0;height:1750px}
-@media(max-width:600px){iframe{height:2050px}.page{padding:26px 16px 24px}.page h1{font-size:24px}.page p{font-size:14.5px}}
-.foot{text-align:center;font-size:12.5px;color:#7b877f;padding:0 18px 26px}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#fbf9f4;color:#55645d;line-height:1.9;font-size:17px;font-family:var(--bf);overflow-x:hidden}
+body:before{content:'';position:fixed;inset:0;background-image:url(../logo-mark-wm.png);background-repeat:no-repeat;background-position:center 120px;background-size:min(520px,86vw) auto;opacity:1;pointer-events:none;z-index:0}
+.w{max-width:860px;margin:auto;padding:0 20px;position:relative;z-index:1}
+a{color:inherit;text-decoration:none}
+
+/* ---------- top ---------- */
+.top{background:#fff;border-bottom:1px solid #eadfc9;position:relative;z-index:2}
+.top .w{display:flex;align-items:center;gap:14px;padding:13px 20px}
+.top img{width:52px;height:52px;object-fit:contain}
+.br b{display:block;font-size:19px;color:var(--navy);line-height:1.25;font-weight:700}
+.br small{display:block;font-size:11.5px;color:#6d7a73;line-height:1.4}
+
+/* ---------- hero ---------- */
+.hero{background:radial-gradient(ellipse 50% 130% at 82% 0%,rgba(193,125,69,.30),transparent 62%),linear-gradient(135deg,#22332d,#33473f);padding:40px 0 34px;text-align:center;border-bottom:3px solid var(--gold);position:relative;z-index:1}
+.hero .eye{display:inline-block;font-size:12.5px;letter-spacing:.06em;color:#e9c9a8;border:1px solid #e9c9a833;border-radius:999px;padding:5px 14px;margin:0 0 14px}
+.hero h1{margin:0;font-size:34px;font-family:var(--hf);color:#fff;line-height:1.35}
+.hero h1:after{content:'';display:block;width:64px;height:3px;background:var(--gold);margin:14px auto 0;border-radius:2px}
+.hero p{margin:14px auto 0;max-width:590px;color:#dfe7e2;font-size:15.5px;line-height:1.95}
+.chips{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:22px 0 0}
+.chip{display:inline-flex;align-items:center;gap:8px;background:#ffffff12;border:1px solid #ffffff26;color:#EBE2D0;border-radius:999px;padding:7px 15px;font-size:13px}
+.chip svg{width:15px;height:15px;fill:#e9c9a8;flex:0 0 auto}
+
+/* ---------- body ---------- */
+main{padding:30px 0 46px;position:relative;z-index:1}
+.card{background:#fff;border:1px solid #eadfc9;border-radius:18px;box-shadow:0 12px 34px #22332d0f;padding:24px 26px}
+.card + .card{margin-top:22px}
+.card h2{margin:0 0 6px;font-size:21px;color:var(--navy);font-family:var(--bf)}
+.card h2:after{content:'';display:block;width:44px;height:3px;background:var(--gold);margin:10px 0 14px;border-radius:2px}
+.card p{margin:0 0 12px}
+.card p:last-child{margin-bottom:0}
+ul.pts{list-style:none;margin:6px 0 0;padding:0}
+ul.pts li{position:relative;padding-inline-start:30px;margin:10px 0;font-size:15.5px;line-height:1.85}
+ul.pts li:before{content:"";position:absolute;inset-inline-start:0;top:.55em;width:17px;height:17px;border-radius:50%;background:var(--green) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 8.5l3 3 5-6' fill='none' stroke='%23fff' stroke-width='2'/%3E%3C/svg%3E")}
+ul.pts li b{color:var(--navy)}
+.formcard{padding:14px 14px 6px}
+.frame{border:1px solid #efe6d3;border-radius:14px;overflow:hidden;background:#fff}
+iframe{display:block;width:100%;border:0;height:1820px}
+.loading{font-size:14px;color:#7b877f;padding:14px 4px 8px;text-align:center}
+
+/* ---------- foot ---------- */
+.foot{border-top:1px solid #eadfc9;background:#f6f1e6;position:relative;z-index:1}
+.foot .w{padding:22px 20px 30px;text-align:center;font-size:12.8px;color:#6f7c74;line-height:1.9}
+.foot b{color:var(--navy)}
+.foot .mark{display:block;width:34px;height:34px;margin:0 auto 10px;opacity:.55}
+
+@media(max-width:700px){
+  body{font-size:16.5px;line-height:1.9}
+  body:before{background-position:center 90px;background-size:88vw auto}
+  .hero{padding:32px 0 28px}
+  .hero h1{font-size:27px}
+  .hero p{font-size:14.8px}
+  .hero .eye{font-size:11.5px}
+  .chips{gap:8px}
+  .chip{font-size:12.2px;padding:6px 12px}
+  main{padding:22px 0 34px}
+  .card{padding:19px 17px;border-radius:16px}
+  .card h2{font-size:19px}
+  ul.pts li{font-size:14.8px}
+  .formcard{padding:10px 10px 4px}
+  iframe{height:2150px}
+  .top img{width:46px;height:46px}
+  .br b{font-size:17.5px}
+  .br small{font-size:11px}
+}
 </style>
 </head>
 <body>
+
 <div class="top"><div class="w">
   <img src="../logo-mark.png" alt="دايت كور">
-  <div><b>دايت كور</b><small>استشارة تغذية علاجية — د. أميرة عبدالله</small></div>
+  <div class="br"><b>دايت كور</b><small>استشارة تغذية علاجية — د. أميرة عبدالله</small></div>
 </div></div>
 
-<div class="page">
+<div class="hero"><div class="w">
+  <span class="eye">صفحة خاصة بالمريض</span>
   <h1>تسجيل بيانات المريض</h1>
-  <p>تُستكمل هذه البيانات قبل الجلسة لتجهيز ملف المريض، وتُستخدم للمتابعة الطبية فقط.</p>
-</div>
+  <p>تُستكمل هذه البيانات قبل الجلسة لتجهيز ملف المريض، وتُستخدم للمتابعة الطبية فقط. تستغرق الصفحة نحو خمس دقائق، وتصل الإجابات إلى سجل العيادة فور الإرسال.</p>
+  <div class="chips">
+    <span class="chip"><svg viewBox="0 0 24 24"><path d="M12 1a5 5 0 015 5v3h1a2 2 0 012 2v9a2 2 0 01-2 2H6a2 2 0 01-2-2v-9a2 2 0 012-2h1V6a5 5 0 015-5zm0 2a3 3 0 00-3 3v3h6V6a3 3 0 00-3-3z"/></svg>لا يُطّلع على الإجابات إلا حساب العيادة</span>
+    <span class="chip"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 100 20 10 10 0 000-20zm1 5v5.6l4 2.3-1 1.7-5-2.9V7z"/></svg>نحو خمس دقائق</span>
+    <span class="chip"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 00-8.6 15L2 22l5.2-1.4A10 10 0 1012 2z"/></svg>رقم الواتساب بالكود الدولي</span>
+  </div>
+</div></div>
 
 <main><div class="w">
-  <div class="note"><b>قبل البدء:</b> يُرجى الإجابة عن الأسئلة بدقة، وكتابة رقم الواتساب بالكود الدولي. تستغرق الصفحة نحو خمس دقائق، وتصل نسخة من الإجابات إلى العيادة فور الإرسال.</div>
-  <div class="frame">
-    <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSemax4DpMr9trKDrY2D7q0bptvGMd2HncLBxCn83Sb8E-sU8Q/viewform?embedded=true" title="نموذج تسجيل بيانات المريض" loading="lazy">جارٍ التحميل…</iframe>
+
+  <div class="card">
+    <h2>قبل البدء</h2>
+    <ul class="pts">
+      <li><b>الدقة في الإجابات:</b> تُقرأ البيانات ضمن الجلسة، ويُبنى عليها تقدير الاحتياج والخطة، فكلما كانت الإجابات أدق كان التقدير أدق.</li>
+      <li><b>رقم الواتساب بالكود الدولي:</b> يُكتب الرقم كاملًا مع كود الدولة، ليكون التواصل على الرقم نفسه.</li>
+      <li><b>الإرسال مرة واحدة:</b> تصل نسخة من الإجابات إلى سجل العيادة فور الإرسال، وتُستكمل بقية البيانات في الجلسة.</li>
+    </ul>
   </div>
+
+  <div class="card formcard">
+    <div class="frame">
+      <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSemax4DpMr9trKDrY2D7q0bptvGMd2HncLBxCn83Sb8E-sU8Q/viewform?embedded=true" title="نموذج تسجيل بيانات المريض" loading="lazy">جارٍ التحميل…</iframe>
+    </div>
+  </div>
+
 </div></main>
 
-<div class="foot">هذه الصفحة غير مُدرجة في الموقع، ويُشارَك رابطها مع المريض المعني فقط. تُرسَل الإجابات إلى سجل العيادة الخاص داخل حساب جوجل التابع للعيادة، ولا يطّلع عليها إلا حساب العيادة، ولا يُنشَر منها شيء على الموقع.</div>
+<div class="foot"><div class="w">
+  <img class="mark" src="../logo-mark.png" alt="">
+  <b>هذه الصفحة غير مُدرجة في الموقع</b>، ويُشارَك رابطها مع المريض المعني فقط. تُرسَل الإجابات إلى سجل العيادة الخاص داخل حساب جوجل التابع للعيادة، ولا يطّلع عليها إلا حساب العيادة، ولا يُنشَر منها شيء على الموقع.
+</div></div>
+
 </body>
 </html>
