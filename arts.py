@@ -1,0 +1,32 @@
+SRC1=[("Mayo Clinic Diet, Managing common side effects from weight-loss drugs (2024)","https://diet.mayoclinic.org/us/blog/managing-common-side-effects-from-weight-loss-drugs/"),("Mydiabetes, Eating well on GLP-1 agonists and Mounjaro","https://pn.mydiabetes.com/resources/internal/1-eating-well-on-glp-1-agonists-and-mounjaro-tirzepatide/"),("US VA, Healthy Choices with Weight Management Medications","https://www.va.gov/files/2026-09/Healthy%20Choices%20with%20Weight%20Management%20Medications.pdf")]
+SRC2=[("ADA Diabetes Food Hub, Create-Your-Plate (2024)","https://diabetesfoodhub.org/blog/create-your-plate-simplify-meal-planning-diabetes-plate"),("ADA, Plan Your Diabetes Plate (2025)","https://professional.diabetes.org/sites/dpro/files/2025-05/PE25-Plan-Your-Plate-FINAL-5-22-25.pdf"),("CDC, Diabetes meal planning","https://www.cdc.gov/diabetes/healthy-eating/diabetes-meal-planning.html")]
+# each article: key,title,intro,[("p",text)|("li",text)],sources
+A={'ar':[
+('glp1',"أكل صح مع حقن مونجارو وويجوفي","لو بتاخدوا مونجارو (تيرزيباتيد) أو ويجوفي (سيماجلوتيد)، الدوا بيقلل الشهية وبيبطّأ هضم الأكل. ده كويس للوزن، بس لو الأكل مش مظبوط ممكن يحصل غثيان وإمساك وتعب. دي خطوات بسيطة تساعدكم.",
+[("h","١. وجبات صغيرة ومتكررة"),("p","كلوا وجبات أصغر على مدار اليوم، وماتفوّتوش وجبات، حتى لو مش جعانين. حاولوا تاكلوا كل ٣ لـ ٤ ساعات وانتم صاحيين. كلوا ببطء."),
+("h","٢. لو في غثيان"),("p","جربوا أكل خفيف وبارد زي التوست والبسكوت. ابعدوا عن المقلي والدسم والأكل ريحته قوية. اشربوا مياه أو شاي زنجبيل بين الوجبات. ماتناموش على طول بعد الأكل."),
+("h","٣. البروتين مهم"),("p","مع قلة الأكل، لازم تحافظوا على العضلات. خلّوا في كل وجبة مصدر بروتين خفيف: فراخ أو سمك أو بيض أو جبنة قريش أو زبادي."),
+("h","٤. المياه والألياف"),("p","اشربوا مياه كفاية طول اليوم عشان الإمساك والصداع. وزودوا الألياف (خضار، سلطة، بقول، فاكهة) بالتدريج على أسابيع، مش مرة واحدة."),
+("h","٥. ارتجاع وغازات"),("p","قللوا الأكل الحراق والمقلي والشاي والقهوة الكتير، وكلوا وجبات أصغر."),
+("w","إمتى تكلموا الدكتور فوراً: ألم شديد في البطن، قيء شديد أو مستمر، حمى، براز فاتح اللون، مش قادرين تشربوا أو تاكلوا لأيام، دوخة شديدة أو رعشة وعرق (ممكن هبوط سكر عند مرضى السكر)، أو علامات حساسية زي ورم الوشّ أو صعوبة التنفس."),
+("p","الجرعة والمتابعة قرار الدكتور.")],SRC1),
+('plate',"طبق السكر: إزاي تظبطوا وجبتكم من غير ما تعدّوا الكربوهيدرات","طريقة \"طبق السكر\" من الجمعية الأمريكية للسكر (ADA) بتساعدكم تظبطوا وجبتكم بشكل بسيط، من غير وزن أو حسابات. كل اللي محتاجينه طبق قطره حوالي ٩ بوصة (طبق متوسط).",
+[("li","نص الطبق: خضار غير نشوية (سلطة، خيار، طماطم، جرجير، بروكلي، كوسة، سبانخ)."),("li","ربع الطبق: بروتين قليل الدسم (فراخ من غير جلد، سمك، بيض)."),("li","ربع الطبق: كربوهيدرات جيدة (رز أو مكرونة أو عيش أو بطاطس أو فاكهة أو بقول أو لبن قليل الدسم)، والأفضل الحبوب الكاملة."),("li","الشرب: مياه أو مشروب من غير سعرات."),
+("h","ليه بتنفع؟"),("p","الكربوهيدرات هي اللي بترفع السكر. سرعة الارتفاع بتتغير حسب نوع الأكل وإنتم بتاكلوه مع إيه: الكربوهيدرات مع بروتين أو ألياف أو دهون بتخلّي السكر يرتفع أبطأ. ومثلاً عصير الفاكهة بيرفع السكر أسرع من الفاكهة الكاملة. ومهم تاكلوا وجبات منتظمة وبكمية كربوهيدرات متقاربة في كل وجبة عشان تتجنبوا الارتفاع والهبوط."),
+("h","أمثلة بالأكل المصري"),("li","سلطة كبيرة وخضار مطبوخ (كوسة/فاصوليا) + فرخة مشوية + ربع طبق رز."),("li","سمك مشوي + سلطة + عيشة بلدي صغيرة (أو بطاطا مشوية)."),("p","(الكميات الدقيقة بتختلف من شخص لشخص حسب الدوا والوزن والتحاليل.)"),
+("w","الدوا والجرعات قرار الدكتور. الطبق مش بديل عن خطة علاجية مخصصة.")],SRC2)],
+'en':[
+('glp1',"Eating well on Mounjaro and Wegovy","If you take Mounjaro (tirzepatide) or Wegovy (semaglutide), the medicine reduces your appetite and slows digestion. That helps with weight, but if your eating is not adjusted you may get nausea, constipation and fatigue. These simple steps can help.",
+[("h","1. Small, frequent meals"),("p","Eat smaller meals through the day and do not skip meals, even if you are not hungry. Try to eat every 3 to 4 hours while awake. Eat slowly."),
+("h","2. If you feel nauseous"),("p","Try light, cold food such as toast and plain biscuits. Avoid fried, fatty food and food with strong smells. Drink water or ginger tea between meals. Do not lie down right after eating."),
+("h","3. Protein matters"),("p","When you eat less, you need to protect your muscles. Include a light protein source in every meal: chicken, fish, eggs, cottage (qareesh) cheese or yogurt."),
+("h","4. Water and fiber"),("p","Drink enough water through the day to prevent constipation and headaches. Increase fiber (vegetables, salad, legumes, fruit) gradually over weeks, not all at once."),
+("h","5. Reflux and gas"),("p","Cut back on spicy and fried food and on too much tea and coffee, and eat smaller meals."),
+("w","When to call your doctor right away: severe belly pain, severe or ongoing vomiting, fever, pale stools, being unable to eat or drink for days, severe dizziness or shaking and sweating (possible low blood sugar in people with diabetes), or signs of allergy such as facial swelling or trouble breathing."),
+("p","Dose and follow-up are your doctor's decision.")],SRC1),
+('plate',"The Diabetes Plate: how to balance your meal without counting carbs","The \"Diabetes Plate\" method from the American Diabetes Association (ADA) helps you balance your meal simply, with no weighing or calculations. All you need is a plate about 9 inches across (a medium plate).",
+[("li","Half the plate: non-starchy vegetables (salad, cucumber, tomato, arugula, broccoli, zucchini, spinach)."),("li","Quarter of the plate: lean protein (skinless chicken, fish, eggs)."),("li","Quarter of the plate: quality carbohydrates (rice, pasta, bread, potato, fruit, legumes or low-fat milk), whole grains preferred."),("li","Drink: water or a zero-calorie drink."),
+("h","Why does it work?"),("p","Carbohydrates are what raise blood sugar. How fast it rises depends on the food and what you eat with it: carbs with protein, fiber or fat make sugar rise more slowly. For example, fruit juice raises blood sugar faster than whole fruit. It also matters to eat regular meals with similar amounts of carbs at each meal, to avoid highs and lows."),
+("p","Exact amounts differ from person to person depending on medication, weight and lab results, and the right portion for each case is set during follow-up."),
+("w","Medication and doses are your doctor's decision. The plate is not a substitute for a personalized treatment plan.")],SRC2)]}
+SL={'ar':"المصادر",'en':"Sources"}
