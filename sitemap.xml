@@ -529,6 +529,18 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dietcore-clinic.github.io/ar/index.html"/>
   </url>
   <url>
+    <loc>https://dietcore-clinic.github.io/ar/posts.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dietcore-clinic.github.io/ar/posts.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dietcore-clinic.github.io/en/posts.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dietcore-clinic.github.io/ar/posts.html"/>
+  </url>
+  <url>
+    <loc>https://dietcore-clinic.github.io/en/posts.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dietcore-clinic.github.io/ar/posts.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dietcore-clinic.github.io/en/posts.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dietcore-clinic.github.io/ar/posts.html"/>
+  </url>
+  <url>
     <loc>https://dietcore-clinic.github.io/ar/privacy.html</loc>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dietcore-clinic.github.io/ar/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://dietcore-clinic.github.io/en/privacy.html"/>
