@@ -648,4 +648,16 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://dietcore-clinic.github.io/en/services.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dietcore-clinic.github.io/ar/services.html"/>
   </url>
+  <url>
+    <loc>https://dietcore-clinic.github.io/ar/videos.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dietcore-clinic.github.io/ar/videos.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dietcore-clinic.github.io/en/videos.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dietcore-clinic.github.io/ar/videos.html"/>
+  </url>
+  <url>
+    <loc>https://dietcore-clinic.github.io/en/videos.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dietcore-clinic.github.io/ar/videos.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dietcore-clinic.github.io/en/videos.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dietcore-clinic.github.io/ar/videos.html"/>
+  </url>
 </urlset>
