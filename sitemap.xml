@@ -433,6 +433,18 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dietcore-clinic.github.io/ar/condition-pcos.html"/>
   </url>
   <url>
+    <loc>https://dietcore-clinic.github.io/ar/condition-prediabetes.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dietcore-clinic.github.io/ar/condition-prediabetes.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dietcore-clinic.github.io/en/condition-prediabetes.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dietcore-clinic.github.io/ar/condition-prediabetes.html"/>
+  </url>
+  <url>
+    <loc>https://dietcore-clinic.github.io/en/condition-prediabetes.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dietcore-clinic.github.io/ar/condition-prediabetes.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dietcore-clinic.github.io/en/condition-prediabetes.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dietcore-clinic.github.io/ar/condition-prediabetes.html"/>
+  </url>
+  <url>
     <loc>https://dietcore-clinic.github.io/ar/condition-pregnancy-breastfeeding.html</loc>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dietcore-clinic.github.io/ar/condition-pregnancy-breastfeeding.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://dietcore-clinic.github.io/en/condition-pregnancy-breastfeeding.html"/>
