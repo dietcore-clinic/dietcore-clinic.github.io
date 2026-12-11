@@ -313,18 +313,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dietcore-clinic.github.io/ar/condition-ckd.html"/>
   </url>
   <url>
-    <loc>https://dietcore-clinic.github.io/ar/condition-diabetes.html</loc>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://dietcore-clinic.github.io/ar/condition-diabetes.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dietcore-clinic.github.io/en/condition-diabetes.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dietcore-clinic.github.io/ar/condition-diabetes.html"/>
-  </url>
-  <url>
-    <loc>https://dietcore-clinic.github.io/en/condition-diabetes.html</loc>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://dietcore-clinic.github.io/ar/condition-diabetes.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dietcore-clinic.github.io/en/condition-diabetes.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dietcore-clinic.github.io/ar/condition-diabetes.html"/>
-  </url>
-  <url>
     <loc>https://dietcore-clinic.github.io/ar/condition-eating-disorders.html</loc>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dietcore-clinic.github.io/ar/condition-eating-disorders.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://dietcore-clinic.github.io/en/condition-eating-disorders.html"/>
@@ -551,6 +539,18 @@
     <xhtml:link rel="alternate" hreflang="ar" href="https://dietcore-clinic.github.io/ar/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://dietcore-clinic.github.io/en/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dietcore-clinic.github.io/ar/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://dietcore-clinic.github.io/ar/resources.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dietcore-clinic.github.io/ar/resources.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dietcore-clinic.github.io/en/resources.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dietcore-clinic.github.io/ar/resources.html"/>
+  </url>
+  <url>
+    <loc>https://dietcore-clinic.github.io/en/resources.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dietcore-clinic.github.io/ar/resources.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dietcore-clinic.github.io/en/resources.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dietcore-clinic.github.io/ar/resources.html"/>
   </url>
   <url>
     <loc>https://dietcore-clinic.github.io/ar/reviews.html</loc>
