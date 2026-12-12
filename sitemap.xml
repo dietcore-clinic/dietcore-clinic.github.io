@@ -265,6 +265,18 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dietcore-clinic.github.io/ar/book.html"/>
   </url>
   <url>
+    <loc>https://dietcore-clinic.github.io/ar/compare-keto-lowcarb.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dietcore-clinic.github.io/ar/compare-keto-lowcarb.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dietcore-clinic.github.io/en/compare-keto-lowcarb.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dietcore-clinic.github.io/ar/compare-keto-lowcarb.html"/>
+  </url>
+  <url>
+    <loc>https://dietcore-clinic.github.io/en/compare-keto-lowcarb.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dietcore-clinic.github.io/ar/compare-keto-lowcarb.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dietcore-clinic.github.io/en/compare-keto-lowcarb.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dietcore-clinic.github.io/ar/compare-keto-lowcarb.html"/>
+  </url>
+  <url>
     <loc>https://dietcore-clinic.github.io/ar/condition-athletes.html</loc>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dietcore-clinic.github.io/ar/condition-athletes.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://dietcore-clinic.github.io/en/condition-athletes.html"/>
