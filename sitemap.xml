@@ -25,6 +25,18 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dietcore-clinic.github.io/ar/article-anemia-women.html"/>
   </url>
   <url>
+    <loc>https://dietcore-clinic.github.io/ar/article-caffeine.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dietcore-clinic.github.io/ar/article-caffeine.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dietcore-clinic.github.io/en/article-caffeine.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dietcore-clinic.github.io/ar/article-caffeine.html"/>
+  </url>
+  <url>
+    <loc>https://dietcore-clinic.github.io/en/article-caffeine.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dietcore-clinic.github.io/ar/article-caffeine.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dietcore-clinic.github.io/en/article-caffeine.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dietcore-clinic.github.io/ar/article-caffeine.html"/>
+  </url>
+  <url>
     <loc>https://dietcore-clinic.github.io/ar/article-cholesterol-heart.html</loc>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dietcore-clinic.github.io/ar/article-cholesterol-heart.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://dietcore-clinic.github.io/en/article-cholesterol-heart.html"/>
@@ -35,6 +47,18 @@
     <xhtml:link rel="alternate" hreflang="ar" href="https://dietcore-clinic.github.io/ar/article-cholesterol-heart.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://dietcore-clinic.github.io/en/article-cholesterol-heart.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dietcore-clinic.github.io/ar/article-cholesterol-heart.html"/>
+  </url>
+  <url>
+    <loc>https://dietcore-clinic.github.io/ar/article-constipation.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dietcore-clinic.github.io/ar/article-constipation.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dietcore-clinic.github.io/en/article-constipation.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dietcore-clinic.github.io/ar/article-constipation.html"/>
+  </url>
+  <url>
+    <loc>https://dietcore-clinic.github.io/en/article-constipation.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dietcore-clinic.github.io/ar/article-constipation.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dietcore-clinic.github.io/en/article-constipation.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dietcore-clinic.github.io/ar/article-constipation.html"/>
   </url>
   <url>
     <loc>https://dietcore-clinic.github.io/ar/article-emotional-eating.html</loc>
@@ -227,6 +251,30 @@
     <xhtml:link rel="alternate" hreflang="ar" href="https://dietcore-clinic.github.io/ar/article-therapeutic.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://dietcore-clinic.github.io/en/article-therapeutic.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dietcore-clinic.github.io/ar/article-therapeutic.html"/>
+  </url>
+  <url>
+    <loc>https://dietcore-clinic.github.io/ar/article-vitamin-b12.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dietcore-clinic.github.io/ar/article-vitamin-b12.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dietcore-clinic.github.io/en/article-vitamin-b12.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dietcore-clinic.github.io/ar/article-vitamin-b12.html"/>
+  </url>
+  <url>
+    <loc>https://dietcore-clinic.github.io/en/article-vitamin-b12.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dietcore-clinic.github.io/ar/article-vitamin-b12.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dietcore-clinic.github.io/en/article-vitamin-b12.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dietcore-clinic.github.io/ar/article-vitamin-b12.html"/>
+  </url>
+  <url>
+    <loc>https://dietcore-clinic.github.io/ar/article-vitamin-d.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dietcore-clinic.github.io/ar/article-vitamin-d.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dietcore-clinic.github.io/en/article-vitamin-d.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dietcore-clinic.github.io/ar/article-vitamin-d.html"/>
+  </url>
+  <url>
+    <loc>https://dietcore-clinic.github.io/en/article-vitamin-d.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dietcore-clinic.github.io/ar/article-vitamin-d.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dietcore-clinic.github.io/en/article-vitamin-d.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dietcore-clinic.github.io/ar/article-vitamin-d.html"/>
   </url>
   <url>
     <loc>https://dietcore-clinic.github.io/ar/article-water.html</loc>
