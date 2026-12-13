@@ -253,6 +253,18 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dietcore-clinic.github.io/ar/articles.html"/>
   </url>
   <url>
+    <loc>https://dietcore-clinic.github.io/ar/belly-fat.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dietcore-clinic.github.io/ar/belly-fat.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dietcore-clinic.github.io/en/belly-fat.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dietcore-clinic.github.io/ar/belly-fat.html"/>
+  </url>
+  <url>
+    <loc>https://dietcore-clinic.github.io/en/belly-fat.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dietcore-clinic.github.io/ar/belly-fat.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dietcore-clinic.github.io/en/belly-fat.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dietcore-clinic.github.io/ar/belly-fat.html"/>
+  </url>
+  <url>
     <loc>https://dietcore-clinic.github.io/ar/book.html</loc>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dietcore-clinic.github.io/ar/book.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://dietcore-clinic.github.io/en/book.html"/>
@@ -779,5 +791,17 @@
     <xhtml:link rel="alternate" hreflang="ar" href="https://dietcore-clinic.github.io/ar/videos.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://dietcore-clinic.github.io/en/videos.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dietcore-clinic.github.io/ar/videos.html"/>
+  </url>
+  <url>
+    <loc>https://dietcore-clinic.github.io/ar/weight-loss-rate.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dietcore-clinic.github.io/ar/weight-loss-rate.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dietcore-clinic.github.io/en/weight-loss-rate.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dietcore-clinic.github.io/ar/weight-loss-rate.html"/>
+  </url>
+  <url>
+    <loc>https://dietcore-clinic.github.io/en/weight-loss-rate.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dietcore-clinic.github.io/ar/weight-loss-rate.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dietcore-clinic.github.io/en/weight-loss-rate.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dietcore-clinic.github.io/ar/weight-loss-rate.html"/>
   </url>
 </urlset>
