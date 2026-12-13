@@ -253,6 +253,18 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dietcore-clinic.github.io/ar/articles.html"/>
   </url>
   <url>
+    <loc>https://dietcore-clinic.github.io/ar/bariatric-balloon.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dietcore-clinic.github.io/ar/bariatric-balloon.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dietcore-clinic.github.io/en/bariatric-balloon.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dietcore-clinic.github.io/ar/bariatric-balloon.html"/>
+  </url>
+  <url>
+    <loc>https://dietcore-clinic.github.io/en/bariatric-balloon.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dietcore-clinic.github.io/ar/bariatric-balloon.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dietcore-clinic.github.io/en/bariatric-balloon.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dietcore-clinic.github.io/ar/bariatric-balloon.html"/>
+  </url>
+  <url>
     <loc>https://dietcore-clinic.github.io/ar/bariatric-nutrition.html</loc>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dietcore-clinic.github.io/ar/bariatric-nutrition.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://dietcore-clinic.github.io/en/bariatric-nutrition.html"/>
@@ -277,6 +289,30 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dietcore-clinic.github.io/ar/bariatric-protein.html"/>
   </url>
   <url>
+    <loc>https://dietcore-clinic.github.io/ar/bariatric-regain.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dietcore-clinic.github.io/ar/bariatric-regain.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dietcore-clinic.github.io/en/bariatric-regain.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dietcore-clinic.github.io/ar/bariatric-regain.html"/>
+  </url>
+  <url>
+    <loc>https://dietcore-clinic.github.io/en/bariatric-regain.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dietcore-clinic.github.io/ar/bariatric-regain.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dietcore-clinic.github.io/en/bariatric-regain.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dietcore-clinic.github.io/ar/bariatric-regain.html"/>
+  </url>
+  <url>
+    <loc>https://dietcore-clinic.github.io/ar/bariatric-sleeve-vs-bypass.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dietcore-clinic.github.io/ar/bariatric-sleeve-vs-bypass.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dietcore-clinic.github.io/en/bariatric-sleeve-vs-bypass.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dietcore-clinic.github.io/ar/bariatric-sleeve-vs-bypass.html"/>
+  </url>
+  <url>
+    <loc>https://dietcore-clinic.github.io/en/bariatric-sleeve-vs-bypass.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dietcore-clinic.github.io/ar/bariatric-sleeve-vs-bypass.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dietcore-clinic.github.io/en/bariatric-sleeve-vs-bypass.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dietcore-clinic.github.io/ar/bariatric-sleeve-vs-bypass.html"/>
+  </url>
+  <url>
     <loc>https://dietcore-clinic.github.io/ar/bariatric-stages.html</loc>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dietcore-clinic.github.io/ar/bariatric-stages.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://dietcore-clinic.github.io/en/bariatric-stages.html"/>
@@ -299,6 +335,18 @@
     <xhtml:link rel="alternate" hreflang="ar" href="https://dietcore-clinic.github.io/ar/bariatric-vitamins.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://dietcore-clinic.github.io/en/bariatric-vitamins.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dietcore-clinic.github.io/ar/bariatric-vitamins.html"/>
+  </url>
+  <url>
+    <loc>https://dietcore-clinic.github.io/ar/bariatric-vomiting.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dietcore-clinic.github.io/ar/bariatric-vomiting.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dietcore-clinic.github.io/en/bariatric-vomiting.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dietcore-clinic.github.io/ar/bariatric-vomiting.html"/>
+  </url>
+  <url>
+    <loc>https://dietcore-clinic.github.io/en/bariatric-vomiting.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dietcore-clinic.github.io/ar/bariatric-vomiting.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dietcore-clinic.github.io/en/bariatric-vomiting.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dietcore-clinic.github.io/ar/bariatric-vomiting.html"/>
   </url>
   <url>
     <loc>https://dietcore-clinic.github.io/ar/bariatric-weight-loss.html</loc>
