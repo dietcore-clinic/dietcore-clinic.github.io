@@ -577,6 +577,18 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dietcore-clinic.github.io/ar/index.html"/>
   </url>
   <url>
+    <loc>https://dietcore-clinic.github.io/ar/intermittent-fasting.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dietcore-clinic.github.io/ar/intermittent-fasting.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dietcore-clinic.github.io/en/intermittent-fasting.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dietcore-clinic.github.io/ar/intermittent-fasting.html"/>
+  </url>
+  <url>
+    <loc>https://dietcore-clinic.github.io/en/intermittent-fasting.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dietcore-clinic.github.io/ar/intermittent-fasting.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dietcore-clinic.github.io/en/intermittent-fasting.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dietcore-clinic.github.io/ar/intermittent-fasting.html"/>
+  </url>
+  <url>
     <loc>https://dietcore-clinic.github.io/ar/plan-cholesterol-triglycerides.html</loc>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dietcore-clinic.github.io/ar/plan-cholesterol-triglycerides.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://dietcore-clinic.github.io/en/plan-cholesterol-triglycerides.html"/>
@@ -791,6 +803,18 @@
     <xhtml:link rel="alternate" hreflang="ar" href="https://dietcore-clinic.github.io/ar/videos.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://dietcore-clinic.github.io/en/videos.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dietcore-clinic.github.io/ar/videos.html"/>
+  </url>
+  <url>
+    <loc>https://dietcore-clinic.github.io/ar/water-fasting.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dietcore-clinic.github.io/ar/water-fasting.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dietcore-clinic.github.io/en/water-fasting.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dietcore-clinic.github.io/ar/water-fasting.html"/>
+  </url>
+  <url>
+    <loc>https://dietcore-clinic.github.io/en/water-fasting.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dietcore-clinic.github.io/ar/water-fasting.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dietcore-clinic.github.io/en/water-fasting.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dietcore-clinic.github.io/ar/water-fasting.html"/>
   </url>
   <url>
     <loc>https://dietcore-clinic.github.io/ar/weight-loss-rate.html</loc>
