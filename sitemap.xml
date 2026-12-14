@@ -277,6 +277,18 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dietcore-clinic.github.io/ar/article-iron-absorption.html"/>
   </url>
   <url>
+    <loc>https://dietcore-clinic.github.io/ar/article-iron-children.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dietcore-clinic.github.io/ar/article-iron-children.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dietcore-clinic.github.io/en/article-iron-children.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dietcore-clinic.github.io/ar/article-iron-children.html"/>
+  </url>
+  <url>
+    <loc>https://dietcore-clinic.github.io/en/article-iron-children.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dietcore-clinic.github.io/ar/article-iron-children.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dietcore-clinic.github.io/en/article-iron-children.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dietcore-clinic.github.io/ar/article-iron-children.html"/>
+  </url>
+  <url>
     <loc>https://dietcore-clinic.github.io/ar/article-labels.html</loc>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dietcore-clinic.github.io/ar/article-labels.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://dietcore-clinic.github.io/en/article-labels.html"/>
@@ -287,6 +299,18 @@
     <xhtml:link rel="alternate" hreflang="ar" href="https://dietcore-clinic.github.io/ar/article-labels.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://dietcore-clinic.github.io/en/article-labels.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dietcore-clinic.github.io/ar/article-labels.html"/>
+  </url>
+  <url>
+    <loc>https://dietcore-clinic.github.io/ar/article-liver-cirrhosis.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dietcore-clinic.github.io/ar/article-liver-cirrhosis.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dietcore-clinic.github.io/en/article-liver-cirrhosis.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dietcore-clinic.github.io/ar/article-liver-cirrhosis.html"/>
+  </url>
+  <url>
+    <loc>https://dietcore-clinic.github.io/en/article-liver-cirrhosis.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dietcore-clinic.github.io/ar/article-liver-cirrhosis.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dietcore-clinic.github.io/en/article-liver-cirrhosis.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dietcore-clinic.github.io/ar/article-liver-cirrhosis.html"/>
   </url>
   <url>
     <loc>https://dietcore-clinic.github.io/ar/article-magnesium.html</loc>
@@ -323,6 +347,18 @@
     <xhtml:link rel="alternate" hreflang="ar" href="https://dietcore-clinic.github.io/ar/article-micro.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://dietcore-clinic.github.io/en/article-micro.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dietcore-clinic.github.io/ar/article-micro.html"/>
+  </url>
+  <url>
+    <loc>https://dietcore-clinic.github.io/ar/article-omega3.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dietcore-clinic.github.io/ar/article-omega3.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dietcore-clinic.github.io/en/article-omega3.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dietcore-clinic.github.io/ar/article-omega3.html"/>
+  </url>
+  <url>
+    <loc>https://dietcore-clinic.github.io/en/article-omega3.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dietcore-clinic.github.io/ar/article-omega3.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dietcore-clinic.github.io/en/article-omega3.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dietcore-clinic.github.io/ar/article-omega3.html"/>
   </url>
   <url>
     <loc>https://dietcore-clinic.github.io/ar/article-osteoporosis.html</loc>
@@ -383,6 +419,18 @@
     <xhtml:link rel="alternate" hreflang="ar" href="https://dietcore-clinic.github.io/ar/article-pregnancy.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://dietcore-clinic.github.io/en/article-pregnancy.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dietcore-clinic.github.io/ar/article-pregnancy.html"/>
+  </url>
+  <url>
+    <loc>https://dietcore-clinic.github.io/ar/article-probiotics.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dietcore-clinic.github.io/ar/article-probiotics.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dietcore-clinic.github.io/en/article-probiotics.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dietcore-clinic.github.io/ar/article-probiotics.html"/>
+  </url>
+  <url>
+    <loc>https://dietcore-clinic.github.io/en/article-probiotics.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dietcore-clinic.github.io/ar/article-probiotics.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dietcore-clinic.github.io/en/article-probiotics.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dietcore-clinic.github.io/ar/article-probiotics.html"/>
   </url>
   <url>
     <loc>https://dietcore-clinic.github.io/ar/article-protein-chronic-disease.html</loc>
