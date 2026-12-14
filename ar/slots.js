@@ -67,3 +67,37 @@ window.DC = {
   };
   window.dcFmtSlot = function (ms) { return window.dcFmtDay(ms) + ' — ' + window.dcFmtTime(ms); };
 })();
+
+/* ===== قراءة المواعيد من سكربت الحجز (تقويمها + المحجوزات) ===== */
+window.DC.endpoint = "https://script.google.com/macros/s/AKfycbwDWOx9wAi_YvdPPgOHfB3sczJOhynPMHsvVUEPiuy_NuTtbJ87myvEooQvmmoTK16S/exec";
+(function () {
+  var seq = 0;
+  function jsonp(params, cb, ms) {
+    if (!window.DC.endpoint) { cb(null); return; }
+    var name = 'dcCB' + (++seq) + Date.now();
+    var done = false, s = document.createElement('script'), tm;
+    function fin(o) {
+      if (done) return; done = true;
+      clearTimeout(tm);
+      try { delete window[name]; } catch (e) { window[name] = undefined; }
+      if (s.parentNode) s.parentNode.removeChild(s);
+      cb(o);
+    }
+    tm = setTimeout(function () { fin(null); }, ms || 6000);
+    window[name] = function (o) { fin(o); };
+    var q = ['callback=' + name, '_=' + Date.now()];
+    for (var k in params) { if (Object.prototype.hasOwnProperty.call(params, k)) q.push(encodeURIComponent(k) + '=' + encodeURIComponent(params[k])); }
+    s.src = window.DC.endpoint + '?' + q.join('&');
+    s.onerror = function () { fin(null); };
+    document.head.appendChild(s);
+  }
+  window.dcRemoteSlots = function (cb) {
+    jsonp({}, function (res) {
+      if (!res || !res.ok || !res.slots) { cb(null); return; }
+      cb(res.slots.map(function (x) { return { t: new Date(x.iso).getTime(), k: x.key }; }));
+    });
+  };
+  window.dcCheckSlot = function (iso, cb) {
+    jsonp({ check: 1, slotIso: iso }, cb, 4000);
+  };
+})();

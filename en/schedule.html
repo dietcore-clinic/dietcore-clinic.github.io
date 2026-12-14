@@ -282,7 +282,7 @@ body{background-image:url(../logo-mark-wm.png);background-repeat:repeat-y;backgr
 <div id="toast" class="toast"></div>
 </div></section><p class="waline">Or contact the centre directly on WhatsApp at <a href="https://wa.me/201064729530?text=Hello%20Dr.%20Amira%2C%20I%20would%20like%20to%20enquire%20about%20an%20online%20therapeutic%20nutrition%20consultation." dir="ltr">01064729530</a></p><script src="slots.js"></script><script>
 (function(){
-  var T={"loc": "en-GB", "slotbar": "Chosen slot", "change": "Change", "needslot": "Choose a slot in the first step.", "needdata": "Complete your details first.", "needsend": "This step opens after you send the request.", "goto": "Go to step", "conf_ref": "Booking reference", "fee": "Session fee", "feeval": "400 EGP", "via": "Pay by", "viaval": "InstaPay or Vodafone Cash", "num": "Payment number", "nx": ["Send the transfer screenshot and any test results in the same thread you used.", "Wait for the confirmation reply from the specialist on WhatsApp.", "After confirmation the video or phone call takes place, then you receive the written plan, then regular follow-up."], "dlname": "booking-details-", "subj": "Booking request — Diet Core — ", "hsent":"Your request has been sent","lsent":"Waiting for the specialist to confirm. She will check the transfer and reply to your message with the appointment confirmation.","hready":"Your request is ready to send","lready":"Press the send button in the payment step and WhatsApp opens with the request already written. Nothing reaches us before that.","copied": "Copied", "cpd": "Details copied", "pickdate": "Choose a date first.", "noneslots": "No slots on this day.", "req": "This field is required.", "phoneerr": "That mobile number does not look right.", "emailerr": "That email does not look right.", "empty": "No slots are available right now. You can message us on WhatsApp to arrange a time."};
+  var T={"loc": "en-GB", "slotbar": "Chosen slot", "change": "Change", "needslot": "Choose a slot in the first step.", "needdata": "Complete your details first.", "needsend": "This step opens after you send the request.", "goto": "Go to step", "conf_ref": "Booking reference", "fee": "Session fee", "feeval": "400 EGP", "via": "Pay by", "viaval": "InstaPay or Vodafone Cash", "num": "Payment number", "nx": ["Send the transfer screenshot and any test results in the same thread you used.", "Wait for the confirmation reply from the specialist on WhatsApp.", "After confirmation the video or phone call takes place, then you receive the written plan, then regular follow-up."], "dlname": "booking-details-", "subj": "Booking request — Diet Core — ", "hsent":"Your request has been sent","lsent":"Waiting for the specialist to confirm. She will check the transfer and reply to your message with the appointment confirmation.","hready":"Your request is ready to send","lready":"Press the send button in the payment step and WhatsApp opens with the request already written. Nothing reaches us before that.","copied": "Copied", "cpd": "Details copied", "pickdate": "Choose a date first.", "noneslots": "No slots on this day.", "req": "This field is required.", "phoneerr": "That mobile number does not look right.", "emailerr": "That email does not look right.", "taken": "That slot has just been taken. Please choose another one.", "empty": "No slots are available right now. You can message us on WhatsApp to arrange a time."};
   var slots=window.dcSlots(), datesEl=document.getElementById('dates'), timesEl=document.getElementById('times'),
       e1=document.getElementById('e1'), slotbar=document.getElementById('slotbar'), stepsEl=document.getElementById('steps'),
       refEl=document.getElementById('ref'), cur=null, ref='', day=null;
@@ -323,19 +323,33 @@ body{background-image:url(../logo-mark-wm.png);background-repeat:repeat-y;backgr
     if(window.crypto&&window.crypto.getRandomValues){window.crypto.getRandomValues(a);}else{for(i=0;i<4;i++){a[i]=Math.floor(Math.random()*256);}}
     for(i=0;i<4;i++){c+=ch.charAt(a[i]%ch.length);}
     return 'DC-'+q.y+pad(q.mo)+pad(q.d)+'-'+c;}
-  if(!slots.length){document.getElementById('s1').innerHTML='<p class="empty">'+T.empty+'</p>';}
-  var days=[];
-  slots.forEach(function(s){var k=window.dcDayKey(s.t);var last=days[days.length-1];
-    if(!last||last.k!==k){days.push({k:k,s:[]});last=days[days.length-1];} last.s.push(s);});
-  days.forEach(function(d,i){
-    var b=document.createElement('button');b.type='button';b.className='date';
-    var p=window.dcParts(d.s[0].t), dt=new Date(d.s[0].t);
-    var wd=dt.toLocaleDateString(T.loc,{weekday:'short',timeZone:window.DC.tz});
-    b.innerHTML='<small>'+wd+'</small><b>'+dn(p.d)+'</b><small>'+dt.toLocaleDateString(T.loc,{month:'short',timeZone:window.DC.tz})+'</small>';
-    b.onclick=function(){[].forEach.call(datesEl.children,function(x){x.classList.remove('on');});b.classList.add('on');day=d;renderTimes();};
-    datesEl.appendChild(b);
-    if(i===0){b.classList.add('on');day=d;}
-  });
+  function buildDays(list){
+    datesEl.innerHTML='';timesEl.innerHTML='';day=null;cur=null;
+    if(!list.length){document.getElementById('s1').innerHTML='<p class="empty">'+T.empty+'</p>';return;}
+    var em=document.getElementById('s1').querySelector('p.empty'); if(em){em.parentNode.removeChild(em);}
+    var days=[];
+    list.forEach(function(s){var k=window.dcDayKey(s.t);var last=days[days.length-1];
+      if(!last||last.k!==k){days.push({k:k,s:[]});last=days[days.length-1];} last.s.push(s);});
+    days.forEach(function(d,i){
+      var b=document.createElement('button');b.type='button';b.className='date';
+      var p=window.dcParts(d.s[0].t), dt=new Date(d.s[0].t);
+      var wd=dt.toLocaleDateString(T.loc,{weekday:'short',timeZone:window.DC.tz});
+      b.innerHTML='<small>'+wd+'</small><b>'+dn(p.d)+'</b><small>'+dt.toLocaleDateString(T.loc,{month:'short',timeZone:window.DC.tz})+'</small>';
+      b.onclick=function(){[].forEach.call(datesEl.children,function(x){x.classList.remove('on');});b.classList.add('on');day=d;renderTimes();};
+      datesEl.appendChild(b);
+      if(i===0){b.classList.add('on');day=d;}
+    });
+  }
+  buildDays(slots);
+  function refreshRemote(){
+    if(!window.DC.endpoint||!window.dcRemoteSlots) return;
+    window.dcRemoteSlots(function(list){
+      if(!list||!list.length) return;
+      if(curStep!==0) return;
+      buildDays(list);
+    });
+  }
+  refreshRemote();
   function renderTimes(){
     timesEl.innerHTML='';e1.style.display='none';
     if(!day){timesEl.innerHTML='<p class="lead">'+T.pickdate+'</p>';return;}
@@ -370,8 +384,18 @@ body{background-image:url(../logo-mark-wm.png);background-repeat:repeat-y;backgr
   function collect(){
     return 'New booking request — Diet Core\nBooking reference: '+ref+'\nSlot: '+window.dcFmtSlot(cur.t)+'\n\nName: '+v('nm')+'\nAge: '+v('ag')+'\nMobile: '+v('ph')+(v('em')?('\nEmail: '+v('em')):'')+'\nCity or country: '+v('ct')+'\nCondition or complaint: '+v('cc')+(v('nt')?('\nNotes and test results: '+v('nt')):'')+'\n\nSession fee: 400 EGP via InstaPay or Vodafone Cash — transfer screenshot and any test results in the same thread.';
   }
-  var BOOK_ENDPOINT='https://script.google.com/macros/s/AKfycbx2ZWj_Z-dh4ZJ8HVtsm6NMuoAjORBIBwX_lEG8gsZAU8Dz7tsDWS2gyNZmLrIhNSCxNw/exec';function postBooking(){try{var payload={ref:ref,slot:window.dcFmtSlot(cur.t),slotIso:new Date(cur.t).toISOString(),name:v('nm'),age:v('ag'),phone:v('ph'),city:v('ct'),complaint:v('cc'),notes:v('nt'),hp:v('hp')};if(!BOOK_ENDPOINT)return Promise.resolve();return fetch(BOOK_ENDPOINT,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(payload)}).catch(function(){});}catch(e){return Promise.resolve();}}
-document.getElementById('send').onclick=function(){sent=true;postBooking();window.open('https://wa.me/'+window.DC.wa+'?text='+encodeURIComponent(collect()),'_blank');document.getElementById('h4').textContent=T.hsent;document.getElementById('l4').textContent=T.lsent;document.getElementById('cslot').textContent=window.dcFmtSlot(cur.t);document.getElementById('cref').textContent=ref;go(3);};
+  var BOOK_ENDPOINT='https://script.google.com/macros/s/AKfycbwDWOx9wAi_YvdPPgOHfB3sczJOhynPMHsvVUEPiuy_NuTtbJ87myvEooQvmmoTK16S/exec';function postBooking(){try{var payload={ref:ref,slot:window.dcFmtSlot(cur.t),slotIso:new Date(cur.t).toISOString(),name:v('nm'),age:v('ag'),phone:v('ph'),city:v('ct'),complaint:v('cc'),notes:v('nt'),hp:v('hp')};if(!BOOK_ENDPOINT)return Promise.resolve();return fetch(BOOK_ENDPOINT,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(payload)}).catch(function(){});}catch(e){return Promise.resolve();}}
+document.getElementById('send').onclick=function(){
+  function goOn(){sent=true;postBooking();window.open('https://wa.me/'+window.DC.wa+'?text='+encodeURIComponent(collect()),'_blank');document.getElementById('h4').textContent=T.hsent;document.getElementById('l4').textContent=T.lsent;document.getElementById('cslot').textContent=window.dcFmtSlot(cur.t);document.getElementById('cref').textContent=ref;go(3);}
+  if(!window.DC.endpoint||!window.dcCheckSlot){goOn();return;}
+  var settled=false;
+  var guard=setTimeout(function(){if(settled)return;settled=true;goOn();},2500);
+  window.dcCheckSlot(new Date(cur.t).toISOString(),function(res){
+    if(settled)return;settled=true;clearTimeout(guard);
+    if(res&&res.ok===false&&res.taken){toast(T.taken);reached=0;cur=null;go(0);refreshRemote();return;}
+    goOn();
+  });
+};
 
   document.getElementById('cpn').onclick=function(){
     try{navigator.clipboard.writeText('01064729530');}catch(e){}
