@@ -505,6 +505,18 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dietcore-clinic.github.io/ar/article-therapeutic.html"/>
   </url>
   <url>
+    <loc>https://dietcore-clinic.github.io/ar/article-vegetarian.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dietcore-clinic.github.io/ar/article-vegetarian.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dietcore-clinic.github.io/en/article-vegetarian.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dietcore-clinic.github.io/ar/article-vegetarian.html"/>
+  </url>
+  <url>
+    <loc>https://dietcore-clinic.github.io/en/article-vegetarian.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dietcore-clinic.github.io/ar/article-vegetarian.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dietcore-clinic.github.io/en/article-vegetarian.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dietcore-clinic.github.io/ar/article-vegetarian.html"/>
+  </url>
+  <url>
     <loc>https://dietcore-clinic.github.io/ar/article-vitamin-b12.html</loc>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dietcore-clinic.github.io/ar/article-vitamin-b12.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://dietcore-clinic.github.io/en/article-vitamin-b12.html"/>
