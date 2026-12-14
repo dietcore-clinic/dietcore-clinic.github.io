@@ -985,6 +985,18 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dietcore-clinic.github.io/ar/faq.html"/>
   </url>
   <url>
+    <loc>https://dietcore-clinic.github.io/ar/governorates.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dietcore-clinic.github.io/ar/governorates.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dietcore-clinic.github.io/en/governorates.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dietcore-clinic.github.io/ar/governorates.html"/>
+  </url>
+  <url>
+    <loc>https://dietcore-clinic.github.io/en/governorates.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dietcore-clinic.github.io/ar/governorates.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dietcore-clinic.github.io/en/governorates.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dietcore-clinic.github.io/ar/governorates.html"/>
+  </url>
+  <url>
     <loc>https://dietcore-clinic.github.io/ar/how-online-consultation-works.html</loc>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dietcore-clinic.github.io/ar/how-online-consultation-works.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://dietcore-clinic.github.io/en/how-online-consultation-works.html"/>
