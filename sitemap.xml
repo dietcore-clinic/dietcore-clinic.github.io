@@ -433,6 +433,18 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dietcore-clinic.github.io/ar/article-plate.html"/>
   </url>
   <url>
+    <loc>https://dietcore-clinic.github.io/ar/article-postpartum-nutrition.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dietcore-clinic.github.io/ar/article-postpartum-nutrition.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dietcore-clinic.github.io/en/article-postpartum-nutrition.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dietcore-clinic.github.io/ar/article-postpartum-nutrition.html"/>
+  </url>
+  <url>
+    <loc>https://dietcore-clinic.github.io/en/article-postpartum-nutrition.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dietcore-clinic.github.io/ar/article-postpartum-nutrition.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dietcore-clinic.github.io/en/article-postpartum-nutrition.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dietcore-clinic.github.io/ar/article-postpartum-nutrition.html"/>
+  </url>
+  <url>
     <loc>https://dietcore-clinic.github.io/ar/article-pregnancy.html</loc>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dietcore-clinic.github.io/ar/article-pregnancy.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://dietcore-clinic.github.io/en/article-pregnancy.html"/>

@@ -9,13 +9,13 @@
 - [نبذة عن الأخصائي | مركز دايت كور](https://dietcore-clinic.github.io/ar/about.html): تقييم غذائي شامل وخطة علاجية مكتوبة لكل حالة، تُبنى على التاريخ الصحي والتحاليل والأدوية، وتُعدَّل بالمتابعة حتى بلوغ الهدف. الاستشارة والمتابعة أونلاين…
 - [الحالات التي نتابعها | مركز دايت كور](https://dietcore-clinic.github.io/ar/conditions.html): الحالات التي تُتابع في مركز دايت كور: السمنة وإنقاص الوزن، النحافة، السكري من النوع الثاني، الكوليسترول وضغط الدم، الكلى والكبد الدهني، القولون العصبي، تكيس المبايض، الحمل والرضاعة، تغذية الأطفال وكبار السن، ومرضى الأورام.
 - [الخدمات | مركز دايت كور](https://dietcore-clinic.github.io/ar/services.html): استشارة ومتابعة تغذية علاجية أونلاين في مركز دايت كور للتغذية العلاجية، بإشراف د. أميرة عبدالله، للسمنة والنحافة والأمراض المزمنة، لجميع الدول العربية. الحجز والاستفسار عبر الواتساب.
-- [المواعيد المتاحة | مركز دايت كور](https://dietcore-clinic.github.io/ar/schedule.html): المواعيد المتاحة للحجز في مركز دايت كور، وتأكيد الحجز عبر الواتساب.
+- [المواعيد المتاحة | مركز دايت كور](https://dietcore-clinic.github.io/ar/schedule.html): المواعيد المتاحة للحجز في مركز دايت كور بتوقيت القاهرة: اختيار اليوم والساعة، ثم تأكيد الحجز عبر واتساب، والمواعيد تُقرأ من تقويم المركز مباشرة.
 - [المقالات | مركز دايت كور](https://dietcore-clinic.github.io/ar/articles.html): مقالات تغذية علاجية موثّقة بمصادرها: الألياف والبروتين والملح والماء، مقاومة الإنسولين والصيام المتقطع، الأكل العاطفي، طبق السكري، التغذية في الحمل، وما يناسب من يستخدم أدوية إنقاص الوزن.
-- [فيديوهات | مركز دايت كور](https://dietcore-clinic.github.io/ar/videos.html): فيديوهات قصيرة عن التغذية العلاجية مع د. أميرة عبدالله، مركز دايت كور.
-- [الأسئلة الشائعة | مركز دايت كور](https://dietcore-clinic.github.io/ar/faq.html): أسئلة شائعة عن الاستشارة أونلاين والحجز والمواعيد والدفع والخصوصية في دايت كور.
+- [فيديوهات | مركز دايت كور](https://dietcore-clinic.github.io/ar/videos.html): فيديوهات قصيرة عن التغذية العلاجية مع د. أميرة عبدالله: شرح مبسط لكل موضوع، مع روابط المقالات التي تشرحه بالتفصيل والمصادر.
+- [الأسئلة الشائعة | مركز دايت كور](https://dietcore-clinic.github.io/ar/faq.html): أسئلة شائعة عن الاستشارة أونلاين والحجز والمواعيد والدفع والخصوصية في مركز دايت كور للتغذية العلاجية، بإجابات مباشرة من غير وعود.
 - [التواصل | مركز دايت كور](https://dietcore-clinic.github.io/ar/contact.html): مراسلة على الواتساب الحجز باختيار اليوم والساعة وكتابة البيانات من صفحة المواعيد المتاحة، والأوقات المعروضة فيها هي أوقات الحجز.
-- [تقييمات المرضى | مركز دايت كور](https://dietcore-clinic.github.io/ar/reviews.html): تقييمات المرضى في دايت كور: تجارب منشورة بكلمات أصحابها، دون بيانات شخصية أو تفاصيل طبية.
-- [سياسة الخصوصية | مركز دايت كور](https://dietcore-clinic.github.io/ar/privacy.html): ما يجمعه موقع دايت كور وما لا يجمعه، وأين تُحفظ البيانات، وحقوق المريض في الحذف.
+- [تقييمات المرضى | مركز دايت كور](https://dietcore-clinic.github.io/ar/reviews.html): تقييمات المرضى في مركز دايت كور: تجارب منشورة بكلمات أصحابها، دون بيانات شخصية أو تفاصيل طبية، ومعها ما يمكن توقعه من الاستشارة.
+- [سياسة الخصوصية | مركز دايت كور](https://dietcore-clinic.github.io/ar/privacy.html): ما يجمعه موقع مركز دايت كور وما لا يجمعه، وأين تُحفظ بيانات الحجز، وعدّاد الزيارات وما يقيسه، وحقوق المريض في الاطلاع والحذف.
 
 ## Conditions
 - [تغذية الرياضيين: الطاقة والبروتين والتوقيت](https://dietcore-clinic.github.io/ar/condition-athletes.html): تغذية الرياضي تُبنى على نوع التمرين وحجمه وتوقيته: طاقة كافية، بروتين موزع، كربوهيدرات حول التمرين، وماء وأملاح، لا على مكملات تُباع بالوعود.
@@ -39,12 +39,12 @@
 - [النحافة وزيادة الوزن الصحية: ما يبني الوزن فعلًا](https://dietcore-clinic.github.io/ar/condition-underweight.html): النحافة ليست دائمًا صحة: كيف تُقيَّم، وما الأكل الذي يبني وزنًا وعضلًا لا دهنًا، ومتى تكون النحافة علامة على حالة تحتاج فحصًا.
 
 ## Services
-- [الاستشارة الأولى أونلاين | مركز دايت كور](https://dietcore-clinic.github.io/ar/service-first-consultation.html): جلسة أولى لتقييم الحالة مع أخصائي التغذية العلاجية، تُعقد أونلاين بالفيديو أو الهاتف.
-- [خطة غذائية مكتوبة بعد الجلسة | مركز دايت كور](https://dietcore-clinic.github.io/ar/service-meal-plan.html): خطة غذائية مكتوبة ومفصلة تُرسل بعد المكالمة، تراعي الحالة الصحية والتحاليل والأدوية والميزانية.
-- [التوعية الغذائية الموثّقة | مركز دايت كور](https://dietcore-clinic.github.io/ar/service-nutrition-guidance.html): إرشادات غذائية لكل حالة، موثّقة بمصادرها، بعيدًا عن الوعود والإعلانات.
-- [تعديل الخطة والتوصيات | مركز دايت كور](https://dietcore-clinic.github.io/ar/service-plan-review.html): تعديل الخطة الغذائية والتوصيات أثناء المتابعة بحسب الوزن والتحاليل والأدوية والظروف.
-- [الاستشارة بالفيديو أو الهاتف لجميع الدول العربية | مركز دايت كور](https://dietcore-clinic.github.io/ar/service-video-or-phone.html): استشارة ومتابعة تغذية علاجية أونلاين بالفيديو أو الهاتف لجميع الدول العربية، والمواعيد بتوقيت القاهرة.
-- [المتابعة الأسبوعية | مركز دايت كور](https://dietcore-clinic.github.io/ar/service-weekly-followup.html): مراجعة الوزن والوجبات مع أخصائي التغذية العلاجية بشكل دوري، مع تعديل التوصيات.
+- [الاستشارة الأولى أونلاين | مركز دايت كور](https://dietcore-clinic.github.io/ar/service-first-consultation.html): الاستشارة الأولى أونلاين بالفيديو أو الهاتف: تقييم الحالة والتاريخ المرضي والتحاليل والأكل اليومي، ثم خطة غذائية مكتوبة ومتابعة تُحدَّد بحسب الحالة.
+- [خطة غذائية مكتوبة بعد الجلسة | مركز دايت كور](https://dietcore-clinic.github.io/ar/service-meal-plan.html): خطة غذائية مكتوبة ومفصلة تُرسل بعد المكالمة، تراعي الحالة الصحية والتحاليل والأدوية والميزانية والأكل المتاح في البيت، مع بدائل وكميات واضحة.
+- [التوعية الغذائية الموثّقة | مركز دايت كور](https://dietcore-clinic.github.io/ar/service-nutrition-guidance.html): إرشادات تغذية علاجية لكل حالة، موثّقة بمصادرها وبعيدة عن الوعود: ما يُؤكل وما يُعدَّل، مع متابعة أونلاين وخطة مكتوبة تُبنى على التحاليل والأدوية.
+- [تعديل الخطة والتوصيات | مركز دايت كور](https://dietcore-clinic.github.io/ar/service-plan-review.html): مراجعة الخطة الغذائية أثناء المتابعة أونلاين بحسب الوزن والتحاليل والأدوية والظروف، مع بدائل عملية للأكل اليومي وتعديل واضح كل أسبوع.
+- [الاستشارة بالفيديو أو الهاتف لجميع الدول العربية | مركز دايت كور](https://dietcore-clinic.github.io/ar/service-video-or-phone.html): استشارة ومتابعة تغذية علاجية أونلاين بالفيديو أو الهاتف لجميع الدول العربية، والمواعيد بتوقيت القاهرة، والحجز مؤكد عبر واتساب المركز.
+- [المتابعة الأسبوعية | مركز دايت كور](https://dietcore-clinic.github.io/ar/service-weekly-followup.html): متابعة تغذية أونلاين أسبوعية: مراجعة الوزن والوجبات والالتزام مع أخصائية التغذية العلاجية، وتعديل الكميات والبدائل على النتائج لا على التوقع.
 
 ## Articles
 - [الكحول والتغذية: كيف يتأثر الجسم بما يُشرب وما يُؤكل](https://dietcore-clinic.github.io/ar/article-alcohol-nutrition.html): كيف يؤثر شرب الكحول على التغذية والأمعاء والكبد والمناعة، ولماذا يرتبط سوء التغذية بشدة مرض الكبد، وما تفعله التغذية في العلاج وما لا تفعله.
@@ -81,6 +81,7 @@
 - [التهاب البنكرياس الحاد: متى يعود الأكل، ولماذا لم يبقَ الصيام هو القاعدة؟](https://dietcore-clinic.github.io/ar/article-pancreatitis-nutrition.html): ما يوصي به دليل الكلية الأمريكية لأمراض الجهاز الهضمي 2024 عن الأكل المبكر في التهاب البنكرياس الحاد، والفرق بين الحالة البسيطة والشديدة، ولماذا لا يُستخدم التغذية الوريدية إن أمكن.
 - [تكيس المبايض: ما تساعد فيه التغذية وما لا تكفي وحدها | مركز دايت كور](https://dietcore-clinic.github.io/ar/article-pcos.html): دورة غير منتظمة، وزيادة في الوزن يصعب تفسيرها، وشعر زائد أو تساقط في الشعر، وحبوب في الوجه، وتقرير سونار يقول «تكيس مبايض». الحالة شائعة عند النساء في سن…
 - [طبق السكري: كيف تضبطون وجباتكم دون حساب الكربوهيدرات | مركز دايت كور](https://dietcore-clinic.github.io/ar/article-plate.html): تساعد طريقة «طبق السكري» الصادرة عن الجمعية الأمريكية للسكري (ADA) على ضبط الوجبة ببساطة ودون وزن أو حسابات. يكفي طبق قطره نحو تسع بوصات (طبق متوسط).
+- [التغذية بعد الولادة: احتياج الأم والرضاعة والعودة للوزن | مركز دايت كور](https://dietcore-clinic.github.io/ar/article-postpartum-nutrition.html): ما يتغيّر في احتياج الأم بعد الولادة: الحديد والكالسيوم وفيتامين د وB12 وأوميغا 3، والطاقة أثناء الرضاعة، والعودة للوزن بمعدل واقعي بلا حمية قاسية.
 - [التغذية في الحمل: ما يحتاج إلى مكمّل وما لا يحتاج | مركز دايت كور](https://dietcore-clinic.github.io/ar/article-pregnancy.html): الحمل ليس وقت الأكل عن شخصين، ولا وقت اتباع حمية لإنقاص الوزن، بل وقت قرارات صغيرة تؤثر في صحة الأم والجنين. وأكثر ما يثير الحيرة لدى الحوامل هو المكمّلات…
 - [البروبيوتيك: ما يثبت علميًا وما لا يثبت، ولماذا النوع أهم من الاسم](https://dietcore-clinic.github.io/ar/article-probiotics.html): ما هي البروبيوتيك فعلًا، ولماذا تُوصف بالسلالة لا بالمنتج، وأين توجد أدلة معقولة على الفائدة، وما لا تستطيع أن تفعله، ومن يجب أن يحذر منها.
 - [البروتين في المرض المزمن: كم يحتاج الجسم فعلًا؟](https://dietcore-clinic.github.io/ar/article-protein-chronic-disease.html): لماذا يزيد احتياج البروتين في المرض المزمن، والأرقام الموصى بها بالغرام لكل كيلوغرام مع مصادرها، والاستثناء المهم في مرض الكلى، ولماذا لا تُؤخذ مكملات البروتين بلا تقييم.
@@ -101,4 +102,4 @@
 - [About the specialist | Diet Core Centre](https://dietcore-clinic.github.io/en/about.html): The work starts with the case itself: health history, medication, blood work, then a written plan adjusted through follow-up until the goal is reached…
 - [Conditions we follow | Diet Core Centre](https://dietcore-clinic.github.io/en/conditions.html): Conditions followed at Diet Core: obesity and weight loss, underweight, type 2 diabetes, cholesterol and blood pressure, kidney disease and fatty liver, IBS, PCOS, pregnancy and breastfeeding, children and older adults, and oncology patients.
 - [Services | Diet Core Centre](https://dietcore-clinic.github.io/en/services.html): Online therapeutic nutrition consultation and follow-up at Diet Core Therapeutic Nutrition Centre, under the supervision of Dr Amira Abdallah, for obesity, underweight and chronic disease, across the Arab world. Booking and inquiries via WhatsApp.
-- [Booking & Inquiries via WhatsApp | Diet Core Centre](https://dietcore-clinic.github.io/en/schedule.html): All times are Cairo time and the session lasts 30 minutes. Pick a day, then a time. How the online consultation works, step by step .
+- [Booking & Inquiries via WhatsApp | Diet Core Centre](https://dietcore-clinic.github.io/en/schedule.html): Available appointment slots at Diet Core in Cairo time: choose the day and hour, then confirm on WhatsApp. Slots are read directly from the centre calendar.
