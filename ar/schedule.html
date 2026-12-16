@@ -73,7 +73,7 @@ body{font-family:var(--bf)}</style><style>
 .sched .payrow.ref b{font-size:15px;letter-spacing:0;color:#5f8a3f;white-space:nowrap}
 .sched .payrow.ref span{white-space:nowrap}
 
-.sched .sendrow{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0 0}
+.sched .sendrow{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0 0}.sendrow[hidden]{display:none!important}
 .sched .sendrow .btn{flex:1 1 220px;text-align:center;border:0;font:inherit;font-weight:700;cursor:pointer}
 .sched .sendrow .btn.mail{background:#fff;color:#22332d;border:2px solid #C17D45;box-shadow:none}
 </style><style>/* watermark 2026-12-09 */
@@ -256,7 +256,7 @@ body{background-image:url(../logo-mark-wm.png);background-repeat:repeat-y;backgr
   <p class="hint">تُستخدم هذه البيانات لتجهيز ملف الجلسة، وتُرسَل إلى سجل خاص داخل حساب المركز على جوجل، ولا تُنشَر على الموقع.</p>
 </div>
 <div id="s4" class="pane" hidden>
-  <h2 id="h4">تم إرسال الطلب</h2><p class="lead" id="l4">بانتظار تأكيد الدكتور. تتم مراجعة التحويل والرد على الرسالة بتأكيد الموعد.</p>
+  <h2 id="h4">تم إرسال الطلب</h2><p class="lead" id="l4">بانتظار تأكيد الدكتور. تتم مراجعة التحويل والرد على الرسالة بتأكيد الموعد.</p><div class="sendrow" id="warow" hidden><a id="wafb" class="btn" href="https://wa.me/201064729530" target="_blank" rel="noopener">إرسال الطلب على واتساب</a></div>
   <div class="conf">
     <div class="r"><span>الموعد</span><b id="cslot">—</b></div>
     <div class="r"><span>رقم الحجز</span><b id="cref" dir="ltr">—</b></div>
@@ -373,7 +373,7 @@ body{background-image:url(../logo-mark-wm.png);background-repeat:repeat-y;backgr
   }
   var BOOK_ENDPOINT='https://script.google.com/macros/s/AKfycbwDWOx9wAi_YvdPPgOHfB3sczJOhynPMHsvVUEPiuy_NuTtbJ87myvEooQvmmoTK16S/exec';function postBooking(){try{var payload={ref:ref,slot:window.dcFmtSlot(cur.t),slotIso:new Date(cur.t).toISOString(),name:v('nm'),age:v('ag'),phone:v('ph'),city:v('ct'),complaint:v('cc'),notes:v('nt'),hp:v('hp')};if(!BOOK_ENDPOINT)return Promise.resolve();return fetch(BOOK_ENDPOINT,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(payload)}).catch(function(){});}catch(e){return Promise.resolve();}}
 document.getElementById('send').onclick=function(){
-  function goOn(){sent=true;postBooking();window.open('https://wa.me/'+window.DC.wa+'?text='+encodeURIComponent(collect()),'_blank');document.getElementById('h4').textContent=T.hsent;document.getElementById('l4').textContent=T.lsent;document.getElementById('cslot').textContent=window.dcFmtSlot(cur.t);document.getElementById('cref').textContent=ref;go(3);}
+  function goOn(){sent=true;postBooking();var waUrl='https://wa.me/'+window.DC.wa+'?text='+encodeURIComponent(collect()),waWin=null;try{waWin=window.open(waUrl,'_blank');}catch(e){}var wafb=document.getElementById('wafb'),warow=document.getElementById('warow');if(wafb){wafb.href=waUrl;}if(warow){warow.hidden=!!(waWin&&!waWin.closed);}document.getElementById('h4').textContent=T.hsent;document.getElementById('l4').textContent=T.lsent;document.getElementById('cslot').textContent=window.dcFmtSlot(cur.t);document.getElementById('cref').textContent=ref;go(3);}
   if(!window.DC.endpoint||!window.dcCheckSlot){goOn();return;}
   var settled=false;
   var guard=setTimeout(function(){if(settled)return;settled=true;goOn();},2500);
