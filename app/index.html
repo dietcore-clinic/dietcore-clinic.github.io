@@ -266,14 +266,14 @@ function drawWeights(){
   if(!arr.length){list.innerHTML='<li><span class="muted">لا توجد قياسات بعد.</span></li>';}
   arr.forEach(function(w){
     var li=document.createElement('li');
-    li.innerHTML='<span>'+w.v+' كجم</span><span class="muted">'+w.d+'</span>';
+    var dd;try{dd=new Date(w.d).toLocaleDateString('ar-EG',{day:'numeric',month:'short'});}catch(e){dd=w.d;}li.innerHTML='<span>'+w.v+' كجم</span><span class="muted">'+dd+'</span>';
     list.appendChild(li);
   });
   var last=S.weights[S.weights.length-1];
   $('statWeight').textContent=last?(last.v+' كجم'):'—';
   if(S.weights.length>1){
     var a=S.weights[0].v,b=last.v,diff=(b-a).toFixed(1);
-    $('wDelta').textContent=(diff>0?'+':'')+diff+' كجم من أول قياس';
+    $('wDelta').innerHTML='<span dir="ltr">'+(diff>0?'+':'')+diff+'</span> كجم من أول قياس';
   }else{$('wDelta').textContent='—';}
   chart();
 }
