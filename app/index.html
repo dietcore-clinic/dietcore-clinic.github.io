@@ -139,7 +139,7 @@ code{font-family:ui-monospace,Menlo,monospace;direction:ltr;display:inline-block
     </div>
     <div class="card">
       <div class="row"><b>حالة الحساب</b><span class="pill wait" id="accState">غير مفعّل</span></div>
-      <p class="hint" id="accHint">الاشتراك ١٥٠ جنيه شهريًا على 01064729530 عبر إنستاباي أو فودافون كاش، ثم صورة التحويل على واتساب، ويصلك كود التفعيل.</p>
+      <p class="hint" id="accHint">الاشتراك ٤٠٠ جنيه شهريًا على 01064729530 عبر إنستاباي أو فودافون كاش، ثم صورة التحويل على واتساب، ويصلك كود التفعيل.</p>
       <label for="code">كود التفعيل</label><input id="code" placeholder="DC-XXXX" dir="ltr">
       <button class="btn" style="margin-top:12px" id="actBtn">تفعيل</button>
       <a class="btn ghost" style="margin-top:10px" href="https://wa.me/201064729530">واتساب المركز</a>
@@ -176,7 +176,7 @@ function daysLeft(){if(!S.until)return 0;var ms=new Date(S.until).getTime()-Date
 function untilText(){try{return new Date(S.until).toLocaleDateString('ar-EG',{day:'numeric',month:'long',year:'numeric'});}catch(e){return S.until;}}
 function lockCard(what){
   return '<div class="card"><div class="row"><b>'+what+'</b><span class="pill wait">الاشتراك منتهي</span></div>'+
-    '<p class="hint">الاشتراك ١٥٠ جنيه شهريًا. للتجديد: إنستاباي أو فودافون كاش على <b dir="ltr">01064729530</b>، وبعد التحويل يصلك كود تجديد من المركز.</p>'+
+    '<p class="hint">الاشتراك ٤٠٠ جنيه شهريًا. للتجديد: إنستاباي أو فودافون كاش على <b dir="ltr">01064729530</b>، وبعد التحويل يصلك كود تجديد من المركز.</p>'+
     '<a class="btn ghost" style="margin-top:12px" href="https://wa.me/201064729530">تجديد على واتساب</a></div>';
 }
 function $(id){return document.getElementById(id);}
@@ -233,9 +233,9 @@ function drawActivation(){
   }else{
     p.textContent=S.until?'منتهي':'غير مفعّل';p.className='pill wait';
     b.innerHTML='<div class="banner">'+(S.until?'انتهى الاشتراك في '+untilText()+'.':'الاشتراك غير مفعّل.')+
-      ' الاشتراك ١٥٠ جنيه شهريًا على <b dir="ltr">01064729530</b> (إنستاباي أو فودافون كاش)، ثم صورة التحويل على واتساب، ويصلك كود التفعيل.</div>';
+      ' الاشتراك ٤٠٠ جنيه شهريًا على <b dir="ltr">01064729530</b> (إنستاباي أو فودافون كاش)، ثم صورة التحويل على واتساب، ويصلك كود التفعيل.</div>';
   }
-  var hint=$('accHint'); if(hint){hint.textContent=active()?'اشتراك شهري ١٥٠ جنيه. التجديد يدوي من المركز بعد التحويل.':'الاشتراك ١٥٠ جنيه شهريًا على 01064729530 عبر إنستاباي أو فودافون كاش، ثم صورة التحويل على واتساب، ويصلك كود التفعيل.';}
+  var hint=$('accHint'); if(hint){hint.textContent=active()?'اشتراك شهري ٤٠٠ جنيه. التجديد يدوي من المركز بعد التحويل.':'الاشتراك ٤٠٠ جنيه شهريًا على 01064729530 عبر إنستاباي أو فودافون كاش، ثم صورة التحويل على واتساب، ويصلك كود التفعيل.';}
 }
 $('actBtn').onclick=function(){
   var c=($('code').value||'').trim().toUpperCase();
