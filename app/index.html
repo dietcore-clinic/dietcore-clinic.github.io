@@ -346,7 +346,16 @@ window.addEventListener('online',netBadge);window.addEventListener('offline',net
 $('nm').value=S.name||'';$('ph').value=S.phone||'';
 drawCups();drawPlan();drawActivation();drawWeights();drawLogs();
 
-if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js').catch(function(){});}
+if('serviceWorker' in navigator){
+  var reloaded=false;
+  navigator.serviceWorker.addEventListener('controllerchange',function(){
+    if(reloaded)return; reloaded=true; location.reload();
+  });
+  navigator.serviceWorker.register('sw.js?v=2',{updateViaCache:'none'}).then(function(reg){
+    try{reg.update();}catch(e){}
+    setInterval(function(){try{reg.update();}catch(e){}},60*60*1000);
+  }).catch(function(){});
+}
 })();
 </script>
 </body>
