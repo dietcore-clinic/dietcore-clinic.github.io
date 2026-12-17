@@ -325,6 +325,18 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dietcore-clinic.github.io/ar/article-iron-children.html"/>
   </url>
   <url>
+    <loc>https://dietcore-clinic.github.io/ar/article-kidney-stones.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dietcore-clinic.github.io/ar/article-kidney-stones.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dietcore-clinic.github.io/en/article-kidney-stones.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dietcore-clinic.github.io/ar/article-kidney-stones.html"/>
+  </url>
+  <url>
+    <loc>https://dietcore-clinic.github.io/en/article-kidney-stones.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dietcore-clinic.github.io/ar/article-kidney-stones.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dietcore-clinic.github.io/en/article-kidney-stones.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dietcore-clinic.github.io/ar/article-kidney-stones.html"/>
+  </url>
+  <url>
     <loc>https://dietcore-clinic.github.io/ar/article-labels.html</loc>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dietcore-clinic.github.io/ar/article-labels.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://dietcore-clinic.github.io/en/article-labels.html"/>
@@ -383,6 +395,18 @@
     <xhtml:link rel="alternate" hreflang="ar" href="https://dietcore-clinic.github.io/ar/article-micro.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://dietcore-clinic.github.io/en/article-micro.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dietcore-clinic.github.io/ar/article-micro.html"/>
+  </url>
+  <url>
+    <loc>https://dietcore-clinic.github.io/ar/article-migraine-diet.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dietcore-clinic.github.io/ar/article-migraine-diet.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dietcore-clinic.github.io/en/article-migraine-diet.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dietcore-clinic.github.io/ar/article-migraine-diet.html"/>
+  </url>
+  <url>
+    <loc>https://dietcore-clinic.github.io/en/article-migraine-diet.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dietcore-clinic.github.io/ar/article-migraine-diet.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dietcore-clinic.github.io/en/article-migraine-diet.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dietcore-clinic.github.io/ar/article-migraine-diet.html"/>
   </url>
   <url>
     <loc>https://dietcore-clinic.github.io/ar/article-omega3.html</loc>
@@ -527,6 +551,30 @@
     <xhtml:link rel="alternate" hreflang="ar" href="https://dietcore-clinic.github.io/ar/article-salt.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://dietcore-clinic.github.io/en/article-salt.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dietcore-clinic.github.io/ar/article-salt.html"/>
+  </url>
+  <url>
+    <loc>https://dietcore-clinic.github.io/ar/article-sickle-cell-nutrition.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dietcore-clinic.github.io/ar/article-sickle-cell-nutrition.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dietcore-clinic.github.io/en/article-sickle-cell-nutrition.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dietcore-clinic.github.io/ar/article-sickle-cell-nutrition.html"/>
+  </url>
+  <url>
+    <loc>https://dietcore-clinic.github.io/en/article-sickle-cell-nutrition.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dietcore-clinic.github.io/ar/article-sickle-cell-nutrition.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dietcore-clinic.github.io/en/article-sickle-cell-nutrition.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dietcore-clinic.github.io/ar/article-sickle-cell-nutrition.html"/>
+  </url>
+  <url>
+    <loc>https://dietcore-clinic.github.io/ar/article-steroids-weight.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dietcore-clinic.github.io/ar/article-steroids-weight.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dietcore-clinic.github.io/en/article-steroids-weight.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dietcore-clinic.github.io/ar/article-steroids-weight.html"/>
+  </url>
+  <url>
+    <loc>https://dietcore-clinic.github.io/en/article-steroids-weight.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dietcore-clinic.github.io/ar/article-steroids-weight.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dietcore-clinic.github.io/en/article-steroids-weight.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dietcore-clinic.github.io/ar/article-steroids-weight.html"/>
   </url>
   <url>
     <loc>https://dietcore-clinic.github.io/ar/article-surgery-nutrition.html</loc>
