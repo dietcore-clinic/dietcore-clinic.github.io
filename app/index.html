@@ -224,6 +224,11 @@ function drawCups(){
 }
 
 /* ---------- plan ---------- */
+function loadPlan(){
+  if(!S.phone)return;
+  loadPlan();
+}
+
 var DAYNAMES=['السبت','الأحد','الاثنين','الثلاثاء','الأربعاء','الخميس','الجمعة'];
 function esc2(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
 function drawPlan(){
@@ -281,6 +286,7 @@ $('actBtn').onclick=function(){
     if(res.ok){
       S.until=res.until; S.code=c; S.phone=ph; S.name=nm||S.name; save();
       drawActivation();drawPlan();drawWeights();drawLogs();
+      loadPlan();
       alert('تم التفعيل. الاشتراك ساري حتى '+untilText()+'.');
     }else if(res.reason==='used'){
       alert('الكود ده مستخدم على رقم تاني. كلّمينا على واتساب.');
@@ -406,7 +412,7 @@ if('serviceWorker' in navigator){
   navigator.serviceWorker.addEventListener('controllerchange',function(){
     if(reloaded)return; reloaded=true; location.reload();
   });
-  navigator.serviceWorker.register('sw.js?v=4',{updateViaCache:'none'}).then(function(reg){
+  navigator.serviceWorker.register('sw.js?v=5',{updateViaCache:'none'}).then(function(reg){
     try{reg.update();}catch(e){}
     setInterval(function(){try{reg.update();}catch(e){}},60*60*1000);
   }).catch(function(){});

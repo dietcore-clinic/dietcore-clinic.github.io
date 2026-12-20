@@ -1,5 +1,5 @@
 /* مركز دايت كور — service worker: offline shell */
-var CACHE='dc-app-v4';
+var CACHE='dc-app-v5';
 var FILES=['/app/','/app/index.html','/app/manifest.webmanifest','/app/icons/icon-192.png','/app/icons/icon-512.png','/app/icons/maskable-512.png','/logo-mark.png'];
 self.addEventListener('install',function(e){
   e.waitUntil(caches.open(CACHE).then(function(c){return c.addAll(FILES);}).then(function(){return self.skipWaiting();}));
