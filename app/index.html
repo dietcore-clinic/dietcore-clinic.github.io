@@ -224,23 +224,35 @@ function drawCups(){
 }
 
 /* ---------- plan ---------- */
+var DAYNAMES=['السبت','الأحد','الاثنين','الثلاثاء','الأربعاء','الخميس','الجمعة'];
+function esc2(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
 function drawPlan(){
   var st=$('planState'),box=$('planBox');
-  if(!active()){
-    st.textContent='موقوفة';st.className='pill wait';
-    $('planToday').textContent='الوصول للخطة متوقف لحد تجديد الاشتراك.';
-    box.innerHTML=lockCard('خطتي الغذائية');return;
-  }
-  if(S.plan&&S.plan.approved){
+  var P=S.plan;
+  if(P&&P.days&&P.days.length){
+    var h='';
+    for(var i=0;i<P.days.length;i++){
+      var d=P.days[i]; if(!d) continue;
+      var meals=[['فطار',d.b],['سناك',d.s1],['غدا',d.l],['سناك',d.s2],['عشا',d.d]];
+      var any=false;
+      for(var m=0;m<meals.length;m++){ if((meals[m][1]||'').trim()) any=true; }
+      if(!any) continue;
+      h+='<div class="card"><div class="row"><b>'+(DAYNAMES[i]||('يوم '+(i+1)))+'</b></div>';
+      for(var m2=0;m2<meals.length;m2++){
+        if((meals[m2][1]||'').trim()) h+='<p><b>'+meals[m2][0]+':</b> '+esc2(meals[m2][1])+'</p>';
+      }
+      h+='</div>';
+    }
+    if(P.notes) h+='<div class="card"><div class="row"><b>ملاحظات</b></div><p>'+esc2(P.notes)+'</p></div>';
+    if(S.planApproved) h+='<p class="muted" style="margin:12px 2px">اعتُمدت في '+esc2(S.planApproved)+'</p>';
+    if(!h) h='<div class="plan-empty">الخطة معتمدة لكن مفيش وجبات مكتوبة فيها بعد.</div>';
     st.textContent='معتمدة';st.className='pill ok';
-    $('planToday').textContent=S.plan.meals||'الخطة معتمدة ومتاحة في تبويب «خطتي».';
-    box.innerHTML='<div class="card"><div class="row"><b>خطة معتمدة</b><span class="pill ok">من الدكتور</span></div><p>'+
-      (S.plan.summary||'')+'</p></div>';
-  }else{
-    st.textContent='بانتظار الخطة';st.className='pill wait';
-    $('planToday').textContent='لم تصل خطة بعد. تُكتب الخطة بواسطة الدكتور وتُعتمد قبل أن تظهر هنا.';
-    box.innerHTML='<div class="plan-empty">لا توجد خطة معتمدة بعد.<br>تُكتب الخطة بواسطة الدكتور وتُعتمد قبل أن تصلك.</div>';
+    $('planToday').textContent='خطتك معتمدة'+(S.planApproved?' — '+S.planApproved:'');
+    box.innerHTML=h;return;
   }
+  st.textContent='بانتظار الخطة';st.className='pill wait';
+  $('planToday').textContent='لم تصل خطة بعد. تُكتب الخطة بواسطة الدكتور وتُعتمد قبل أن تظهر هنا.';
+  box.innerHTML='<div class="plan-empty">لا توجد خطة معتمدة بعد.<br>تُكتب الخطة بواسطة الدكتور وتُعتمد قبل أن تصلك.</div>';
 }
 
 /* ---------- activation ---------- */
@@ -383,6 +395,10 @@ if(S.phone){
     if(!res)return;
     if(res.ok&&res.until){ S.until=res.until; save(); drawActivation(); drawPlan(); drawWeights(); drawLogs(); }
   });
+  jsonp({app:'plan',phone:S.phone},function(res){
+    if(!res)return;
+    if(res.ok){ S.plan=res.plan||null; S.planApproved=res.approved||''; save(); drawPlan(); }
+  });
 }
 
 if('serviceWorker' in navigator){
@@ -390,7 +406,7 @@ if('serviceWorker' in navigator){
   navigator.serviceWorker.addEventListener('controllerchange',function(){
     if(reloaded)return; reloaded=true; location.reload();
   });
-  navigator.serviceWorker.register('sw.js?v=3',{updateViaCache:'none'}).then(function(reg){
+  navigator.serviceWorker.register('sw.js?v=4',{updateViaCache:'none'}).then(function(reg){
     try{reg.update();}catch(e){}
     setInterval(function(){try{reg.update();}catch(e){}},60*60*1000);
   }).catch(function(){});

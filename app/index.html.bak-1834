@@ -1,0 +1,401 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>مركز دايت كور — تطبيق المتابعة</title>
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="theme-color" content="#22332d">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="دايت كور">
+<style>
+:root{--cream:#EBE2D0;--navy:#22332d;--gold:#C17D45;--ink:#22332d;--muted:#6b7a74;--line:#e6dbc7;--card:#fff;--green:#94B672;--blue:#8ABCD7}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0}
+body{background:var(--cream);color:var(--ink);font-family:'Noto Naskh Arabic','Segoe UI',Tahoma,Arial,sans-serif;font-size:16px;line-height:1.7;padding-bottom:calc(78px + env(safe-area-inset-bottom))}
+header.app{position:sticky;top:0;z-index:20;background:linear-gradient(135deg,#22332d,#3d5249);color:#fff;padding:calc(12px + env(safe-area-inset-top)) 16px 12px;display:flex;align-items:center;gap:10px;box-shadow:0 6px 18px rgba(34,51,45,.18)}
+header.app img{width:34px;height:34px;object-fit:contain;background:#fff;border-radius:9px;padding:3px}
+header.app b{display:block;font-size:15px;line-height:1.4}
+header.app span{display:block;font-size:11.5px;color:#cfc6b4;line-height:1.4}
+#net{margin-inline-start:auto;font-size:11px;background:rgba(255,255,255,.14);padding:3px 9px;border-radius:999px;color:#e7dfd0}
+main{padding:14px 14px 8px;max-width:640px;margin:0 auto}
+section[data-screen]{display:none}
+section[data-screen].on{display:block}
+h1{font-size:20px;margin:2px 0 12px}
+h2{font-size:16px;margin:18px 0 8px;color:var(--navy)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 15px;box-shadow:0 6px 18px rgba(34,51,45,.06);margin:0 0 12px}
+.card p{margin:0;font-size:14px;color:#4a5751}
+.row{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.muted{color:var(--muted);font-size:13px}
+.btn{display:flex;align-items:center;justify-content:center;min-height:50px;width:100%;border:0;border-radius:13px;background:var(--navy);color:#fff;font:inherit;font-weight:700;font-size:15.5px;text-decoration:none;cursor:pointer}
+.btn.ghost{background:#fff;color:var(--navy);border:2px solid var(--gold)}
+.btn:active{transform:translateY(1px)}
+input,select,textarea{width:100%;font:inherit;font-size:15px;padding:11px 12px;border:1px solid var(--line);border-radius:12px;background:#fff;color:var(--ink)}
+label{display:block;font-size:13px;color:var(--muted);margin:10px 0 4px}
+.cups{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.cup{width:34px;height:44px;border-radius:8px 8px 12px 12px;border:2px solid #cfe0e8;background:#f4fafc;cursor:pointer;position:relative}
+.cup.on{background:var(--blue);border-color:#6aa6c4}
+.stat{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.stat div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:11px 12px}
+.stat b{display:block;font-size:19px;color:var(--navy)}
+.stat span{font-size:12px;color:var(--muted)}
+ul.list{list-style:none;margin:0;padding:0}
+ul.list li{display:flex;justify-content:space-between;gap:10px;padding:9px 0;border-bottom:1px solid #f0e8d8;font-size:14px}
+ul.list li:last-child{border-bottom:0}
+.pill{font-size:11.5px;padding:2px 9px;border-radius:999px;background:#f3ecdd;color:#7a6a4f;white-space:nowrap}
+.pill.ok{background:#e7f1e0;color:#4c6b34}
+.pill.wait{background:#fbeee0;color:#96602c}
+.banner{background:#fbeee0;border:1px solid #efd3b6;color:#7c4f22;border-radius:14px;padding:12px 14px;font-size:13.5px;margin:0 0 12px}
+.banner.ok{background:#e7f1e0;border-color:#cfe0bf;color:#3f5c2b}
+canvas{width:100%;height:110px;display:block}
+nav.tabs{position:fixed;inset-inline:0;bottom:0;z-index:30;background:#fff;border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(5,1fr);padding:6px 4px calc(6px + env(safe-area-inset-bottom));box-shadow:0 -6px 20px rgba(34,51,45,.07)}
+nav.tabs button{background:none;border:0;font:inherit;color:#8b968f;font-size:11px;display:flex;flex-direction:column;align-items:center;gap:3px;padding:6px 2px;cursor:pointer}
+nav.tabs button svg{width:22px;height:22px}
+nav.tabs button.on{color:var(--navy);font-weight:700}
+nav.tabs button.on svg{color:var(--gold)}
+.hint{font-size:12.5px;color:var(--muted);margin-top:8px}
+.plan-empty{border:2px dashed #dccfb6;border-radius:16px;padding:18px;text-align:center;color:#7a6a4f;font-size:14px;background:#fdfaf3}
+code{font-family:ui-monospace,Menlo,monospace;direction:ltr;display:inline-block}
+</style>
+</head>
+<body>
+<header class="app">
+  <img src="../logo-mark.png" alt="">
+  <div><b>مركز دايت كور</b><span>تطبيق المتابعة</span></div>
+  <span id="net">يعمل</span>
+</header>
+
+<main>
+  <!-- اليوم -->
+  <section data-screen="today" class="on">
+    <h1>اليوم</h1>
+    <div id="activationBanner"></div>
+    <div class="card">
+      <div class="row"><b>الماء</b><span class="muted" id="waterCount">0 من 8</span></div>
+      <div class="cups" id="cups"></div>
+      <p class="hint">اضغطي على الكوب لتسجيل كوب ماء. الهدف تقديري ويُعدَّل بحسب تعليمات الدكتور.</p>
+    </div>
+    <div class="card">
+      <div class="row"><b>وجبات اليوم</b><span class="pill" id="planState">بانتظار الخطة</span></div>
+      <p id="planToday">لم تصل خطة بعد. تُكتب الخطة بواسطة الدكتور وتُعتمد قبل أن تظهر هنا.</p>
+    </div>
+    <div class="stat">
+      <div><b id="statWeight">—</b><span>آخر وزن مسجّل</span></div>
+      <div><b id="statLogs">0</b><span>سجلات هذا الأسبوع</span></div>
+    </div>
+    <h2>الموعد القادم</h2>
+    <div class="card"><p id="nextAppt">لا يوجد موعد مسجّل في التطبيق.</p>
+      <a class="btn ghost" style="margin-top:12px" href="../ar/schedule.html">حجز موعد جديد</a></div>
+  </section>
+
+  <!-- خطتي -->
+  <section data-screen="plan">
+    <h1>خطتي الغذائية</h1>
+    <div id="planBox"></div>
+    <div class="card">
+      <p class="muted">الخطة تُكتب وتُعتمد من الدكتور قبل أن تصلك. التطبيق لا يولّد خطة ولا نصيحة من نفسه.</p>
+    </div>
+  </section>
+
+  <!-- وزني -->
+  <section data-screen="weight">
+    <h1>وزني</h1>
+    <div class="card">
+      <label for="wv">وزن جديد (كجم)</label>
+      <input id="wv" type="number" inputmode="decimal" step="0.1" placeholder="مثال: 78.4">
+      <button class="btn" style="margin-top:12px" id="wAdd">تسجيل الوزن</button>
+    </div>
+    <div class="card">
+      <div class="row"><b>المنحنى</b><span class="muted" id="wDelta">—</span></div>
+      <canvas id="wChart" width="600" height="220"></canvas>
+    </div>
+    <div class="card"><b>السجل</b><ul class="list" id="wList"></ul></div>
+  </section>
+
+  <!-- المتابعة -->
+  <section data-screen="follow">
+    <h1>المتابعة</h1>
+    <div class="card">
+      <label for="fSym">الأعراض أو الملاحظات</label>
+      <textarea id="fSym" rows="3" placeholder="مثال: جوع مسائي، انتفاخ بعد الغداء، نوم متأخر…"></textarea>
+      <label for="fAdh">الالتزام بالخطة اليوم</label>
+      <select id="fAdh"><option value="good">ملتزمة</option><option value="part">جزئيًا</option><option value="off">لم ألتزم</option></select>
+      <button class="btn" style="margin-top:12px" id="fAdd">تسجيل ومزامنة</button>
+      <p class="hint">تُحفظ السجلات على الموبايل، وتُرسل للدكتور عند توفر الاتصال. لا ردّ طبي آلي.</p>
+    </div>
+    <div class="card"><div class="row"><b>السجلات</b><span class="pill" id="outbox">0 في الانتظار</span></div><ul class="list" id="fList"></ul></div>
+  </section>
+
+  <!-- حسابي -->
+  <section data-screen="me">
+    <h1>حسابي</h1>
+    <div class="card">
+      <label for="nm">الاسم</label><input id="nm" placeholder="اسمك">
+      <label for="ph">رقم الموبايل</label><input id="ph" inputmode="tel" placeholder="01xxxxxxxxx">
+      <button class="btn" style="margin-top:12px" id="saveMe">حفظ</button>
+    </div>
+    <div class="card">
+      <div class="row"><b>حالة الحساب</b><span class="pill wait" id="accState">غير مفعّل</span></div>
+      <p class="hint" id="accHint">الاشتراك ٤٠٠ جنيه شهريًا على 01064729530 عبر إنستاباي أو فودافون كاش، ثم صورة التحويل على واتساب، ويصلك كود التفعيل.</p>
+      <label for="code">كود التفعيل</label><input id="code" placeholder="DC-XXXX" dir="ltr">
+      <button class="btn" style="margin-top:12px" id="actBtn">تفعيل</button>
+      <a class="btn ghost" style="margin-top:10px" href="https://wa.me/201064729530">واتساب المركز</a>
+    </div>
+    <div class="card">
+      <b>تنبيهات</b>
+      <p class="hint">تُطلب من المتصفح مرة واحدة. على آيفون تعمل بعد التثبيت على الشاشة الرئيسية (iOS 16.4 فأعلى).</p>
+      <button class="btn ghost" style="margin-top:10px" id="notifyBtn">تشغيل التنبيهات</button>
+    </div>
+  </section>
+</main>
+
+<nav class="tabs" id="tabs">
+  <button data-go="today" class="on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/></svg>اليوم</button>
+  <button data-go="plan"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M8 4h9a2 2 0 012 2v14H5V6a2 2 0 012-2z"/><path d="M8 9h7M8 13h7M8 17h4"/></svg>خطتي</button>
+  <button data-go="weight"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 20h18"/><path d="M6 20V12M11 20V7M16 20V14M21 20V9"/></svg>وزني</button>
+  <button data-go="follow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 12a8 8 0 01-8 8H7l-4 3v-7a8 8 0 018-8h2a8 8 0 018 4z"/></svg>المتابعة</button>
+  <button data-go="me"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg>حسابي</button>
+</nav>
+
+<script>
+(function(){
+'use strict';
+var KEY='dc.app.v1';
+var API='https://script.google.com/macros/s/AKfycbwDWOx9wAi_YvdPPgOHfB3sczJOhynPMHsvVUEPiuy_NuTtbJ87myvEooQvmmoTK16S/exec';
+var jpN=0;
+function jsonp(params,cb){
+  var name='dcCb'+(++jpN)+'_'+Date.now();
+  var q=[];
+  for(var k in params){ if(Object.prototype.hasOwnProperty.call(params,k)) q.push(encodeURIComponent(k)+'='+encodeURIComponent(params[k])); }
+  var s=document.createElement('script');
+  window[name]=function(data){ try{cb(data);}finally{ delete window[name]; s.remove(); } };
+  s.src=API+'?'+q.join('&')+'&callback='+name;
+  s.onerror=function(){ try{cb(null);}finally{ s.remove(); } };
+  document.head.appendChild(s);
+  setTimeout(function(){ if(window[name]){ try{cb(null);}finally{ try{delete window[name];}catch(e){} s.remove(); } } },12000);
+}
+function postLog(payload){
+  try{
+    payload.action='log';
+    fetch(API,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(payload)}).catch(function(){});
+  }catch(e){}
+}
+var S=load();
+function load(){
+  try{var s=JSON.parse(localStorage.getItem(KEY));if(s&&typeof s==='object')return s;}catch(e){}
+  return {name:'',phone:'',until:'',water:0,waterDay:today(),weights:[],logs:[],outbox:0,plan:null,nextAppt:''};
+}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S));}catch(e){}}
+function today(){var d=new Date();return d.getFullYear()+'-'+(d.getMonth()+1)+'-'+d.getDate();}
+function active(){return !!(S.until && new Date(S.until).getTime()>Date.now());}
+function daysLeft(){if(!S.until)return 0;var ms=new Date(S.until).getTime()-Date.now();return ms>0?Math.ceil(ms/864e5):0;}
+function untilText(){try{return new Date(S.until).toLocaleDateString('ar-EG',{day:'numeric',month:'long',year:'numeric'});}catch(e){return S.until;}}
+function lockCard(what){
+  return '<div class="card"><div class="row"><b>'+what+'</b><span class="pill wait">الاشتراك منتهي</span></div>'+
+    '<p class="hint">الاشتراك ٤٠٠ جنيه شهريًا. للتجديد: إنستاباي أو فودافون كاش على <b dir="ltr">01064729530</b>، وبعد التحويل يصلك كود تجديد من المركز.</p>'+
+    '<a class="btn ghost" style="margin-top:12px" href="https://wa.me/201064729530">تجديد على واتساب</a></div>';
+}
+function $(id){return document.getElementById(id);}
+
+/* ---------- navigation ---------- */
+function go(name){
+  document.querySelectorAll('section[data-screen]').forEach(function(s){s.classList.toggle('on',s.getAttribute('data-screen')===name);});
+  document.querySelectorAll('nav.tabs button').forEach(function(b){b.classList.toggle('on',b.getAttribute('data-go')===name);});
+  window.scrollTo(0,0);
+}
+document.getElementById('tabs').addEventListener('click',function(e){
+  var b=e.target.closest('button[data-go]'); if(b) go(b.getAttribute('data-go'));
+});
+
+/* ---------- water ---------- */
+function drawCups(){
+  if(S.waterDay!==today()){S.water=0;S.waterDay=today();save();}
+  var box=$('cups');box.innerHTML='';
+  for(var i=0;i<8;i++){
+    var d=document.createElement('div');
+    d.className='cup'+(i<S.water?' on':'');d.setAttribute('role','button');d.setAttribute('aria-label','كوب ماء');
+    d.onclick=function(idx){return function(){S.water=(S.water===idx+1)?idx:idx+1;save();drawCups();};}(i);
+    box.appendChild(d);
+  }
+  $('waterCount').textContent=S.water+' من 8';
+}
+
+/* ---------- plan ---------- */
+function drawPlan(){
+  var st=$('planState'),box=$('planBox');
+  if(!active()){
+    st.textContent='موقوفة';st.className='pill wait';
+    $('planToday').textContent='الوصول للخطة متوقف لحد تجديد الاشتراك.';
+    box.innerHTML=lockCard('خطتي الغذائية');return;
+  }
+  if(S.plan&&S.plan.approved){
+    st.textContent='معتمدة';st.className='pill ok';
+    $('planToday').textContent=S.plan.meals||'الخطة معتمدة ومتاحة في تبويب «خطتي».';
+    box.innerHTML='<div class="card"><div class="row"><b>خطة معتمدة</b><span class="pill ok">من الدكتور</span></div><p>'+
+      (S.plan.summary||'')+'</p></div>';
+  }else{
+    st.textContent='بانتظار الخطة';st.className='pill wait';
+    $('planToday').textContent='لم تصل خطة بعد. تُكتب الخطة بواسطة الدكتور وتُعتمد قبل أن تظهر هنا.';
+    box.innerHTML='<div class="plan-empty">لا توجد خطة معتمدة بعد.<br>تُكتب الخطة بواسطة الدكتور وتُعتمد قبل أن تصلك.</div>';
+  }
+}
+
+/* ---------- activation ---------- */
+function drawActivation(){
+  var b=$('activationBanner'),p=$('accState');
+  if(active()){
+    p.textContent='مفعّل';p.className='pill ok';
+    b.innerHTML='<div class="banner ok">اشتراكك ساري حتى '+untilText()+' — باقي '+daysLeft()+' يوم.</div>';
+  }else{
+    p.textContent=S.until?'منتهي':'غير مفعّل';p.className='pill wait';
+    b.innerHTML='<div class="banner">'+(S.until?'انتهى الاشتراك في '+untilText()+'.':'الاشتراك غير مفعّل.')+
+      ' الاشتراك ٤٠٠ جنيه شهريًا على <b dir="ltr">01064729530</b> (إنستاباي أو فودافون كاش)، ثم صورة التحويل على واتساب، ويصلك كود التفعيل.</div>';
+  }
+  var hint=$('accHint'); if(hint){hint.textContent=active()?'اشتراك شهري ٤٠٠ جنيه. التجديد يدوي من المركز بعد التحويل.':'الاشتراك ٤٠٠ جنيه شهريًا على 01064729530 عبر إنستاباي أو فودافون كاش، ثم صورة التحويل على واتساب، ويصلك كود التفعيل.';}
+}
+$('actBtn').onclick=function(){
+  var c=($('code').value||'').trim().toUpperCase();
+  var ph=($('ph').value||'').trim();
+  var nm=($('nm').value||'').trim();
+  if(!c){alert('اكتبي كود التفعيل');return;}
+  if(!ph){alert('اكتبي رقم الموبايل الأول في خانة الاسم والرقم، ثم احفظي.');return;}
+  var btn=$('actBtn'); btn.disabled=true; btn.textContent='جاري التحقق…';
+  jsonp({app:'activate',code:c,phone:ph,name:nm},function(res){
+    btn.disabled=false; btn.textContent='تفعيل';
+    if(!res){alert('تعذّر الاتصال بالمركز. جرّبي تاني لما النت يرجع.');return;}
+    if(res.ok){
+      S.until=res.until; S.code=c; S.phone=ph; S.name=nm||S.name; save();
+      drawActivation();drawPlan();drawWeights();drawLogs();
+      alert('تم التفعيل. الاشتراك ساري حتى '+untilText()+'.');
+    }else if(res.reason==='used'){
+      alert('الكود ده مستخدم على رقم تاني. كلّمينا على واتساب.');
+    }else if(res.reason==='no-phone'){
+      alert('اكتبي رقم الموبايل الأول.');
+    }else{
+      alert('الكود غير صحيح. اطلبيه من المركز على واتساب.');
+    }
+  });
+};
+
+/* ---------- account ---------- */
+$('saveMe').onclick=function(){
+  S.name=$('nm').value.trim();S.phone=$('ph').value.trim();save();
+  drawActivation();alert('تم الحفظ.');
+};
+
+/* ---------- weight ---------- */
+function drawWeights(){
+  var list=$('wList');list.innerHTML='';
+  if(!active()){$('statWeight').textContent='—';$('wDelta').textContent='—';
+    list.innerHTML='<li><span class="muted">الوصول لسجل الوزن متوقف لحد تجديد الاشتراك.</span></li>';
+    var c0=$('wChart').getContext('2d');c0.clearRect(0,0,600,220);return;}
+  var arr=S.weights.slice().reverse().slice(0,12);
+  if(!arr.length){list.innerHTML='<li><span class="muted">لا توجد قياسات بعد.</span></li>';}
+  arr.forEach(function(w){
+    var li=document.createElement('li');
+    var dd;try{dd=new Date(w.d).toLocaleDateString('ar-EG',{day:'numeric',month:'short'});}catch(e){dd=w.d;}li.innerHTML='<span>'+w.v+' كجم</span><span class="muted">'+dd+'</span>';
+    list.appendChild(li);
+  });
+  var last=S.weights[S.weights.length-1];
+  $('statWeight').textContent=last?(last.v+' كجم'):'—';
+  if(S.weights.length>1){
+    var a=S.weights[0].v,b=last.v,diff=(b-a).toFixed(1);
+    $('wDelta').innerHTML='<span dir="ltr">'+(diff>0?'+':'')+diff+'</span> كجم من أول قياس';
+  }else{$('wDelta').textContent='—';}
+  chart();
+}
+function chart(){
+  var c=$('wChart'),ctx=c.getContext('2d');
+  var w=c.width,h=c.height;ctx.clearRect(0,0,w,h);
+  var pts=S.weights.slice(-14);
+  if(pts.length<2){ctx.fillStyle='#8b968f';ctx.font='16px sans-serif';ctx.textAlign='center';ctx.fillText('يظهر المنحنى بعد قياسين',w/2,h/2);return;}
+  var vals=pts.map(function(p){return p.v;});
+  var min=Math.min.apply(null,vals),max=Math.max.apply(null,vals);
+  if(min===max){min-=1;max+=1;}
+  var pad=18;
+  ctx.strokeStyle='#C17D45';ctx.lineWidth=3;ctx.beginPath();
+  pts.forEach(function(p,i){
+    var x=pad+(w-2*pad)*(i/(pts.length-1));
+    var y=h-pad-((p.v-min)/(max-min))*(h-2*pad);
+    i?ctx.lineTo(x,y):ctx.moveTo(x,y);
+  });
+  ctx.stroke();
+  ctx.fillStyle='#22332d';
+  pts.forEach(function(p,i){
+    var x=pad+(w-2*pad)*(i/(pts.length-1));
+    var y=h-pad-((p.v-min)/(max-min))*(h-2*pad);
+    ctx.beginPath();ctx.arc(x,y,3.5,0,7);ctx.fill();
+  });
+}
+$('wAdd').onclick=function(){
+  var v=parseFloat($('wv').value);
+  if(!(v>25&&v<350)){alert('اكتبي وزنًا صحيحًا');return;}
+  S.weights.push({v:v,d:new Date().toISOString().slice(0,10)});
+  postLog({phone:S.phone||'',type:'weight',value:String(v),note:''});
+  $('wv').value='';save();drawWeights();
+};
+
+/* ---------- follow-up ---------- */
+function drawLogs(){
+  var list=$('fList');list.innerHTML='';
+  if(!active()){list.innerHTML='<li><span class="muted">المتابعة متوقفة لحد تجديد الاشتراك.</span></li>';$('outbox').textContent='—';$('statLogs').textContent='—';return;}
+  var arr=S.logs.slice().reverse().slice(0,10);
+  if(!arr.length){list.innerHTML='<li><span class="muted">لا توجد سجلات بعد.</span></li>';}
+  arr.forEach(function(l){
+    var li=document.createElement('li');
+    li.innerHTML='<span>'+(l.sym?l.sym:'—')+'</span><span class="pill">'+l.ad+'</span>';
+    list.appendChild(li);
+  });
+  $('outbox').textContent=S.outbox+' في الانتظار';
+  var week=S.logs.filter(function(l){return (Date.now()-new Date(l.d).getTime())<7*864e5;}).length;
+  $('statLogs').textContent=week;
+}
+$('fAdd').onclick=function(){
+  var sym=$('fSym').value.trim(),ad=$('fAdh').value;
+  if(!sym&&ad==='good'){/* allow empty note */}
+  S.logs.push({sym:sym,ad:ad,d:new Date().toISOString()});
+  S.outbox++;
+  postLog({phone:S.phone||'',type:'follow',value:ad,note:sym});
+  $('fSym').value='';save();drawLogs();
+  alert('تم التسجيل. سيُرسل للدكتور عند توفر الاتصال.');
+};
+
+/* ---------- notifications ---------- */
+$('notifyBtn').onclick=function(){
+  if(!('Notification' in window)){alert('المتصفح لا يدعم التنبيهات.');return;}
+  Notification.requestPermission().then(function(p){
+    alert(p==='granted'?'تم تشغيل التنبيهات.':'لم يتم السماح بالتنبيهات.');
+  });
+};
+
+/* ---------- online badge + init ---------- */
+function netBadge(){ $('net').textContent=navigator.onLine?'يعمل':'أوفلاين'; }
+window.addEventListener('online',netBadge);window.addEventListener('offline',netBadge);netBadge();
+
+$('nm').value=S.name||'';$('ph').value=S.phone||'';
+drawCups();drawPlan();drawActivation();drawWeights();drawLogs();
+/* تحقّق من حالة الاشتراك على السيرفر عند كل فتح */
+if(S.phone){
+  jsonp({app:'session',phone:S.phone},function(res){
+    if(!res)return;
+    if(res.ok&&res.until){ S.until=res.until; save(); drawActivation(); drawPlan(); drawWeights(); drawLogs(); }
+  });
+}
+
+if('serviceWorker' in navigator){
+  var reloaded=false;
+  navigator.serviceWorker.addEventListener('controllerchange',function(){
+    if(reloaded)return; reloaded=true; location.reload();
+  });
+  navigator.serviceWorker.register('sw.js?v=3',{updateViaCache:'none'}).then(function(reg){
+    try{reg.update();}catch(e){}
+    setInterval(function(){try{reg.update();}catch(e){}},60*60*1000);
+  }).catch(function(){});
+}
+})();
+</script>
+</body>
+</html>
