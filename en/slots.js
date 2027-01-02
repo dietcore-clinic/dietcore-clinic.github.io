@@ -91,6 +91,9 @@ window.DC.endpoint = "https://script.google.com/macros/s/AKfycbwDWOx9wAi_YvdPPgO
     s.onerror = function () { fin(null); };
     document.head.appendChild(s);
   }
+  window.dcRefCheck = function (ref, cb) {
+    jsonp({ refCheck: ref }, function (res) { cb(res); }, 6000);
+  };
   window.dcRemoteSlots = function (cb) {
     jsonp({}, function (res) {
       if (!res || !res.ok || !res.slots) { cb(null); return; }

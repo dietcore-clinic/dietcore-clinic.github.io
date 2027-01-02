@@ -280,7 +280,7 @@ body{background-image:url(../logo-mark-wm.png);background-repeat:repeat-y;backgr
   </div>
   <h3 style="font-size:16px;margin:0 0 6px">Next steps</h3>
   <ol class="nxt"><li>Send the transfer screenshot and any test results in the same thread you used.</li><li>Wait for the confirmation reply from the specialist on WhatsApp.</li><li>After confirmation the video or phone call takes place, then you receive the written plan, then regular follow-up.</li></ol>
-  <p class="confirmtools"><button id="cpd" class="linkbtn" type="button">Copy the details</button> · <button id="dl" class="linkbtn" type="button">Download the details</button></p>
+  <p class="confirmtools"><button id="cpd" class="linkbtn" type="button">Copy the details</button> · <button id="dl" class="linkbtn" type="button">Download the details</button> <button id="icsb" class="linkbtn" type="button">Add to calendar</button></p>
 </div>
 <div id="toast" class="toast"></div>
 </div><p class="srcline">Read next: <a href="governorates.html">Online consultation across Egypt</a>, <a href="arab-world.html">Online consultation across the Arab world</a>.</p></section><p class="waline">Or contact the centre directly on WhatsApp at <a href="https://wa.me/201064729530?text=Hello%20Dr.%20Amira%2C%20I%20would%20like%20to%20enquire%20about%20an%20online%20therapeutic%20nutrition%20consultation." dir="ltr">01064729530</a></p><script src="slots.js"></script><script>
@@ -387,16 +387,37 @@ body{background-image:url(../logo-mark-wm.png);background-repeat:repeat-y;backgr
   function collect(){
     return 'New booking request — Diet Core\nBooking reference: '+ref+'\nSlot: '+window.dcFmtSlot(cur.t)+'\n\nName: '+v('nm')+'\nAge: '+v('ag')+'\nMobile: '+v('ph')+(v('em')?('\nEmail: '+v('em')):'')+'\nCity or country: '+v('ct')+'\nCondition or complaint: '+v('cc')+(v('nt')?('\nNotes and test results: '+v('nt')):'')+'\n\nMonthly subscription: 400 EGP including follow-up, via InstaPay or Vodafone Cash — transfer screenshot and any test results in the same thread.';
   }
-  var BOOK_ENDPOINT='https://script.google.com/macros/s/AKfycbwDWOx9wAi_YvdPPgOHfB3sczJOhynPMHsvVUEPiuy_NuTtbJ87myvEooQvmmoTK16S/exec';function postBooking(){try{var payload={ref:ref,slot:window.dcFmtSlot(cur.t),slotIso:new Date(cur.t).toISOString(),name:v('nm'),age:v('ag'),phone:v('ph'),city:v('ct'),complaint:v('cc'),notes:v('nt'),hp:v('hp')};if(!BOOK_ENDPOINT)return Promise.resolve();return fetch(BOOK_ENDPOINT,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(payload)}).catch(function(){});}catch(e){return Promise.resolve();}}
+  var BOOK_ENDPOINT='https://script.google.com/macros/s/AKfycbwDWOx9wAi_YvdPPgOHfB3sczJOhynPMHsvVUEPiuy_NuTtbJ87myvEooQvmmoTK16S/exec';function postBooking(){try{var payload={ref:ref,slot:window.dcFmtSlot(cur.t),slotIso:new Date(cur.t).toISOString(),name:v('nm'),age:v('ag'),phone:v('ph'),city:v('ct'),complaint:v('cc'),notes:v('nt'),hp:v('hp'),email:v('em')};if(!BOOK_ENDPOINT)return Promise.resolve();return fetch(BOOK_ENDPOINT,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(payload)}).catch(function(){});}catch(e){return Promise.resolve();}}
 document.getElementById('send').onclick=function(){
-  function goOn(){sent=true;postBooking();var waUrl='https://wa.me/'+window.DC.wa+'?text='+encodeURIComponent(collect()),waWin=null;try{waWin=window.open(waUrl,'_blank');}catch(e){}var wafb=document.getElementById('wafb'),warow=document.getElementById('warow');if(wafb){wafb.href=waUrl;}if(warow){warow.hidden=!!(waWin&&!waWin.closed);}document.getElementById('h4').textContent=T.hsent;document.getElementById('l4').textContent=T.lsent;document.getElementById('cslot').textContent=window.dcFmtSlot(cur.t);document.getElementById('cref').textContent=ref;go(3);}
-  if(!window.DC.endpoint||!window.dcCheckSlot){goOn();return;}
+  function waLink(){return 'https://wa.me/'+window.DC.wa+'?text='+encodeURIComponent(collect());}
+  function goOn(){sent=true;var waUrl=waLink(),waWin=null;try{waWin=window.open(waUrl,'_blank');}catch(e){}var wafb=document.getElementById('wafb'),warow=document.getElementById('warow');if(wafb){wafb.href=waUrl;}if(warow){warow.hidden=!!(waWin&&!waWin.closed);}document.getElementById('h4').textContent=T.hsent;document.getElementById('l4').textContent=T.lsent;document.getElementById('cslot').textContent=window.dcFmtSlot(cur.t);document.getElementById('cref').textContent=ref;go(3);}
+  function goFail(){sent=false;var waUrl=waLink();var wafb=document.getElementById('wafb'),warow=document.getElementById('warow');if(wafb){wafb.href=waUrl;}if(warow){warow.hidden=false;}document.getElementById('h4').textContent=T.hfail;document.getElementById('l4').textContent=T.lfail;document.getElementById('cslot').textContent=window.dcFmtSlot(cur.t);document.getElementById('cref').textContent=ref;go(3);}
+  function afterPost(){
+    if(!window.dcRefCheck){goOn();return;}
+    var tries=0,max=4,done=false;
+    (function poll(){
+      if(done)return;
+      window.dcRefCheck(ref,function(res){
+        if(done)return;
+        if(res&&res.ok&&res.found){done=true;goOn();return;}
+        tries++;
+        if(tries>=max){done=true;goFail();return;}
+        setTimeout(poll,3000);
+      });
+    })();
+  }
+  function doPost2(){
+    var pr=postBooking();
+    if(pr&&pr.then){pr.then(function(){afterPost();},function(){afterPost();});}
+    else afterPost();
+  }
+  if(!window.DC.endpoint||!window.dcCheckSlot){doPost2();return;}
   var settled=false;
-  var guard=setTimeout(function(){if(settled)return;settled=true;goOn();},2500);
+  var guard=setTimeout(function(){if(settled)return;settled=true;doPost2();},2500);
   window.dcCheckSlot(new Date(cur.t).toISOString(),function(res){
     if(settled)return;settled=true;clearTimeout(guard);
     if(res&&res.ok===false&&res.taken){toast(T.taken);reached=0;cur=null;go(0);refreshRemote();return;}
-    goOn();
+    doPost2();
   });
 };
 
@@ -417,6 +438,19 @@ document.getElementById('send').onclick=function(){
     var b=new Blob([details()],{type:'text/plain;charset=utf-8'}), a=document.createElement('a');
     a.href=URL.createObjectURL(b); a.download=T.dlname+ref+'.txt'; document.body.appendChild(a); a.click(); a.remove();
   };
+  document.getElementById('icsb').onclick=function(){
+    try{
+      var st=new Date(cur.t), en2=new Date(st.getTime()+30*60000);
+      function z(d){return d.toISOString().replace(/[-:]/g,'').replace(/\.\d{3}/,'');}
+      var ics=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Diet Core//Booking//AR','CALSCALE:GREGORIAN','METHOD:PUBLISH','BEGIN:VEVENT',
+        'UID:'+ref+'@dietcore-clinic.github.io','DTSTAMP:'+z(new Date()),'DTSTART:'+z(st),'DTEND:'+z(en2),
+        'SUMMARY:'+T.subj,'DESCRIPTION:'+(T.conf_ref+': '+ref),'LOCATION:Online',
+        'BEGIN:VALARM','TRIGGER:-PT60M','ACTION:DISPLAY','DESCRIPTION:'+T.subj,'END:VALARM','END:VEVENT','END:VCALENDAR'].join('\r\n');
+      var b=new Blob([ics],{type:'text/calendar;charset=utf-8'}), a=document.createElement('a');
+      a.href=URL.createObjectURL(b); a.download='dietcore-'+ref+'.ics'; document.body.appendChild(a); a.click(); a.remove();
+    }catch(e){}
+  };
+
   [].forEach.call(stepLis,function(li,i){
     li.onclick=function(){ if(i===curStep) return; var why=blockedWhy(i); if(why){ toast(why); return; } go(i); };
     li.onkeydown=function(e){ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); li.click(); } };
