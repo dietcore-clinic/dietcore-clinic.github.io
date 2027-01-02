@@ -322,9 +322,9 @@ body{background-image:url(../logo-mark-wm.png);background-repeat:repeat-y;backgr
   }
   function pad(n){return (n<10?'0':'')+n;}
   function dn(n){var s=String(n);return T.loc.indexOf('ar')===0?s.replace(/[0-9]/g,function(x){return '\u0660\u0661\u0662\u0663\u0664\u0665\u0666\u0667\u0668\u0669'[+x];}):s;}
-  function mkRef(ms){var q=window.dcParts(ms),ch='ABCDEFGHJKLMNPQRSTUVWXYZ23456789',c='',a=new Uint8Array(4),i;
-    if(window.crypto&&window.crypto.getRandomValues){window.crypto.getRandomValues(a);}else{for(i=0;i<4;i++){a[i]=Math.floor(Math.random()*256);}}
-    for(i=0;i<4;i++){c+=ch.charAt(a[i]%ch.length);}
+  function mkRef(ms){var q=window.dcParts(ms),ch='ABCDEFGHJKLMNPQRSTUVWXYZ23456789',c='',a=new Uint8Array(8),i;
+    if(window.crypto&&window.crypto.getRandomValues){window.crypto.getRandomValues(a);}else{for(i=0;i<8;i++){a[i]=Math.floor(Math.random()*256);}}
+    for(i=0;i<8;i++){c+=ch.charAt(a[i]%ch.length);}
     return 'DC-'+q.y+pad(q.mo)+pad(q.d)+'-'+c;}
   function buildDays(list){
     datesEl.innerHTML='';timesEl.innerHTML='';day=null;cur=null;
